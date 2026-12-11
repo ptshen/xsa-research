@@ -1,0 +1,293 @@
+{
+  "train_seconds": [
+    1200,
+    1200,
+    1200,
+    1200,
+    1200,
+    1200
+  ],
+  "run_keys": [
+    [
+      17,
+      "sanull"
+    ],
+    [
+      17,
+      "xsanull"
+    ],
+    [
+      17,
+      "xsaprev"
+    ],
+    [
+      29,
+      "sanull"
+    ],
+    [
+      29,
+      "xsanull"
+    ],
+    [
+      29,
+      "xsaprev"
+    ]
+  ],
+  "compute_only_seconds_per_tag": [
+    530.7555341720581,
+    594.9629389444987,
+    576.2918872833252
+  ],
+  "project_peak_bytes": 8036433172,
+  "fits": true,
+  "assumptions": "A6000, pilot batch/precision; 50% compute margin +120 s per run; one kept checkpoint per finished run, one run in flight with previous + temporary, 128 MiB metadata.",
+  "home_quota_free_bytes": 37627494400,
+  "configs": [
+    {
+      "label": "Discard sanull: sa_null, seed 17",
+      "seed": 17,
+      "data_seed": 1017,
+      "eval_seed": 2017,
+      "data_kind": "fineweb",
+      "model": {
+        "vocab_size": 50304,
+        "n_layers": 6,
+        "d_model": 384,
+        "n_heads": 6,
+        "head_dim": 64,
+        "seq_len": 512,
+        "attention_type": "sa_null",
+        "dropout": 0.0,
+        "bias": false,
+        "rope_base": 10000.0,
+        "projection_eps": 1e-12,
+        "projection_precision": "float32",
+        "backend": "sdpa"
+      },
+      "train": {
+        "updates": 2048,
+        "microbatch_sequences": 8,
+        "accumulation_steps": 8,
+        "learning_rate": 0.0006,
+        "min_lr_ratio": 0.1,
+        "warmup_updates": 64,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "precision": "bfloat16",
+        "eval_interval": 128,
+        "eval_windows": 64,
+        "checkpoint_interval": 64
+      },
+      "initial_state_path": "runs/initial/pilot-s17.pt"
+    },
+    {
+      "label": "Discard xsanull: xsa_null, seed 17",
+      "seed": 17,
+      "data_seed": 1017,
+      "eval_seed": 2017,
+      "data_kind": "fineweb",
+      "model": {
+        "vocab_size": 50304,
+        "n_layers": 6,
+        "d_model": 384,
+        "n_heads": 6,
+        "head_dim": 64,
+        "seq_len": 512,
+        "attention_type": "xsa_null",
+        "dropout": 0.0,
+        "bias": false,
+        "rope_base": 10000.0,
+        "projection_eps": 1e-12,
+        "projection_precision": "float32",
+        "backend": "sdpa"
+      },
+      "train": {
+        "updates": 2048,
+        "microbatch_sequences": 8,
+        "accumulation_steps": 8,
+        "learning_rate": 0.0006,
+        "min_lr_ratio": 0.1,
+        "warmup_updates": 64,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "precision": "bfloat16",
+        "eval_interval": 128,
+        "eval_windows": 64,
+        "checkpoint_interval": 64
+      },
+      "initial_state_path": "runs/initial/pilot-s17.pt"
+    },
+    {
+      "label": "Discard xsaprev: xsa_prev, seed 17",
+      "seed": 17,
+      "data_seed": 1017,
+      "eval_seed": 2017,
+      "data_kind": "fineweb",
+      "model": {
+        "vocab_size": 50304,
+        "n_layers": 6,
+        "d_model": 384,
+        "n_heads": 6,
+        "head_dim": 64,
+        "seq_len": 512,
+        "attention_type": "xsa_prev",
+        "dropout": 0.0,
+        "bias": false,
+        "rope_base": 10000.0,
+        "projection_eps": 1e-12,
+        "projection_precision": "float32",
+        "backend": "sdpa"
+      },
+      "train": {
+        "updates": 2048,
+        "microbatch_sequences": 8,
+        "accumulation_steps": 8,
+        "learning_rate": 0.0006,
+        "min_lr_ratio": 0.1,
+        "warmup_updates": 64,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "precision": "bfloat16",
+        "eval_interval": 128,
+        "eval_windows": 64,
+        "checkpoint_interval": 64
+      },
+      "initial_state_path": "runs/initial/pilot-s17.pt"
+    },
+    {
+      "label": "Discard sanull: sa_null, seed 29",
+      "seed": 29,
+      "data_seed": 1029,
+      "eval_seed": 2017,
+      "data_kind": "fineweb",
+      "model": {
+        "vocab_size": 50304,
+        "n_layers": 6,
+        "d_model": 384,
+        "n_heads": 6,
+        "head_dim": 64,
+        "seq_len": 512,
+        "attention_type": "sa_null",
+        "dropout": 0.0,
+        "bias": false,
+        "rope_base": 10000.0,
+        "projection_eps": 1e-12,
+        "projection_precision": "float32",
+        "backend": "sdpa"
+      },
+      "train": {
+        "updates": 2048,
+        "microbatch_sequences": 8,
+        "accumulation_steps": 8,
+        "learning_rate": 0.0006,
+        "min_lr_ratio": 0.1,
+        "warmup_updates": 64,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "precision": "bfloat16",
+        "eval_interval": 128,
+        "eval_windows": 64,
+        "checkpoint_interval": 64
+      },
+      "initial_state_path": "runs/initial/pilot-s29.pt"
+    },
+    {
+      "label": "Discard xsanull: xsa_null, seed 29",
+      "seed": 29,
+      "data_seed": 1029,
+      "eval_seed": 2017,
+      "data_kind": "fineweb",
+      "model": {
+        "vocab_size": 50304,
+        "n_layers": 6,
+        "d_model": 384,
+        "n_heads": 6,
+        "head_dim": 64,
+        "seq_len": 512,
+        "attention_type": "xsa_null",
+        "dropout": 0.0,
+        "bias": false,
+        "rope_base": 10000.0,
+        "projection_eps": 1e-12,
+        "projection_precision": "float32",
+        "backend": "sdpa"
+      },
+      "train": {
+        "updates": 2048,
+        "microbatch_sequences": 8,
+        "accumulation_steps": 8,
+        "learning_rate": 0.0006,
+        "min_lr_ratio": 0.1,
+        "warmup_updates": 64,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "precision": "bfloat16",
+        "eval_interval": 128,
+        "eval_windows": 64,
+        "checkpoint_interval": 64
+      },
+      "initial_state_path": "runs/initial/pilot-s29.pt"
+    },
+    {
+      "label": "Discard xsaprev: xsa_prev, seed 29",
+      "seed": 29,
+      "data_seed": 1029,
+      "eval_seed": 2017,
+      "data_kind": "fineweb",
+      "model": {
+        "vocab_size": 50304,
+        "n_layers": 6,
+        "d_model": 384,
+        "n_heads": 6,
+        "head_dim": 64,
+        "seq_len": 512,
+        "attention_type": "xsa_prev",
+        "dropout": 0.0,
+        "bias": false,
+        "rope_base": 10000.0,
+        "projection_eps": 1e-12,
+        "projection_precision": "float32",
+        "backend": "sdpa"
+      },
+      "train": {
+        "updates": 2048,
+        "microbatch_sequences": 8,
+        "accumulation_steps": 8,
+        "learning_rate": 0.0006,
+        "min_lr_ratio": 0.1,
+        "warmup_updates": 64,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "precision": "bfloat16",
+        "eval_interval": 128,
+        "eval_windows": 64,
+        "checkpoint_interval": 64
+      },
+      "initial_state_path": "runs/initial/pilot-s29.pt"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "path": "runs/discard-sanull-s17/checkpoint.previous.pt",
+  "sha256": "5bdec181421a2c0decae1ca10d5da9c3d4c66d5ed2ff4f36085204782fae225c",
+  "bytes": 359483203,
+  "final_checkpoint_sha256": "4ed71932d1fac20caa653781cc261d3be7645f32a84597c3a1f4ce03377559a5",
+  "removed": true
+}

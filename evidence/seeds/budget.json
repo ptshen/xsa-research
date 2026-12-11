@@ -1,0 +1,7 @@
+{
+  "gpu_seconds": 19800,
+  "verification_gpu_seconds": 1800,
+  "cpu_seconds": 2400,
+  "project_bytes": 12884901888,
+  "authorization": "2026-12-08, user dyf2101 approved: full seed replication, 14 pilot runs (SA, XSA, norm-matched SA, norm-restored XSA, fixed beta 0.9, cap tau 0.5, matched beta re-derived per seed) on seeds 29 and 43 (predeclared in configs/confirmation.json), two parallel per-seed chains, ~2.6 GPU-h compute. Reservations: 14 x 1200 s + 1200 s verification = 18000 GPU-s, 1800 s slack (19800). CPU: one 1800 s collection, 600 s slack (2400). Project cap 12 GiB unchanged; user approved dropping crash-recovery checkpoint copies of finished runs and the 2.1 GB download cache to fit."
+}

@@ -1,0 +1,4 @@
+                         Block Limits                                               |     File Limits
+Filesystem Fileset    type             KB      quota      limit   in_doubt    grace |    files   quota    limit in_doubt    grace  Remarks
+insomnia   home       USR        13602336   52428800   52428800    1784352     none |    56008  153600   153600      106     none insomnia.ins
+insomnia   edu        USR               0          0          0          0     none |        1       0        0        0     none insomnia.ins

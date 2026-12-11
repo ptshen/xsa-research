@@ -1,0 +1,34 @@
+[
+  {
+    "run": "runs/mechanism-sa-s17",
+    "checkpoint_sha256": "49a9cdf60138fed1c2767ae47d0461b914de855a9412be33007d3943908f98c1"
+  },
+  {
+    "run": "runs/mechanism-xsa-s17",
+    "checkpoint_sha256": "7bdc7ec016f1024de9d7cd04715a3255da3adaa7fc2c8c390050b52ccc1cc279"
+  },
+  {
+    "run": "runs/removal-tau050-s17",
+    "checkpoint_sha256": "6e655bf810035f94c04c68668b45ec3d78e38ac8b616f454c7e86d778fdb5f9a"
+  },
+  {
+    "run": "runs/removal-bmatch-s17",
+    "checkpoint_sha256": "9c12b292d99f7edb89b72ce1c4f66318c8f055fbe665722848bef5509e2df163"
+  },
+  {
+    "run": "runs/removal-beta050-s17",
+    "checkpoint_sha256": "7aab0c9f05b2850664932fe45a537b459abf24757c39d873d5b5c9998a1c79fe"
+  },
+  {
+    "run": "runs/removal-beta075-s17",
+    "checkpoint_sha256": "6080bb48ab1985d464defcb57af9ca8c8a1099e11b7a692c28efec19f87401ec"
+  },
+  {
+    "run": "runs/removal-beta090-s17",
+    "checkpoint_sha256": "9ac031728bf3afdbfb1757c55c98fb56ef2aa81f1ace2224e2b2cc28a254c1e7"
+  },
+  {
+    "run": "runs/removal-tau060-s17",
+    "checkpoint_sha256": "9f3cf2214e56aa2df83bc050c64cc14f442e5cfbededccfe100cb8d716a6e8b7"
+  }
+]

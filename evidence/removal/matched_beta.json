@@ -1,0 +1,10 @@
+{
+  "beta": 0.717,
+  "beta_unrounded": 0.7170249690560384,
+  "rule": "Predeclared matching rule: the fixed beta removing the same total self-component\n    magnitude as the cap on its own trained activations, sum(beta_eff |c|) / sum(|c|),\n    pooled over all analysis tokens, layers and heads (equal token counts per head).",
+  "secondary_token_mean_effective_beta": 0.6094318425193705,
+  "source_run": "runs/removal-tau050-s17",
+  "source_checkpoint_sha256": "6e655bf810035f94c04c68668b45ec3d78e38ac8b616f454c7e86d778fdb5f9a",
+  "analysis_windows": 64,
+  "tokens_per_head": 32768
+}

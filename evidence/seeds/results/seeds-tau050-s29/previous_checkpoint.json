@@ -1,0 +1,7 @@
+{
+  "path": "runs/seeds-tau050-s29/checkpoint.previous.pt",
+  "sha256": "1f86413e6989ceae824ca49f6e868eb46d4cd055cf7bffea20b855a5cb30834f",
+  "bytes": 359483267,
+  "final_checkpoint_sha256": "ca8e08ab1187088196797585ed4563fe45a6334f4f2bb8f42de6bcc930cdd048",
+  "removed": true
+}

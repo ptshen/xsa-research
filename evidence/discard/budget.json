@@ -1,0 +1,8 @@
+{
+  "gpu_seconds": 12600,
+  "verification_gpu_seconds": 1800,
+  "probe_gpu_seconds": 1800,
+  "cpu_seconds": 2400,
+  "project_bytes": 12884901888,
+  "authorization": "2026-12-08, user dyf2101 approved: cancel the grid chain (14320325-14320345, never started) and run the discard-channel stage per DISCARD_PROTOCOL.md overnight: phase A probes on 12 frozen checkpoints plus phase B (sa_null, xsa_null, xsa_prev on seeds 17/29; 6 pilot runs, one sequential chain). Reservations: 6 x 1200 s training + 1200 s verification + 3600 s probes = 12000 GPU-s, 600 s slack (12600). CPU: one 1800 s collection (2400). Project cap 12 GiB unchanged. Revised 2026-12-09 before any job ran (v1 chain 14320423-14320431 cancelled while held, 0 s elapsed): v2 reserves 6 x 1500 s training (margin for the masked off-by-one kernel) + 1200 s verification + 1800 s probes = 12000 GPU-s, within the same 12600."
+}

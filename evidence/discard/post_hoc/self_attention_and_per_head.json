@@ -1,0 +1,63 @@
+{
+ "per_head_spearman": {
+  "17": {
+   "c_context_over_y": 0.11583011583011583,
+   "c_self_over_y": 0.6308880308880309,
+   "raw_cos": 0.8450450450450451
+  },
+  "29": {
+   "c_context_over_y": 0.24736164736164737,
+   "c_self_over_y": 0.39974259974259974,
+   "raw_cos": 0.8334620334620335
+  },
+  "43": {
+   "c_context_over_y": 0.09266409266409266,
+   "c_self_over_y": 0.5956241956241957,
+   "raw_cos": 0.861003861003861
+  }
+ },
+ "self_attention_mass": {
+  "sa-s17": {
+   "source": "evidence/mechanism/analysis/mechanism-sa-s17.json",
+   "mean": 0.1226957719708899,
+   "positions_256_511": 0.10924617315124158,
+   "heads_over_0.2": 5,
+   "max_head": 0.44955538296951686
+  },
+  "xsa-s17": {
+   "source": "evidence/mechanism/analysis/mechanism-xsa-s17.json",
+   "mean": 0.2536446649641187,
+   "positions_256_511": 0.23239500988403908,
+   "heads_over_0.2": 22,
+   "max_head": 0.5836870350415033
+  },
+  "sa-s29": {
+   "source": "evidence/seeds/analysis/seeds-sa-s29.json",
+   "mean": 0.1111231555662511,
+   "positions_256_511": 0.09820993561326545,
+   "heads_over_0.2": 3,
+   "max_head": 0.33054083690103764
+  },
+  "sa-s43": {
+   "source": "evidence/seeds/analysis/seeds-sa-s43.json",
+   "mean": 0.11919923000111779,
+   "positions_256_511": 0.10697034350152856,
+   "heads_over_0.2": 5,
+   "max_head": 0.4539138496739151
+  },
+  "xsa-s29": {
+   "source": "evidence/seeds/analysis/seeds-xsa-s29.json",
+   "mean": 0.25411330834285045,
+   "positions_256_511": 0.23245162305501843,
+   "heads_over_0.2": 23,
+   "max_head": 0.6104140778842808
+  },
+  "xsa-s43": {
+   "source": "evidence/seeds/analysis/seeds-xsa-s43.json",
+   "mean": 0.25912024226654595,
+   "positions_256_511": 0.23625555927696748,
+   "heads_over_0.2": 20,
+   "max_head": 0.5020192871886202
+  }
+ }
+}

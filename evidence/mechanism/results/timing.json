@@ -1,0 +1,26 @@
+[
+  {
+    "run": "runs/mechanism-sa-s17",
+    "training_loop_seconds": 545.7796889869496,
+    "training_loop_tokens_per_second": 122959.62153623615,
+    "peak_training_allocated_bytes": 3870781440
+  },
+  {
+    "run": "runs/mechanism-xsa-s17",
+    "training_loop_seconds": 608.836069046054,
+    "training_loop_tokens_per_second": 110224.84936733225,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/mechanism-nmsa-s17",
+    "training_loop_seconds": 650.4999103201553,
+    "training_loop_tokens_per_second": 103165.0626469282,
+    "peak_training_allocated_bytes": 4031606784
+  },
+  {
+    "run": "runs/mechanism-nrxsa-s17",
+    "training_loop_seconds": 650.2959174010903,
+    "training_loop_tokens_per_second": 103197.42474810667,
+    "peak_training_allocated_bytes": 4032196608
+  }
+]

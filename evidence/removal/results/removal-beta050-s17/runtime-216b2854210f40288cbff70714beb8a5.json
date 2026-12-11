@@ -1,0 +1,13 @@
+{
+  "session": "216b2854210f40288cbff70714beb8a5",
+  "attention": "partial_xsa",
+  "alignment_tau": null,
+  "similarity_lambda": null,
+  "query_chunk_size": null,
+  "attention_backend": "sdpa",
+  "removal_beta": 0.5,
+  "session_tokens": 67108864,
+  "session_seconds_including_final_evaluation_and_saves": 644.8174192933366,
+  "peak_allocated_bytes": 3984814080,
+  "peak_reserved_bytes": 4483710976
+}

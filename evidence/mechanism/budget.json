@@ -1,0 +1,7 @@
+{
+  "gpu_seconds": 5400,
+  "verification_gpu_seconds": 600,
+  "cpu_seconds": 6000,
+  "project_bytes": 12884901888,
+  "authorization": "2026-12-07, user dyf2101's own Insomnia account. Approved: norm-matched SA and norm-restored XSA, plus retraining SA/XSA because the original checkpoints live in another account (detached-scale run dropped). GPU: four >=1200 s training caps + 600 s verification. CPU: setup 1800 s, preparation 1200 s, collection 1200 s. Project cap 12 GiB; the virtual environment lives outside the project directory. Revision: +1800 CPU s for one setup retry after job 14307589 failed on a pypi.nvidia.com read timeout (nothing installed)."
+}

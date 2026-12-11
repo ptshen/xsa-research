@@ -1,0 +1,512 @@
+{
+  "collected": true,
+  "source_sha256": {
+    "MECHANISM_PROTOCOL.md": "f0947828a8614cef5d14154a84e6700f8b78ac15c9fa4682f91c1b6d69c713ad",
+    "configs/mechanism_nmsa.json": "7ffb18b2fc4893a9292e6f62a264e9c015961c1fdef77fbf48a129966af19c48",
+    "configs/mechanism_nrxsa.json": "32405a63f14598e1a973eebaab4a20a2467c0aff206ec87b5eab97178f25b7ff",
+    "configs/mechanism_sa.json": "b2c97f7cf8dfe0540db48fa076c6c45a63ccf5411cab4dad5bab59a6476dde3f",
+    "configs/mechanism_xsa.json": "d12320f6cb578c700e198fdaf5c0a52756105b5eec64c03a9813b0299a8357d8",
+    "evidence/mechanism/budget.json": "ce44ca6167a9bfe613c4e95bb5c4ffcf5770b6972a3cff9ea12fdfad4b5ac14d",
+    "evidence/mechanism/pre_mechanism_model.py": "f14718b3f7346091f855e4c13eb32ce4ff26a96421f12acaafdccc5389ac17bc",
+    "slurm/mechanism_collect.sbatch": "982f37bbe77dea84d13e9cc53aa970155001819729649cdf6d20a87ac82496e1",
+    "slurm/mechanism_prepare.sbatch": "0f23ba3b3032862aebd96a1c50b9f538ecda193f2a73adab2e695c1fa2089a06",
+    "slurm/mechanism_setup.sbatch": "3059e011ffa87ba1c5dded2bebb1b1a2cd65a645b2859da885147756c9454744",
+    "slurm/mechanism_train.sbatch": "fccbf92e70cfca06bc026cdbe2a47e131c8f9ce4fc8c0a7dd30744d0b2a21fc1",
+    "slurm/mechanism_verify.sbatch": "451a37909d010f4c5b764a0aee9ad6172ff31f83ffad867bb8ccb79467eba7d4",
+    "slurm/prepare.sbatch": "2be508e44ee86908c8d77de5ef174c03c40291b0d50891ea05fdf2c75dc31273",
+    "slurm/train.sbatch": "7cda28549a6c79c286c3ce357288f3aded97671cf49f58bfa9ebaaa1381c7e15",
+    "tests/test_alignment_cap.py": "6abbba33cc4e2e85e218b24dafb1c53bdc8546da68f7673abe2f23de091fbd4f",
+    "tests/test_analysis.py": "e4d4f7ebef617f8ecffe280af106e527192d9bca9bd143938d7bf482638f2912",
+    "tests/test_direction_a_screen.py": "83497e36ef9f017d750cf87502f73d0ac58218020b42763f27cc127408aa3f7a",
+    "tests/test_direction_bc_screen.py": "63816343f4405a8735a797765152799bc3d5e9d684c8a28992676f61c8a34250",
+    "tests/test_directions_bc.py": "51e1ed88290338d159084e5bb9165ac6b601fb6604e830fd0d5b3b25ca4de4ef",
+    "tests/test_mechanism.py": "9eccf5dc1e1424640e0ad5b0cc88912d36fb865d68f219eb8cc06389bc0476ab",
+    "tests/test_mechanism_stage.py": "5be2b4d35fb88a5c059f343f0c15bbe540e97cceb86773298cb78b3932e4ca42",
+    "tests/test_model.py": "ee14fc5559b30dbda9c3df548c1778c828c3feb66563d2a3ed3b0465264bce39",
+    "tests/test_pilot_gate.py": "204da689612f863de5e474bce56d72374ac7922a17f0d028ce4acb0773d5f23b",
+    "tests/test_pipeline.py": "eb12b55546e0e5594cbb6ed0700810417e613f83e1d0bf2360bb8d63f4504d8e",
+    "tests/test_signal.py": "8d6d618423785f0af3d40fd71904784dba4b316fc8aff1cd3ad44cbd66e26006",
+    "tests/test_submission.py": "566d9fa2f427f19b4cb4473c4d5d68cc98fb94c26335bc8198f9ee8e92180e24",
+    "xsa/__init__.py": "af462f57faea46d513b91310656a1817cdbdb84beda4fe3bd1400526110d9631",
+    "xsa/bc_submission.py": "84adad4bd5331d18b237299e6c1d7e04b30d2ddb48ecbc5f6ead0f29ba6169f4",
+    "xsa/benchmark.py": "b014c43df392318d511a5bc5bbeabbd29f0ca3cd434744fbed23ea95f2fee428",
+    "xsa/collect.py": "36036f92ea8e37db2cc825f9946caf077cf0f71284087ad9104479a4373c39f2",
+    "xsa/config.py": "25b20f9cf29a70841c8951aa152032f00c3e65fbed934202e5c2f3ed3bb998e9",
+    "xsa/data.py": "c7a124cf34d580f33f84a1528d2c98a372a65b0fefae229ae544d5095d388ef5",
+    "xsa/diagnostics.py": "ad1b32218a419a90a9492449dd5071e9a66f1bee2afec7f765f1e8aca31b2b41",
+    "xsa/direction_a.py": "4dfd76063bdde2441756785f2890cd89f16e18e3fe1a6d1f9b754de114cc84ee",
+    "xsa/direction_bc.py": "7d84418bc9e9c33ce22f2adc23ea32153aba7750f65cdf87e0d6058dcee3b3b7",
+    "xsa/downstream.py": "b43237a9c00e1686404b55422c8902ab24d069810fc1947663be7e1a0c37856d",
+    "xsa/evaluate.py": "d8b2dcc0d1c27d310ad79cfe27e5e4f3ebf05d5b5c1fbada1db8799fcbbd5b10",
+    "xsa/initialize.py": "49ea6b70d55540adf90aebdfd5ae90b7800e03cc2c2633c246326f339cac316f",
+    "xsa/mechanism.py": "5d6c3240788832c8a75198310961d5b1e14c062663a06747c791aea0728e327f",
+    "xsa/mechanism_analysis.py": "a0dd24fb7c974b560dfc46735894a3185d708c9c7c4a9b08f8fef25b664c0dd2",
+    "xsa/mechanism_submission.py": "660b0fec31a3437fd18b67c0a63c00742e8724fc680921dd203c8aa067b0e8eb",
+    "xsa/model.py": "359cfabeb2ed1c403defce0f9a9cad77a6d43c4b0b5264f0f39ba5fd9a2c0db1",
+    "xsa/pilot.py": "84be03eea63f7510ab297ac38e059d8d5e7f4437ee29c2e8e9620126f39555bc",
+    "xsa/smoke.py": "cc9d7856ff92e5def71ccabf7e310112442bbce423217bd571a9e92515158568",
+    "xsa/stage_submission.py": "bb5ec63c417562529d5bb6ababc4d8700051b913273ff29dea4d500563396772",
+    "xsa/submission.py": "f2724516f47ace1bf1aeb5f8e83c55364b61828d897bb0d9d1790d6fe3b8e562",
+    "xsa/train.py": "7f8eff7c90c7c123ae5377ee50558f76875db23b50446c62515c79d03f92d977"
+  },
+  "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+  "summary": {
+    "results": [
+      {
+        "attention": "sa",
+        "cross_entropy": 4.891569539904594,
+        "perplexity": 133.1624138395331,
+        "fraction_of_sa_xsa_gap_recovered": 0.0,
+        "minus_sa": 0.0,
+        "minus_sa_window_bootstrap_95ci": [
+          0.0,
+          0.0
+        ],
+        "minus_xsa": 0.0933489128947258,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.07923699840903282,
+          0.10899817254394292
+        ]
+      },
+      {
+        "attention": "xsa",
+        "cross_entropy": 4.798220627009869,
+        "perplexity": 121.29439741095135,
+        "fraction_of_sa_xsa_gap_recovered": 1.0,
+        "minus_sa": -0.0933489128947258,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.10899817254394292,
+          -0.07923699840903282
+        ],
+        "minus_xsa": 0.0,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "attention": "norm_matched_sa",
+        "cross_entropy": 4.88592928647995,
+        "perplexity": 132.41345821411525,
+        "fraction_of_sa_xsa_gap_recovered": 0.060421200951801805,
+        "minus_sa": -0.00564025342464447,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.013698510453104972,
+          0.0025755118578672373
+        ],
+        "minus_xsa": 0.08770865947008133,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.07399889435619116,
+          0.10264889653772115
+        ]
+      },
+      {
+        "attention": "norm_restored_xsa",
+        "cross_entropy": 4.793305188417435,
+        "perplexity": 120.69964518041516,
+        "fraction_of_sa_xsa_gap_recovered": 1.0526566238428219,
+        "minus_sa": -0.09826435148715973,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.11479394137859344,
+          -0.08347448688000443
+        ],
+        "minus_xsa": -0.0049154385924339294,
+        "minus_xsa_window_bootstrap_95ci": [
+          -0.011891607381403446,
+          0.0021054027602076465
+        ]
+      }
+    ],
+    "baselines": "SA/XSA retrained in this account with the same data, initialization and batch order",
+    "reproduction_of_recorded_pilot": {
+      "sa": {
+        "cross_entropy_new": 4.891569539904594,
+        "cross_entropy_recorded": 4.890469938516617,
+        "cross_entropy_difference": 0.0010996013879776,
+        "max_window_loss_difference": 0.06413650512695312,
+        "all_batch_hashes_equal_recorded": true,
+        "checkpoint_bitwise_equal_recorded": false,
+        "software_new": {
+          "python": "3.11.5",
+          "packages": {
+            "torch": "2.10.0+cu128",
+            "numpy": "2.4.6",
+            "tiktoken": "0.9.0",
+            "matplotlib": "3.10.5",
+            "pytest": "9.2.0",
+            "huggingface-hub": "1.33.0",
+            "pyarrow": "26.0.1"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA RTX A6000"
+        },
+        "software_recorded": {
+          "python": "3.11.5",
+          "packages": {
+            "torch": "2.10.0+cu128",
+            "numpy": "2.4.6",
+            "tiktoken": "0.9.0",
+            "matplotlib": "3.10.5",
+            "pytest": "9.2.0",
+            "huggingface-hub": "1.33.0",
+            "pyarrow": "26.0.1"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA RTX A6000"
+        }
+      },
+      "xsa": {
+        "cross_entropy_new": 4.798220627009869,
+        "cross_entropy_recorded": 4.803332723677158,
+        "cross_entropy_difference": -0.005112096667289734,
+        "max_window_loss_difference": 0.06795120239257812,
+        "all_batch_hashes_equal_recorded": true,
+        "checkpoint_bitwise_equal_recorded": false,
+        "software_new": {
+          "python": "3.11.5",
+          "packages": {
+            "torch": "2.10.0+cu128",
+            "numpy": "2.4.6",
+            "tiktoken": "0.9.0",
+            "matplotlib": "3.10.5",
+            "pytest": "9.2.0",
+            "huggingface-hub": "1.33.0",
+            "pyarrow": "26.0.1"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA RTX A6000"
+        },
+        "software_recorded": {
+          "python": "3.11.5",
+          "packages": {
+            "torch": "2.10.0+cu128",
+            "numpy": "2.4.6",
+            "tiktoken": "0.9.0",
+            "matplotlib": "3.10.5",
+            "pytest": "9.2.0",
+            "huggingface-hub": "1.33.0",
+            "pyarrow": "26.0.1"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA RTX A6000"
+        }
+      }
+    },
+    "primary_metric": "token-weighted held-out CE (nats/token)",
+    "training_seeds": 1,
+    "selection_data": "validation",
+    "uncertainty_note": "2000 paired window resamples, RNG 2026; windows share documents so intervals may be optimistic; no training-seed variability; no untouched test."
+  },
+  "identities": [
+    {
+      "run": "runs/mechanism-sa-s17",
+      "checkpoint_sha256": "49a9cdf60138fed1c2767ae47d0461b914de855a9412be33007d3943908f98c1",
+      "previous_checkpoint_sha256": "47f3a3813c672b09d5d6465b2f156ffb973b0977f8cb81691f367658f8fa2d59",
+      "parameters": {
+        "total_unique": 29938944,
+        "token_embedding_tied_head": 19316736,
+        "non_embedding": 10622208
+      }
+    },
+    {
+      "run": "runs/mechanism-xsa-s17",
+      "checkpoint_sha256": "7bdc7ec016f1024de9d7cd04715a3255da3adaa7fc2c8c390050b52ccc1cc279",
+      "previous_checkpoint_sha256": "0eba85df6f0ab813019b7039014f214ffa5c2836c6331ee9849b8d7f6faefdf6",
+      "parameters": {
+        "total_unique": 29938944,
+        "token_embedding_tied_head": 19316736,
+        "non_embedding": 10622208
+      }
+    },
+    {
+      "run": "runs/mechanism-nmsa-s17",
+      "checkpoint_sha256": "927dcffc14880db3c4806f08ec7677fecb6ce70c88dcb75bb5d1a8de17e5ad95",
+      "previous_checkpoint_sha256": "f19f05f3775dea34e77f2ff3caeaf8c9910bf980319d0ee84f17c07534ba4e2b",
+      "parameters": {
+        "total_unique": 29938944,
+        "token_embedding_tied_head": 19316736,
+        "non_embedding": 10622208
+      }
+    },
+    {
+      "run": "runs/mechanism-nrxsa-s17",
+      "checkpoint_sha256": "36167f59001861e392420c785923f3460ad328c10b50b35633d77da2e0696b43",
+      "previous_checkpoint_sha256": "bf1970f1f2f0141d15616bd4e87a6715f5bf4535204a7a4e86f2d1c6815cb809",
+      "parameters": {
+        "total_unique": 29938944,
+        "token_embedding_tied_head": 19316736,
+        "non_embedding": 10622208
+      }
+    }
+  ],
+  "timing": [
+    {
+      "run": "runs/mechanism-sa-s17",
+      "training_loop_seconds": 545.7796889869496,
+      "training_loop_tokens_per_second": 122959.62153623615,
+      "peak_training_allocated_bytes": 3870781440
+    },
+    {
+      "run": "runs/mechanism-xsa-s17",
+      "training_loop_seconds": 608.836069046054,
+      "training_loop_tokens_per_second": 110224.84936733225,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/mechanism-nmsa-s17",
+      "training_loop_seconds": 650.4999103201553,
+      "training_loop_tokens_per_second": 103165.0626469282,
+      "peak_training_allocated_bytes": 4031606784
+    },
+    {
+      "run": "runs/mechanism-nrxsa-s17",
+      "training_loop_seconds": 650.2959174010903,
+      "training_loop_tokens_per_second": 103197.42474810667,
+      "peak_training_allocated_bytes": 4032196608
+    }
+  ],
+  "project_bytes": 5409920547,
+  "jobs": [
+    {
+      "key": "mech-setup-v1",
+      "kind": "setup",
+      "seconds": 1800,
+      "tag": null,
+      "resume": false,
+      "source_commit": "a746f9711c631762063342c9d3f5b01d08f6a250",
+      "job_id": "14307589",
+      "submitted_at": 1796702405.4384904,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-setup",
+        "--time=00:30:00",
+        "--output=logs/mech-setup-v1-%j.log",
+        "--cpus-per-task=4",
+        "--mem=16G",
+        "slurm/mechanism_setup.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-setup-v2",
+      "kind": "setup",
+      "seconds": 1800,
+      "tag": null,
+      "resume": false,
+      "source_commit": "b674e5d7081ba58476f7afcf924cdcdd3c397205",
+      "job_id": "14307600",
+      "submitted_at": 1796702684.9975297,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-setup",
+        "--time=00:30:00",
+        "--output=logs/mech-setup-v2-%j.log",
+        "--cpus-per-task=4",
+        "--mem=16G",
+        "slurm/mechanism_setup.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-prepare-v1",
+      "kind": "prepare",
+      "seconds": 1200,
+      "tag": null,
+      "resume": false,
+      "dependency": null,
+      "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+      "job_id": "14307929",
+      "submitted_at": 1796704013.6004305,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-prepare",
+        "--time=00:20:00",
+        "--output=logs/mech-prepare-v1-%j.log",
+        "--cpus-per-task=4",
+        "--mem=16G",
+        "slurm/mechanism_prepare.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-verify-v1",
+      "kind": "verify",
+      "seconds": 600,
+      "tag": null,
+      "resume": false,
+      "dependency": "afterok:14307929",
+      "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+      "job_id": "14307930",
+      "submitted_at": 1796704013.6180987,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-verify",
+        "--time=00:10:00",
+        "--output=logs/mech-verify-v1-%j.log",
+        "--dependency=afterok:14307929",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/mechanism_verify.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-sa-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "sa",
+      "resume": false,
+      "dependency": "afterok:14307930",
+      "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+      "job_id": "14307931",
+      "submitted_at": 1796704013.6337833,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-train-sa",
+        "--time=00:20:00",
+        "--output=logs/mech-sa-v1-%j.log",
+        "--dependency=afterok:14307930",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/mechanism_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-xsa-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "xsa",
+      "resume": false,
+      "dependency": "afterok:14307930,afterany:14307931",
+      "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+      "job_id": "14307932",
+      "submitted_at": 1796704013.647881,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-train-xsa",
+        "--time=00:20:00",
+        "--output=logs/mech-xsa-v1-%j.log",
+        "--dependency=afterok:14307930,afterany:14307931",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/mechanism_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-nmsa-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "nmsa",
+      "resume": false,
+      "dependency": "afterok:14307930,afterany:14307932",
+      "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+      "job_id": "14307933",
+      "submitted_at": 1796704013.6627564,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-train-nmsa",
+        "--time=00:20:00",
+        "--output=logs/mech-nmsa-v1-%j.log",
+        "--dependency=afterok:14307930,afterany:14307932",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/mechanism_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-nrxsa-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "nrxsa",
+      "resume": false,
+      "dependency": "afterok:14307930,afterany:14307933",
+      "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+      "job_id": "14307934",
+      "submitted_at": 1796704013.6768951,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-train-nrxsa",
+        "--time=00:20:00",
+        "--output=logs/mech-nrxsa-v1-%j.log",
+        "--dependency=afterok:14307930,afterany:14307933",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/mechanism_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "mech-collect-v1",
+      "kind": "collect",
+      "seconds": 1200,
+      "tag": null,
+      "resume": false,
+      "dependency": "afterok:14307931:14307932:14307933:14307934",
+      "source_commit": "131bcc2ba1627e507e30dcfe3192768d293779b7",
+      "job_id": "14307935",
+      "submitted_at": 1796704013.6906087,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-mech-collect",
+        "--time=00:20:00",
+        "--output=logs/mech-collect-v1-%j.log",
+        "--dependency=afterok:14307931:14307932:14307933:14307934",
+        "--kill-on-invalid-dep=yes",
+        "--cpus-per-task=4",
+        "--mem=16G",
+        "slurm/mechanism_collect.sbatch"
+      ],
+      "state": "submitted"
+    }
+  ],
+  "next_stage_launched": false
+}

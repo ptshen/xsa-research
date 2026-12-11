@@ -1,0 +1,68 @@
+{
+  "authorization": "user approved 2026-12-08: drop backups + download cache",
+  "removed_checkpoints": [
+    {
+      "path": "runs/mechanism-sa-s17/checkpoint.previous.pt",
+      "sha256": "47f3a3813c672b09d5d6465b2f156ffb973b0977f8cb81691f367658f8fa2d59",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "49a9cdf60138fed1c2767ae47d0461b914de855a9412be33007d3943908f98c1"
+    },
+    {
+      "path": "runs/mechanism-xsa-s17/checkpoint.previous.pt",
+      "sha256": "0eba85df6f0ab813019b7039014f214ffa5c2836c6331ee9849b8d7f6faefdf6",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "7bdc7ec016f1024de9d7cd04715a3255da3adaa7fc2c8c390050b52ccc1cc279"
+    },
+    {
+      "path": "runs/mechanism-nmsa-s17/checkpoint.previous.pt",
+      "sha256": "f19f05f3775dea34e77f2ff3caeaf8c9910bf980319d0ee84f17c07534ba4e2b",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "927dcffc14880db3c4806f08ec7677fecb6ce70c88dcb75bb5d1a8de17e5ad95"
+    },
+    {
+      "path": "runs/mechanism-nrxsa-s17/checkpoint.previous.pt",
+      "sha256": "bf1970f1f2f0141d15616bd4e87a6715f5bf4535204a7a4e86f2d1c6815cb809",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "36167f59001861e392420c785923f3460ad328c10b50b35633d77da2e0696b43"
+    },
+    {
+      "path": "runs/removal-tau050-s17/checkpoint.previous.pt",
+      "sha256": "4cd31eda97333705b63abfa1b2394824fcfa607dfde4f65178651e85dd911f3f",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "6e655bf810035f94c04c68668b45ec3d78e38ac8b616f454c7e86d778fdb5f9a"
+    },
+    {
+      "path": "runs/removal-bmatch-s17/checkpoint.previous.pt",
+      "sha256": "11d2d0d7fe9b0ae2e8817c05ed9c5347d5c8d9ec34036164b61fcd8d82008441",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "9c12b292d99f7edb89b72ce1c4f66318c8f055fbe665722848bef5509e2df163"
+    },
+    {
+      "path": "runs/removal-beta050-s17/checkpoint.previous.pt",
+      "sha256": "145bcd2cd1c60aa070d411c052ced1aad5757c1eff9dc837f20e00197ee61a8f",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "7aab0c9f05b2850664932fe45a537b459abf24757c39d873d5b5c9998a1c79fe"
+    },
+    {
+      "path": "runs/removal-beta075-s17/checkpoint.previous.pt",
+      "sha256": "3d5d6190788c9e324b430560fd883b9085825e32989180f0a0de75948b442270",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "6080bb48ab1985d464defcb57af9ca8c8a1099e11b7a692c28efec19f87401ec"
+    },
+    {
+      "path": "runs/removal-beta090-s17/checkpoint.previous.pt",
+      "sha256": "90560fb3527df84daf283f2ff4de0c8b03c24c5c926f7e32b19ca3ebb4d940c8",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "9ac031728bf3afdbfb1757c55c98fb56ef2aa81f1ace2224e2b2cc28a254c1e7"
+    },
+    {
+      "path": "runs/removal-tau060-s17/checkpoint.previous.pt",
+      "sha256": "e39aa3757e00e2a7292c58424c33fc984ce8a0e00af4440f642007de9b36f9d9",
+      "bytes": 359483267,
+      "final_checkpoint_sha256": "9f3cf2214e56aa2df83bc050c64cc14f442e5cfbededccfe100cb8d716a6e8b7"
+    }
+  ],
+  "removed_cache": "cache/huggingface",
+  "removed_cache_bytes": 2147621284,
+  "kept": "every final checkpoint.pt (hash verified above) and the prepared data"
+}

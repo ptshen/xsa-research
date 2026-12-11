@@ -1,0 +1,168 @@
+=== Checking GPU 0 on ironman ===
+index, name, memory.total [MiB], memory.free [MiB], utilization.gpu [%]
+0, NVIDIA GeForce RTX 3090, 24576 MiB, 24145 MiB, 0 %
+1, NVIDIA GeForce RTX 3090, 24576 MiB, 24145 MiB, 0 %
+2, NVIDIA GeForce RTX 3090, 24576 MiB, 24145 MiB, 0 %
+3, NVIDIA GeForce RTX 3090, 24576 MiB, 2 MiB, 76 %
+=== 1. Running numerical, causality & gradient checks ===
+[PASS] Identity initialization recovers exact XSA.
+[PASS] Orthogonalized local direction is orthogonal to v_i (max |dot|=2.16e-07).
+[PASS] Strict causality verified for both gated_local and random_earlier.
+[PASS] Finite non-zero gradients flow to gate parameters and attention outputs.
+
+All Item 3 checks passed!
+=== 2. Preparing FineWeb 100M-token cache in data/fineweb100m ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Streaming HuggingFaceFW/fineweb (sample-100BT @ 9bb295d)...
+  tokenized 6.8M / 100.0M train tokens
+  tokenized 13.6M / 100.0M train tokens
+  tokenized 20.3M / 100.0M train tokens
+  tokenized 27.2M / 100.0M train tokens
+  tokenized 34.0M / 100.0M train tokens
+  tokenized 40.8M / 100.0M train tokens
+  tokenized 47.6M / 100.0M train tokens
+  tokenized 54.4M / 100.0M train tokens
+  tokenized 61.2M / 100.0M train tokens
+  tokenized 68.1M / 100.0M train tokens
+  tokenized 74.9M / 100.0M train tokens
+  tokenized 82.0M / 100.0M train tokens
+  tokenized 88.8M / 100.0M train tokens
+  tokenized 95.6M / 100.0M train tokens
+Saved 100,000,000 train tokens and 51,355 val tokens to data/fineweb100m
+=== 3. Training mode: xsa ===
+Running on GPU: NVIDIA GeForce RTX 3090 | precision: torch.bfloat16
+Mode=xsa | micro_batch=8 | grad_accum=8 | tokens/update=32,768 | updates=2,048 (67.1M tokens)
+Unique parameters: 29,947,008
+Saved shared base init to runs/item3/shared_init_seed17.pt
+step    0/2048 | loss 10.9275 | lr 9.37e-06 | 17,247 tok/s
+step   64/2048 | loss 7.4184 | lr 6.00e-04 | 90,316 tok/s
+step  128/2048 | loss 6.6810 | lr 5.99e-04 | 121,477 tok/s
+step  192/2048 | loss 6.2638 | lr 5.94e-04 | 89,834 tok/s
+step  256/2048 | loss 6.1649 | lr 5.88e-04 | 89,982 tok/s
+step  320/2048 | loss 5.8909 | lr 5.78e-04 | 89,840 tok/s
+step  384/2048 | loss 5.7699 | lr 5.66e-04 | 89,746 tok/s
+step  448/2048 | loss 5.4570 | lr 5.52e-04 | 89,864 tok/s
+step  512/2048 | loss 5.5184 | lr 5.35e-04 | 89,943 tok/s
+step  576/2048 | loss 5.5047 | lr 5.16e-04 | 98,339 tok/s
+step  640/2048 | loss 5.4149 | lr 4.95e-04 | 89,926 tok/s
+step  704/2048 | loss 5.3573 | lr 4.73e-04 | 89,712 tok/s
+step  768/2048 | loss 5.2380 | lr 4.49e-04 | 86,813 tok/s
+step  832/2048 | loss 5.2145 | lr 4.24e-04 | 90,384 tok/s
+step  896/2048 | loss 5.1645 | lr 3.98e-04 | 88,887 tok/s
+step  960/2048 | loss 5.0221 | lr 3.71e-04 | 89,911 tok/s
+step 1024/2048 | loss 5.1062 | lr 3.44e-04 | 121,194 tok/s
+step 1088/2048 | loss 5.0319 | lr 3.16e-04 | 88,267 tok/s
+step 1152/2048 | loss 5.0280 | lr 2.89e-04 | 87,806 tok/s
+step 1216/2048 | loss 4.9108 | lr 2.62e-04 | 123,431 tok/s
+step 1280/2048 | loss 4.9165 | lr 2.36e-04 | 90,168 tok/s
+step 1344/2048 | loss 4.8596 | lr 2.11e-04 | 90,151 tok/s
+step 1408/2048 | loss 4.8209 | lr 1.87e-04 | 90,196 tok/s
+step 1472/2048 | loss 4.7672 | lr 1.65e-04 | 123,801 tok/s
+step 1536/2048 | loss 4.7036 | lr 1.44e-04 | 90,011 tok/s
+step 1600/2048 | loss 4.7733 | lr 1.25e-04 | 94,334 tok/s
+step 1664/2048 | loss 4.7293 | lr 1.08e-04 | 90,001 tok/s
+step 1728/2048 | loss 4.8047 | lr 9.39e-05 | 123,569 tok/s
+step 1792/2048 | loss 4.7786 | lr 8.19e-05 | 89,499 tok/s
+step 1856/2048 | loss 4.7802 | lr 7.24e-05 | 90,192 tok/s
+step 1920/2048 | loss 4.8375 | lr 6.55e-05 | 89,889 tok/s
+step 1984/2048 | loss 4.7632 | lr 6.14e-05 | 91,572 tok/s
+step 2047/2048 | loss 4.7434 | lr 6.00e-05 | 90,849 tok/s
+
+====================================================================
+FINISHED xsa: val CE = 4.66783 nats/tok | PPL = 106.47 | throughput = 92,476 tok/s
+Saved results to runs/item3/results_xsa.json
+====================================================================
+=== 3. Training mode: gated_local ===
+Running on GPU: NVIDIA GeForce RTX 3090 | precision: torch.bfloat16
+Mode=gated_local | micro_batch=8 | grad_accum=8 | tokens/update=32,768 | updates=2,048 (67.1M tokens)
+Unique parameters: 29,948,118
+Loaded shared init from runs/item3/shared_init_seed17.pt (new gate params: 36, unexpected: 0)
+step    0/2048 | loss 10.9275 | lr 9.37e-06 | 28,384 tok/s | L0:+0.000 L1:+0.000 L2:+0.000 L3:+0.000 L4:+0.000 L5:+0.000
+step   64/2048 | loss 7.4183 | lr 6.00e-04 | 89,081 tok/s | L0:+0.010 L1:-0.055 L2:-0.026 L3:-0.014 L4:-0.016 L5:-0.027
+step  128/2048 | loss 6.6796 | lr 5.99e-04 | 88,942 tok/s | L0:+0.039 L1:-0.018 L2:-0.042 L3:+0.027 L4:+0.015 L5:+0.001
+step  192/2048 | loss 6.2636 | lr 5.94e-04 | 74,860 tok/s | L0:+0.012 L1:+0.010 L2:-0.053 L3:+0.063 L4:-0.019 L5:+0.012
+step  256/2048 | loss 6.1645 | lr 5.88e-04 | 74,631 tok/s | L0:-0.021 L1:+0.021 L2:-0.048 L3:+0.054 L4:-0.038 L5:-0.004
+step  320/2048 | loss 5.8902 | lr 5.78e-04 | 78,585 tok/s | L0:-0.063 L1:+0.024 L2:-0.034 L3:+0.042 L4:-0.043 L5:-0.003
+step  384/2048 | loss 5.7707 | lr 5.66e-04 | 74,758 tok/s | L0:-0.086 L1:+0.025 L2:-0.027 L3:+0.043 L4:-0.037 L5:+0.001
+step  448/2048 | loss 5.4572 | lr 5.52e-04 | 74,798 tok/s | L0:-0.095 L1:+0.027 L2:-0.020 L3:+0.054 L4:-0.016 L5:+0.005
+step  512/2048 | loss 5.5195 | lr 5.35e-04 | 89,097 tok/s | L0:-0.109 L1:+0.031 L2:-0.015 L3:+0.052 L4:+0.002 L5:+0.011
+step  576/2048 | loss 5.5047 | lr 5.16e-04 | 88,421 tok/s | L0:-0.103 L1:+0.024 L2:-0.003 L3:+0.060 L4:+0.015 L5:+0.022
+step  640/2048 | loss 5.4139 | lr 4.95e-04 | 75,260 tok/s | L0:-0.113 L1:+0.019 L2:-0.002 L3:+0.055 L4:+0.025 L5:+0.028
+step  704/2048 | loss 5.3566 | lr 4.73e-04 | 75,113 tok/s | L0:-0.103 L1:+0.017 L2:+0.002 L3:+0.063 L4:+0.040 L5:+0.039
+step  768/2048 | loss 5.2386 | lr 4.49e-04 | 74,958 tok/s | L0:-0.114 L1:+0.011 L2:+0.001 L3:+0.061 L4:+0.051 L5:+0.048
+step  832/2048 | loss 5.2131 | lr 4.24e-04 | 75,488 tok/s | L0:-0.106 L1:+0.012 L2:+0.004 L3:+0.061 L4:+0.056 L5:+0.050
+step  896/2048 | loss 5.1650 | lr 3.98e-04 | 86,415 tok/s | L0:-0.109 L1:+0.008 L2:+0.005 L3:+0.060 L4:+0.054 L5:+0.050
+step  960/2048 | loss 5.0207 | lr 3.71e-04 | 75,236 tok/s | L0:-0.101 L1:+0.004 L2:+0.008 L3:+0.058 L4:+0.064 L5:+0.051
+step 1024/2048 | loss 5.1055 | lr 3.44e-04 | 75,326 tok/s | L0:-0.099 L1:+0.002 L2:+0.013 L3:+0.059 L4:+0.063 L5:+0.053
+step 1088/2048 | loss 5.0287 | lr 3.16e-04 | 79,525 tok/s | L0:-0.100 L1:-0.002 L2:+0.015 L3:+0.054 L4:+0.063 L5:+0.054
+step 1152/2048 | loss 5.0263 | lr 2.89e-04 | 63,094 tok/s | L0:-0.093 L1:-0.005 L2:+0.019 L3:+0.054 L4:+0.063 L5:+0.057
+step 1216/2048 | loss 4.9072 | lr 2.62e-04 | 63,150 tok/s | L0:-0.099 L1:-0.005 L2:+0.022 L3:+0.051 L4:+0.061 L5:+0.052
+step 1280/2048 | loss 4.9122 | lr 2.36e-04 | 89,075 tok/s | L0:-0.094 L1:-0.006 L2:+0.022 L3:+0.049 L4:+0.059 L5:+0.051
+step 1344/2048 | loss 4.8565 | lr 2.11e-04 | 75,043 tok/s | L0:-0.105 L1:-0.010 L2:+0.027 L3:+0.050 L4:+0.061 L5:+0.053
+step 1408/2048 | loss 4.8150 | lr 1.87e-04 | 75,271 tok/s | L0:-0.100 L1:-0.013 L2:+0.028 L3:+0.048 L4:+0.057 L5:+0.047
+step 1472/2048 | loss 4.7639 | lr 1.65e-04 | 72,605 tok/s | L0:-0.096 L1:-0.015 L2:+0.030 L3:+0.047 L4:+0.055 L5:+0.046
+step 1536/2048 | loss 4.7009 | lr 1.44e-04 | 72,749 tok/s | L0:-0.094 L1:-0.017 L2:+0.030 L3:+0.045 L4:+0.057 L5:+0.046
+step 1600/2048 | loss 4.7699 | lr 1.25e-04 | 83,778 tok/s | L0:-0.093 L1:-0.018 L2:+0.034 L3:+0.041 L4:+0.056 L5:+0.046
+step 1664/2048 | loss 4.7261 | lr 1.08e-04 | 74,835 tok/s | L0:-0.094 L1:-0.021 L2:+0.033 L3:+0.041 L4:+0.052 L5:+0.044
+step 1728/2048 | loss 4.8019 | lr 9.39e-05 | 74,902 tok/s | L0:-0.090 L1:-0.022 L2:+0.034 L3:+0.037 L4:+0.055 L5:+0.045
+step 1792/2048 | loss 4.7761 | lr 8.19e-05 | 74,924 tok/s | L0:-0.092 L1:-0.025 L2:+0.032 L3:+0.035 L4:+0.053 L5:+0.044
+step 1856/2048 | loss 4.7763 | lr 7.24e-05 | 72,764 tok/s | L0:-0.093 L1:-0.026 L2:+0.033 L3:+0.033 L4:+0.056 L5:+0.043
+step 1920/2048 | loss 4.8326 | lr 6.55e-05 | 73,669 tok/s | L0:-0.093 L1:-0.027 L2:+0.034 L3:+0.031 L4:+0.054 L5:+0.039
+step 1984/2048 | loss 4.7615 | lr 6.14e-05 | 77,226 tok/s | L0:-0.092 L1:-0.029 L2:+0.034 L3:+0.030 L4:+0.054 L5:+0.041
+step 2047/2048 | loss 4.7397 | lr 6.00e-05 | 72,488 tok/s | L0:-0.093 L1:-0.031 L2:+0.033 L3:+0.029 L4:+0.052 L5:+0.040
+
+====================================================================
+FINISHED gated_local: val CE = 4.66468 nats/tok | PPL = 106.13 | throughput = 75,499 tok/s
+Saved results to runs/item3/results_gated_local.json
+====================================================================
+=== 3. Training mode: random_earlier ===
+Running on GPU: NVIDIA GeForce RTX 3090 | precision: torch.bfloat16
+Mode=random_earlier | micro_batch=8 | grad_accum=8 | tokens/update=32,768 | updates=2,048 (67.1M tokens)
+Unique parameters: 29,948,118
+Loaded shared init from runs/item3/shared_init_seed17.pt (new gate params: 36, unexpected: 0)
+step    0/2048 | loss 10.9275 | lr 9.37e-06 | 30,711 tok/s | L0:+0.000 L1:+0.000 L2:+0.000 L3:+0.000 L4:+0.000 L5:+0.000
+step   64/2048 | loss 7.4184 | lr 6.00e-04 | 74,945 tok/s | L0:+0.013 L1:-0.057 L2:-0.022 L3:-0.013 L4:-0.016 L5:-0.028
+step  128/2048 | loss 6.6798 | lr 5.99e-04 | 74,881 tok/s | L0:+0.043 L1:-0.035 L2:-0.029 L3:-0.002 L4:+0.004 L5:-0.009
+step  192/2048 | loss 6.2646 | lr 5.94e-04 | 75,034 tok/s | L0:+0.027 L1:-0.009 L2:-0.003 L3:+0.004 L4:-0.002 L5:-0.008
+step  256/2048 | loss 6.1643 | lr 5.88e-04 | 74,882 tok/s | L0:+0.026 L1:+0.011 L2:+0.012 L3:+0.013 L4:+0.003 L5:-0.002
+step  320/2048 | loss 5.8902 | lr 5.78e-04 | 75,161 tok/s | L0:+0.027 L1:+0.022 L2:+0.023 L3:+0.024 L4:+0.007 L5:+0.014
+step  384/2048 | loss 5.7708 | lr 5.66e-04 | 75,041 tok/s | L0:+0.033 L1:+0.034 L2:+0.039 L3:+0.040 L4:+0.018 L5:+0.024
+step  448/2048 | loss 5.4574 | lr 5.52e-04 | 75,085 tok/s | L0:+0.040 L1:+0.042 L2:+0.053 L3:+0.049 L4:+0.024 L5:+0.022
+step  512/2048 | loss 5.5184 | lr 5.35e-04 | 75,278 tok/s | L0:+0.037 L1:+0.046 L2:+0.051 L3:+0.047 L4:+0.034 L5:+0.021
+step  576/2048 | loss 5.5049 | lr 5.16e-04 | 75,003 tok/s | L0:+0.045 L1:+0.051 L2:+0.062 L3:+0.049 L4:+0.045 L5:+0.025
+step  640/2048 | loss 5.4140 | lr 4.95e-04 | 74,787 tok/s | L0:+0.041 L1:+0.052 L2:+0.056 L3:+0.050 L4:+0.039 L5:+0.029
+step  704/2048 | loss 5.3568 | lr 4.73e-04 | 83,215 tok/s | L0:+0.034 L1:+0.053 L2:+0.056 L3:+0.053 L4:+0.047 L5:+0.031
+step  768/2048 | loss 5.2367 | lr 4.49e-04 | 74,903 tok/s | L0:+0.039 L1:+0.050 L2:+0.058 L3:+0.048 L4:+0.057 L5:+0.032
+step  832/2048 | loss 5.2118 | lr 4.24e-04 | 74,983 tok/s | L0:+0.045 L1:+0.053 L2:+0.049 L3:+0.049 L4:+0.053 L5:+0.037
+step  896/2048 | loss 5.1632 | lr 3.98e-04 | 74,565 tok/s | L0:+0.048 L1:+0.051 L2:+0.050 L3:+0.055 L4:+0.050 L5:+0.035
+step  960/2048 | loss 5.0206 | lr 3.71e-04 | 75,042 tok/s | L0:+0.037 L1:+0.051 L2:+0.048 L3:+0.056 L4:+0.045 L5:+0.031
+step 1024/2048 | loss 5.1048 | lr 3.44e-04 | 75,098 tok/s | L0:+0.034 L1:+0.048 L2:+0.048 L3:+0.056 L4:+0.040 L5:+0.033
+step 1088/2048 | loss 5.0294 | lr 3.16e-04 | 74,996 tok/s | L0:+0.039 L1:+0.045 L2:+0.046 L3:+0.047 L4:+0.042 L5:+0.032
+step 1152/2048 | loss 5.0263 | lr 2.89e-04 | 74,856 tok/s | L0:+0.043 L1:+0.043 L2:+0.046 L3:+0.054 L4:+0.039 L5:+0.033
+step 1216/2048 | loss 4.9086 | lr 2.62e-04 | 74,841 tok/s | L0:+0.033 L1:+0.043 L2:+0.046 L3:+0.052 L4:+0.038 L5:+0.031
+step 1280/2048 | loss 4.9123 | lr 2.36e-04 | 89,164 tok/s | L0:+0.039 L1:+0.041 L2:+0.043 L3:+0.047 L4:+0.037 L5:+0.030
+step 1344/2048 | loss 4.8569 | lr 2.11e-04 | 74,926 tok/s | L0:+0.036 L1:+0.038 L2:+0.043 L3:+0.045 L4:+0.035 L5:+0.025
+step 1408/2048 | loss 4.8163 | lr 1.87e-04 | 74,749 tok/s | L0:+0.036 L1:+0.036 L2:+0.040 L3:+0.039 L4:+0.029 L5:+0.021
+step 1472/2048 | loss 4.7653 | lr 1.65e-04 | 76,785 tok/s | L0:+0.034 L1:+0.036 L2:+0.040 L3:+0.040 L4:+0.038 L5:+0.019
+step 1536/2048 | loss 4.7015 | lr 1.44e-04 | 74,987 tok/s | L0:+0.033 L1:+0.036 L2:+0.036 L3:+0.041 L4:+0.034 L5:+0.019
+step 1600/2048 | loss 4.7718 | lr 1.25e-04 | 74,998 tok/s | L0:+0.028 L1:+0.032 L2:+0.036 L3:+0.041 L4:+0.032 L5:+0.019
+step 1664/2048 | loss 4.7274 | lr 1.08e-04 | 75,009 tok/s | L0:+0.026 L1:+0.029 L2:+0.035 L3:+0.038 L4:+0.029 L5:+0.019
+step 1728/2048 | loss 4.8026 | lr 9.39e-05 | 74,959 tok/s | L0:+0.026 L1:+0.026 L2:+0.033 L3:+0.035 L4:+0.031 L5:+0.021
+step 1792/2048 | loss 4.7772 | lr 8.19e-05 | 75,054 tok/s | L0:+0.022 L1:+0.022 L2:+0.030 L3:+0.031 L4:+0.028 L5:+0.018
+step 1856/2048 | loss 4.7777 | lr 7.24e-05 | 74,954 tok/s | L0:+0.024 L1:+0.022 L2:+0.032 L3:+0.031 L4:+0.029 L5:+0.017
+step 1920/2048 | loss 4.8343 | lr 6.55e-05 | 75,041 tok/s | L0:+0.021 L1:+0.022 L2:+0.029 L3:+0.031 L4:+0.026 L5:+0.015
+step 1984/2048 | loss 4.7603 | lr 6.14e-05 | 74,913 tok/s | L0:+0.021 L1:+0.021 L2:+0.029 L3:+0.029 L4:+0.024 L5:+0.017
+step 2047/2048 | loss 4.7406 | lr 6.00e-05 | 74,918 tok/s | L0:+0.020 L1:+0.019 L2:+0.028 L3:+0.028 L4:+0.022 L5:+0.014
+
+====================================================================
+FINISHED random_earlier: val CE = 4.66485 nats/tok | PPL = 106.15 | throughput = 75,936 tok/s
+Saved results to runs/item3/results_random_earlier.json
+====================================================================
+=== 4. Paired-window bootstrap comparison (2,000 resamples, seed 2026) ===
+
+Baseline (xsa): CE = 4.66783 | PPL = 106.47 | 92,476 tok/s
+--------------------------------------------------------------------------------------------
+Method              CE (nats)      PPL   Δ vs XSA         95% Bootstrap CI        tok/s  Rel Speed
+--------------------------------------------------------------------------------------------
+gated_local           4.66468   106.13   -0.00316 [-0.00521, -0.00106]       75,499    81.64%
+random_earlier        4.66485   106.15   -0.00299 [-0.00449, -0.00144]       75,936    82.11%

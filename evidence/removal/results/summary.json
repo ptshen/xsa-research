@@ -1,0 +1,193 @@
+{
+  "results": [
+    {
+      "attention": "sa",
+      "cross_entropy": 4.891569539904594,
+      "perplexity": 133.1624138395331,
+      "fraction_of_sa_xsa_gap_recovered": 0.0,
+      "minus_sa": 0.0,
+      "minus_sa_window_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "minus_xsa": 0.0933489128947258,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.07923699840903282,
+        0.10899817254394292
+      ],
+      "tag": "sa",
+      "kind": "sa",
+      "label": "SA",
+      "parameter": null,
+      "removed_fraction": 0.0
+    },
+    {
+      "attention": "xsa",
+      "cross_entropy": 4.798220627009869,
+      "perplexity": 121.29439741095135,
+      "fraction_of_sa_xsa_gap_recovered": 1.0,
+      "minus_sa": -0.0933489128947258,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.10899817254394292,
+        -0.07923699840903282
+      ],
+      "minus_xsa": 0.0,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "tag": "xsa",
+      "kind": "xsa",
+      "label": "XSA",
+      "parameter": null,
+      "removed_fraction": 1.0
+    },
+    {
+      "attention": "alignment_cap",
+      "cross_entropy": 4.837237522006035,
+      "perplexity": 126.12046504681291,
+      "fraction_of_sa_xsa_gap_recovered": 0.5820316082291443,
+      "minus_sa": -0.05433201789855957,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.0635437024757266,
+        -0.04490845315158368
+      ],
+      "minus_xsa": 0.03901689499616623,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.030642099678516388,
+        0.048023687675595284
+      ],
+      "tag": "tau050",
+      "kind": "alignment_cap",
+      "label": "Cap \u03c4=0.50",
+      "parameter": 0.5,
+      "removed_fraction": 0.7170249723372608
+    },
+    {
+      "attention": "partial_xsa",
+      "cross_entropy": 4.848809592425823,
+      "perplexity": 127.58841719107394,
+      "fraction_of_sa_xsa_gap_recovered": 0.4580658322930201,
+      "minus_sa": -0.04275994747877121,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.0516596507281065,
+        -0.03408045358955861
+      ],
+      "minus_xsa": 0.05058896541595459,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.040834254771471026,
+        0.06099850088357924
+      ],
+      "tag": "bmatch",
+      "kind": "partial_xsa",
+      "label": "Fixed \u03b2, matched to \u03c4=0.50",
+      "parameter": 0.717,
+      "removed_fraction": 0.717
+    },
+    {
+      "attention": "partial_xsa",
+      "cross_entropy": 4.887929372489452,
+      "perplexity": 132.6785615457161,
+      "fraction_of_sa_xsa_gap_recovered": 0.038995284489785724,
+      "minus_sa": -0.0036401674151420593,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.009224482625722886,
+        0.0024524161592125865
+      ],
+      "minus_xsa": 0.08970874547958374,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.07509168460965157,
+        0.1061385603621602
+      ],
+      "tag": "beta050",
+      "kind": "partial_xsa",
+      "label": "Fixed \u03b2=0.50",
+      "parameter": 0.5,
+      "removed_fraction": 0.5
+    },
+    {
+      "attention": "partial_xsa",
+      "cross_entropy": 4.860740430653095,
+      "perplexity": 129.1197709582968,
+      "fraction_of_sa_xsa_gap_recovered": 0.3302567571008212,
+      "minus_sa": -0.030829109251499176,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.03906063549220562,
+        -0.022479777038097382
+      ],
+      "minus_xsa": 0.06251980364322662,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.051851324178278445,
+        0.07355328686535358
+      ],
+      "tag": "beta075",
+      "kind": "partial_xsa",
+      "label": "Fixed \u03b2=0.75",
+      "parameter": 0.75,
+      "removed_fraction": 0.75
+    },
+    {
+      "attention": "partial_xsa",
+      "cross_entropy": 4.7880441173911095,
+      "perplexity": 120.06630326352139,
+      "fraction_of_sa_xsa_gap_recovered": 1.1090158342843874,
+      "minus_sa": -0.10352542251348495,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.11915761213749647,
+        -0.0898840680718422
+      ],
+      "minus_xsa": -0.010176509618759155,
+      "minus_xsa_window_bootstrap_95ci": [
+        -0.016605447605252267,
+        -0.004126832075417046
+      ],
+      "tag": "beta090",
+      "kind": "partial_xsa",
+      "label": "Fixed \u03b2=0.90",
+      "parameter": 0.9,
+      "removed_fraction": 0.9
+    },
+    {
+      "attention": "alignment_cap",
+      "cross_entropy": 4.852270416915417,
+      "perplexity": 128.03074327485936,
+      "fraction_of_sa_xsa_gap_recovered": 0.4209917584524768,
+      "minus_sa": -0.039299122989177704,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.04781132228672504,
+        -0.030967311747372155
+      ],
+      "minus_xsa": 0.054049789905548096,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.044201858527958396,
+        0.06390937827527522
+      ],
+      "tag": "tau060",
+      "kind": "alignment_cap",
+      "label": "Cap \u03c4=0.60",
+      "parameter": 0.6,
+      "removed_fraction": 0.6763263765688085
+    }
+  ],
+  "matched_beta": {
+    "beta": 0.717,
+    "beta_unrounded": 0.7170249690560384,
+    "rule": "Predeclared matching rule: the fixed beta removing the same total self-component\n    magnitude as the cap on its own trained activations, sum(beta_eff |c|) / sum(|c|),\n    pooled over all analysis tokens, layers and heads (equal token counts per head).",
+    "secondary_token_mean_effective_beta": 0.6094318425193705,
+    "source_run": "runs/removal-tau050-s17",
+    "source_checkpoint_sha256": "6e655bf810035f94c04c68668b45ec3d78e38ac8b616f454c7e86d778fdb5f9a",
+    "analysis_windows": 64,
+    "tokens_per_head": 32768
+  },
+  "reproduction_of_direction_a_tau050": {
+    "cross_entropy_new": 4.837237522006035,
+    "cross_entropy_recorded": 4.814513556659222,
+    "cross_entropy_difference": 0.022723965346813202,
+    "same_comparison_config": true
+  },
+  "baselines": "mechanism-stage SA/XSA (same account, data, initialization, batch order)",
+  "primary_metric": "token-weighted held-out CE (nats/token)",
+  "training_seeds": 1,
+  "selection_data": "validation",
+  "uncertainty_note": "2000 paired window resamples, RNG 2026; windows share documents so intervals may be optimistic; no training-seed variability (rerun differences up to ~0.005 nats); no untouched test."
+}

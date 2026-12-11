@@ -1,0 +1,3 @@
+ERROR tests/test_mechanism.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.84s

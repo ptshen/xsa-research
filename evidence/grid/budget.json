@@ -1,0 +1,8 @@
+{
+  "gpu_seconds": 26400,
+  "verification_gpu_seconds": 1800,
+  "intervention_gpu_seconds": 1200,
+  "cpu_seconds": 3000,
+  "project_bytes": 12884901888,
+  "authorization": "2026-12-08, user dyf2101 approved: grid stage per GRID_PROTOCOL.md (cap tau 0.05/0.10/0.20/0.35 on seeds 17/29/43; inverse gate gamma 0.25/1/4 on seeds 17/29; 18 pilot runs) plus frozen-checkpoint interventions; one sequential training chain; ~3.7 GPU-h expected. Reservations: 18 x 1200 s training + 1200 s verification + 1200 s interventions = 24000 GPU-s, 2400 s slack (26400). CPU: one 2400 s collection, 600 s slack (3000). Project cap 12 GiB unchanged; user approved archiving seven finished checkpoints (seeds nmsa/nrxsa/bmatch s29/s43, removal beta075 s17) to the user's Mac, hash-verified, before submission."
+}

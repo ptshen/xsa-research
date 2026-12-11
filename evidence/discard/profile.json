@@ -1,0 +1,213 @@
+{
+  "config": {
+    "label": "scaled-down pilot; one exploratory paired seed",
+    "seed": 17,
+    "data_seed": 1017,
+    "eval_seed": 2017,
+    "data_kind": "fineweb",
+    "model": {
+      "vocab_size": 50304,
+      "n_layers": 6,
+      "d_model": 384,
+      "n_heads": 6,
+      "head_dim": 64,
+      "seq_len": 512,
+      "attention_type": "sa",
+      "dropout": 0.0,
+      "bias": false,
+      "rope_base": 10000.0,
+      "projection_eps": 1e-12,
+      "projection_precision": "float32",
+      "backend": "sdpa"
+    },
+    "train": {
+      "updates": 2048,
+      "microbatch_sequences": 8,
+      "accumulation_steps": 8,
+      "learning_rate": 0.0006,
+      "min_lr_ratio": 0.1,
+      "warmup_updates": 64,
+      "weight_decay": 0.1,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "grad_clip": 1.0,
+      "precision": "bfloat16",
+      "eval_interval": 128,
+      "eval_windows": 64,
+      "checkpoint_interval": 64
+    }
+  },
+  "software": {
+    "python": "3.11.5",
+    "packages": {
+      "torch": "2.10.0+cu128",
+      "numpy": "2.4.6",
+      "tiktoken": "0.9.0",
+      "matplotlib": "3.10.5",
+      "pytest": "9.2.0",
+      "huggingface-hub": "1.33.0",
+      "pyarrow": "26.0.1"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "results": [
+    {
+      "attention": "sa_null",
+      "alignment_tau": null,
+      "similarity_lambda": null,
+      "query_chunk_size": null,
+      "attention_backend": "sdpa",
+      "dispatched_operators": [
+        "aten::_scaled_dot_product_efficient_attention",
+        "aten::_scaled_dot_product_efficient_attention_backward",
+        "aten::scaled_dot_product_attention"
+      ],
+      "scope": "full_model",
+      "batch": 8,
+      "context": 512,
+      "parameters": 29938944,
+      "precision": "bfloat16; fp32 operator reductions",
+      "compiled": false,
+      "first_step_seconds": 0.7712683472782373,
+      "compilation_including_first_step_seconds": 0.0,
+      "warmup_steps": 3,
+      "measured_steps": 12,
+      "step_seconds": [
+        0.03406556695699692,
+        0.0340791679918766,
+        0.03404532792046666,
+        0.03375945705920458,
+        0.033607736229896545,
+        0.03356712590903044,
+        0.0335332858376205,
+        0.033611616119742393,
+        0.033672195859253407,
+        0.03380314679816365,
+        0.0338259469717741,
+        0.0337761165574193
+      ],
+      "mean_forward_backward_seconds": 0.03377889085095376,
+      "optimizer_step_seconds": 0.0036305809238304696,
+      "forward_backward_tokens_per_second": 121259.16206287597,
+      "estimated_config_update_seconds": 0.25915797566995025,
+      "measured_full_update_seconds": [
+        0.25920397602021694,
+        0.2592905559577048,
+        0.258979395031929
+      ],
+      "estimated_run_gpu_hours": 0.1474320928255717,
+      "peak_allocated_bytes": 4105091584,
+      "peak_reserved_bytes": 4313841664,
+      "timing_excludes": "data I/O, evaluation, checkpoints; no diagnostic matrices; compilation separately reported"
+    },
+    {
+      "attention": "xsa_null",
+      "alignment_tau": null,
+      "similarity_lambda": null,
+      "query_chunk_size": null,
+      "attention_backend": "sdpa",
+      "dispatched_operators": [
+        "aten::_scaled_dot_product_efficient_attention",
+        "aten::_scaled_dot_product_efficient_attention_backward",
+        "aten::scaled_dot_product_attention"
+      ],
+      "scope": "full_model",
+      "batch": 8,
+      "context": 512,
+      "parameters": 29938944,
+      "precision": "bfloat16; fp32 operator reductions",
+      "compiled": false,
+      "first_step_seconds": 0.11186240706592798,
+      "compilation_including_first_step_seconds": 0.0,
+      "warmup_steps": 3,
+      "measured_steps": 12,
+      "step_seconds": [
+        0.03848895290866494,
+        0.03842314286157489,
+        0.03841422311961651,
+        0.038552382960915565,
+        0.03840178297832608,
+        0.03861357318237424,
+        0.0383961028419435,
+        0.038407922722399235,
+        0.03843538276851177,
+        0.03839413169771433,
+        0.038406692910939455,
+        0.03846159344539046
+      ],
+      "mean_forward_backward_seconds": 0.03844965703319758,
+      "optimizer_step_seconds": 0.003613201668485999,
+      "forward_backward_tokens_per_second": 106528.90860543952,
+      "estimated_config_update_seconds": 0.2905092475314935,
+      "measured_full_update_seconds": [
+        0.2904275138862431,
+        0.2905994048342109,
+        0.29050082387402654
+      ],
+      "estimated_run_gpu_hours": 0.16526748304013852,
+      "peak_allocated_bytes": 4484665856,
+      "peak_reserved_bytes": 5104467968,
+      "timing_excludes": "data I/O, evaluation, checkpoints; no diagnostic matrices; compilation separately reported"
+    },
+    {
+      "attention": "xsa_prev",
+      "alignment_tau": null,
+      "similarity_lambda": null,
+      "query_chunk_size": null,
+      "attention_backend": "sdpa",
+      "dispatched_operators": [
+        "aten::_scaled_dot_product_flash_attention",
+        "aten::_scaled_dot_product_flash_attention_backward",
+        "aten::scaled_dot_product_attention"
+      ],
+      "scope": "full_model",
+      "batch": 8,
+      "context": 512,
+      "parameters": 29938944,
+      "precision": "bfloat16; fp32 operator reductions",
+      "compiled": false,
+      "first_step_seconds": 0.04603958036750555,
+      "compilation_including_first_step_seconds": 0.0,
+      "warmup_steps": 3,
+      "measured_steps": 12,
+      "step_seconds": [
+        0.03733001882210374,
+        0.03729082923382521,
+        0.03731150925159454,
+        0.03733648918569088,
+        0.0372907891869545,
+        0.03730891877785325,
+        0.037287648767232895,
+        0.0373252690769732,
+        0.03731280891224742,
+        0.03729200875386596,
+        0.03730505891144276,
+        0.03777691023424268
+      ],
+      "mean_forward_backward_seconds": 0.03734735492616892,
+      "optimizer_step_seconds": 0.0036156916758045554,
+      "forward_backward_tokens_per_second": 109673.0948710366,
+      "estimated_config_update_seconds": 0.28139252308756113,
+      "measured_full_update_seconds": [
+        0.28138800291344523,
+        0.28143146308138967,
+        0.2813581032678485
+      ],
+      "estimated_run_gpu_hours": 0.16008107980092368,
+      "peak_allocated_bytes": 4518167040,
+      "peak_reserved_bytes": 5328863232,
+      "timing_excludes": "data I/O, evaluation, checkpoints; no diagnostic matrices; compilation separately reported"
+    }
+  ],
+  "scientific_result": false,
+  "projection_precision_effect": {
+    "native_max_abs_error_vs_fp32": 0.016069889068603516,
+    "safe_max_abs_error_vs_fp32": 0.015180110931396484,
+    "native_max_abs_cosine": 0.002591595519334078,
+    "safe_max_abs_cosine": 0.000824387650936842
+  },
+  "estimate_assumptions": "same GPU and microbatch as measured; linear accumulation extrapolation; add overhead/contingency; pilot throughput is not a billion-parameter measurement"
+}

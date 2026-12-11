@@ -1,0 +1,7 @@
+{
+  "gpu_seconds": 9000,
+  "verification_gpu_seconds": 1200,
+  "cpu_seconds": 1800,
+  "project_bytes": 12884901888,
+  "authorization": "2026-12-08, user dyf2101 approved: six seed-17 pilot runs (fixed beta 0.5/0.75/0.9, matched beta, cap tau 0.5/0.6), each >=1200 s walltime, + 600 s verification = 7800 s reserved, 600 s slack (8400 GPU-s). CPU: one 1200 s collection, 600 s slack (1800 CPU-s). Project cap 12 GiB unchanged. Revision 2026-12-08 (user approved): verify job 14310814 failed (removal_beta counted as architecture; fixed) and its dependents were cancelled before starting. Jobs sacct confirms CANCELLED with 0 s elapsed no longer count against the budget; +600 GPU-s (gpu 9000, verification 1200) for a second verification."
+}

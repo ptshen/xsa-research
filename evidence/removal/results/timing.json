@@ -1,0 +1,50 @@
+[
+  {
+    "run": "runs/mechanism-sa-s17",
+    "training_loop_seconds": 545.7796889869496,
+    "training_loop_tokens_per_second": 122959.62153623615,
+    "peak_training_allocated_bytes": 3870781440
+  },
+  {
+    "run": "runs/mechanism-xsa-s17",
+    "training_loop_seconds": 608.836069046054,
+    "training_loop_tokens_per_second": 110224.84936733225,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/removal-tau050-s17",
+    "training_loop_seconds": 666.6610274901614,
+    "training_loop_tokens_per_second": 100664.14749434321,
+    "peak_training_allocated_bytes": 4029444096
+  },
+  {
+    "run": "runs/removal-bmatch-s17",
+    "training_loop_seconds": 654.4742881362326,
+    "training_loop_tokens_per_second": 102538.57976775231,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/removal-beta050-s17",
+    "training_loop_seconds": 643.906284077093,
+    "training_loop_tokens_per_second": 104221.47703712308,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/removal-beta075-s17",
+    "training_loop_seconds": 628.5341901839711,
+    "training_loop_tokens_per_second": 106770.42720676392,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/removal-beta090-s17",
+    "training_loop_seconds": 625.8952490920201,
+    "training_loop_tokens_per_second": 107220.59976865801,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/removal-tau060-s17",
+    "training_loop_seconds": 648.6893808208406,
+    "training_loop_tokens_per_second": 103453.00229068275,
+    "peak_training_allocated_bytes": 4029444096
+  }
+]

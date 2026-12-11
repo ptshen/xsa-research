@@ -1,0 +1,1470 @@
+{
+  "collected": true,
+  "source_sha256": {
+    "SEEDS_PROTOCOL.md": "26314714325caaf440bae72f3ca8a7bd489f7de00d15e22c45323a5ef6e408b9",
+    "configs/mechanism_nmsa.json": "7ffb18b2fc4893a9292e6f62a264e9c015961c1fdef77fbf48a129966af19c48",
+    "configs/mechanism_nrxsa.json": "32405a63f14598e1a973eebaab4a20a2467c0aff206ec87b5eab97178f25b7ff",
+    "configs/mechanism_sa.json": "b2c97f7cf8dfe0540db48fa076c6c45a63ccf5411cab4dad5bab59a6476dde3f",
+    "configs/mechanism_xsa.json": "d12320f6cb578c700e198fdaf5c0a52756105b5eec64c03a9813b0299a8357d8",
+    "configs/pilot.json": "fb4bcc3fa3b3b5c527929bb887f05f821f73699a235d5326734e1df02dca2767",
+    "configs/removal_beta050.json": "1598242e970be637b59eeb2395dba7141b114a3a70fb9fd23f61a579252d3f4a",
+    "configs/removal_beta090.json": "d9e53c2846838d69873a9666e9e520f76d355135faf0fbf26f2ed505fa9141a2",
+    "configs/removal_tau050.json": "415e0530d0ed47d514d3df4d1a76ed80d7539cf1a80aa248a9ebd65ecad9848f",
+    "evidence/seeds/budget.json": "75ea7d60e23582129fd030036043f17f8586b9968541fc6b540501b4ff210a91",
+    "slurm/seeds_collect.sbatch": "35faf4bc8f68a765afa99f59b60ab8ed402343e82359eb08b969f6ce7bdff66c",
+    "slurm/seeds_train.sbatch": "21e3db4a6e55230f71eb579737a1d9d713989429f923d76409d2e31927986ec2",
+    "slurm/seeds_verify.sbatch": "66718074d46f4d0869a42f004d887655400fbd06072825be18af9da8116578f8",
+    "slurm/train.sbatch": "7cda28549a6c79c286c3ce357288f3aded97671cf49f58bfa9ebaaa1381c7e15",
+    "tests/test_alignment_cap.py": "6abbba33cc4e2e85e218b24dafb1c53bdc8546da68f7673abe2f23de091fbd4f",
+    "tests/test_analysis.py": "e4d4f7ebef617f8ecffe280af106e527192d9bca9bd143938d7bf482638f2912",
+    "tests/test_direction_a_screen.py": "83497e36ef9f017d750cf87502f73d0ac58218020b42763f27cc127408aa3f7a",
+    "tests/test_direction_bc_screen.py": "63816343f4405a8735a797765152799bc3d5e9d684c8a28992676f61c8a34250",
+    "tests/test_directions_bc.py": "51e1ed88290338d159084e5bb9165ac6b601fb6604e830fd0d5b3b25ca4de4ef",
+    "tests/test_mechanism.py": "9eccf5dc1e1424640e0ad5b0cc88912d36fb865d68f219eb8cc06389bc0476ab",
+    "tests/test_mechanism_stage.py": "5be2b4d35fb88a5c059f343f0c15bbe540e97cceb86773298cb78b3932e4ca42",
+    "tests/test_model.py": "ee14fc5559b30dbda9c3df548c1778c828c3feb66563d2a3ed3b0465264bce39",
+    "tests/test_pilot_gate.py": "204da689612f863de5e474bce56d72374ac7922a17f0d028ce4acb0773d5f23b",
+    "tests/test_pipeline.py": "eb12b55546e0e5594cbb6ed0700810417e613f83e1d0bf2360bb8d63f4504d8e",
+    "tests/test_removal.py": "8261d99d896813b405af4bac869c1fe493a89ecd245a80f0c3afb9347b84ce79",
+    "tests/test_removal_stage.py": "50e5a9d31dd03f7336279839d725d37198675580ef6783c6a85d49bc30237128",
+    "tests/test_seeds_stage.py": "bec33e40086858e58ccbafaf3083dfca78d20e2e666d925c3952fde93756a54a",
+    "tests/test_signal.py": "8d6d618423785f0af3d40fd71904784dba4b316fc8aff1cd3ad44cbd66e26006",
+    "tests/test_submission.py": "566d9fa2f427f19b4cb4473c4d5d68cc98fb94c26335bc8198f9ee8e92180e24",
+    "xsa/__init__.py": "af462f57faea46d513b91310656a1817cdbdb84beda4fe3bd1400526110d9631",
+    "xsa/bc_submission.py": "84adad4bd5331d18b237299e6c1d7e04b30d2ddb48ecbc5f6ead0f29ba6169f4",
+    "xsa/benchmark.py": "b014c43df392318d511a5bc5bbeabbd29f0ca3cd434744fbed23ea95f2fee428",
+    "xsa/collect.py": "36036f92ea8e37db2cc825f9946caf077cf0f71284087ad9104479a4373c39f2",
+    "xsa/config.py": "25b20f9cf29a70841c8951aa152032f00c3e65fbed934202e5c2f3ed3bb998e9",
+    "xsa/data.py": "c7a124cf34d580f33f84a1528d2c98a372a65b0fefae229ae544d5095d388ef5",
+    "xsa/diagnostics.py": "ad1b32218a419a90a9492449dd5071e9a66f1bee2afec7f765f1e8aca31b2b41",
+    "xsa/direction_a.py": "4dfd76063bdde2441756785f2890cd89f16e18e3fe1a6d1f9b754de114cc84ee",
+    "xsa/direction_bc.py": "7d84418bc9e9c33ce22f2adc23ea32153aba7750f65cdf87e0d6058dcee3b3b7",
+    "xsa/downstream.py": "b43237a9c00e1686404b55422c8902ab24d069810fc1947663be7e1a0c37856d",
+    "xsa/evaluate.py": "5f1223b29eaac4ee19cc65a89b4b53ff27fd1e144f047fbdb2d6a082863e3ecc",
+    "xsa/initialize.py": "272fde8b135be19ec93ee8c882f9d97f629d21e04a28c161988ba22badf4b589",
+    "xsa/mechanism.py": "4ae8c29dc2cf99b73b60fd5ed80f6ab61ea81a13a3ca8a00370461ad0a09c7b3",
+    "xsa/mechanism_analysis.py": "f28e59d2cb0806c37a3a746273a2632b84fbdcea25ce93fef9bb491d6349b881",
+    "xsa/mechanism_submission.py": "660b0fec31a3437fd18b67c0a63c00742e8724fc680921dd203c8aa067b0e8eb",
+    "xsa/model.py": "40778b45e9eb48e37fd0d279f3576d5e9e43fdb26f248bcaa7826b8a897c8f31",
+    "xsa/pilot.py": "84be03eea63f7510ab297ac38e059d8d5e7f4437ee29c2e8e9620126f39555bc",
+    "xsa/removal.py": "69a6874c1079ccebc938274e922f038094c914b4c604a257fc532d502beed8a8",
+    "xsa/removal_submission.py": "5e17ed397b54521acea9251935e8dd1c2b7337aae360af246dc1959c9e3d9729",
+    "xsa/seeds.py": "5ec72f333412ba33c098fd7c110834110387114d9e264c9163ae5f58726560bf",
+    "xsa/seeds_submission.py": "b39229ef5208049e70ed3b0a3ba55a6d2e198e779c9b7ba7b5b6a7a0e68d4851",
+    "xsa/smoke.py": "cc9d7856ff92e5def71ccabf7e310112442bbce423217bd571a9e92515158568",
+    "xsa/stage_submission.py": "bb5ec63c417562529d5bb6ababc4d8700051b913273ff29dea4d500563396772",
+    "xsa/submission.py": "f2724516f47ace1bf1aeb5f8e83c55364b61828d897bb0d9d1790d6fe3b8e562",
+    "xsa/train.py": "7f8eff7c90c7c123ae5377ee50558f76875db23b50446c62515c79d03f92d977"
+  },
+  "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+  "summary": {
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "cross_entropy": {
+      "sa": {
+        "values": [
+          4.891569539904594,
+          4.90161969512701,
+          4.90008707344532
+        ],
+        "mean": 4.897758769492309,
+        "sd": 0.0054145317869481015,
+        "min": 4.891569539904594,
+        "max": 4.90161969512701,
+        "t_95ci": [
+          4.884308326888374,
+          4.911209212096243
+        ]
+      },
+      "xsa": {
+        "values": [
+          4.798220627009869,
+          4.820424593985081,
+          4.811163611710072
+        ],
+        "mean": 4.80993627756834,
+        "sd": 0.01115274850342604,
+        "min": 4.798220627009869,
+        "max": 4.820424593985081,
+        "t_95ci": [
+          4.782231314420271,
+          4.83764124071641
+        ]
+      },
+      "nmsa": {
+        "values": [
+          4.88592928647995,
+          4.914632119238377,
+          4.886512972414494
+        ],
+        "mean": 4.895691459377606,
+        "sd": 0.01640568862585723,
+        "min": 4.88592928647995,
+        "max": 4.914632119238377,
+        "t_95ci": [
+          4.854937469573349,
+          4.936445449181864
+        ]
+      },
+      "nrxsa": {
+        "values": [
+          4.793305188417435,
+          4.819956839084625,
+          4.809741973876953
+        ],
+        "mean": 4.807668000459671,
+        "sd": 0.013446324595337726,
+        "min": 4.793305188417435,
+        "max": 4.819956839084625,
+        "t_95ci": [
+          4.774265478446701,
+          4.841070522472641
+        ]
+      },
+      "beta090": {
+        "values": [
+          4.7880441173911095,
+          4.8282918110489845,
+          4.813177011907101
+        ],
+        "mean": 4.809837646782398,
+        "sd": 0.020330586090213886,
+        "min": 4.7880441173911095,
+        "max": 4.8282918110489845,
+        "t_95ci": [
+          4.759333671171812,
+          4.860341622392984
+        ]
+      },
+      "tau050": {
+        "values": [
+          4.837237522006035,
+          4.840544149279594,
+          4.828721821308136
+        ],
+        "mean": 4.835501164197922,
+        "sd": 0.006099431407477964,
+        "min": 4.828721821308136,
+        "max": 4.840544149279594,
+        "t_95ci": [
+          4.820349336617801,
+          4.850652991778042
+        ]
+      },
+      "bmatch": {
+        "values": [
+          4.848809592425823,
+          4.856832839548588,
+          4.808428950607777
+        ],
+        "mean": 4.838023794194062,
+        "sd": 0.0259419389940456,
+        "min": 4.808428950607777,
+        "max": 4.856832839548588,
+        "t_95ci": [
+          4.773580445220603,
+          4.902467143167521
+        ]
+      }
+    },
+    "gap_recovered": {
+      "sa": {
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "t_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "xsa": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "t_95ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "nmsa": {
+        "values": [
+          0.060421200951801805,
+          -0.16026119714563147,
+          0.1526492645016529
+        ],
+        "mean": 0.017603089435941077,
+        "sd": 0.1607895589191589,
+        "min": -0.16026119714563147,
+        "max": 0.1526492645016529,
+        "t_95ci": [
+          -0.3818203175458646,
+          0.41702649641774675
+        ]
+      },
+      "nrxsa": {
+        "values": [
+          1.0526566238428219,
+          1.0057608758887786,
+          1.015987207485816
+        ],
+        "mean": 1.024801569072472,
+        "sd": 0.024659126539225345,
+        "min": 1.0057608758887786,
+        "max": 1.0526566238428219,
+        "t_95ci": [
+          0.9635449028952553,
+          1.0860582352496888
+        ]
+      },
+      "beta090": {
+        "values": [
+          1.1090158342843874,
+          0.9031072447320208,
+          0.9773580542441813
+        ],
+        "mean": 0.9964937110868632,
+        "sd": 0.10427951301651686,
+        "min": 0.9031072447320208,
+        "max": 1.1090158342843874,
+        "t_95ci": [
+          0.7374490402298322,
+          1.2555383819438943
+        ]
+      },
+      "tau050": {
+        "values": [
+          0.5820316082291443,
+          0.7522072759125631,
+          0.8025469403076052
+        ],
+        "mean": 0.7122619414831042,
+        "sd": 0.11555723788421672,
+        "min": 0.5820316082291443,
+        "max": 0.8025469403076052,
+        "t_95ci": [
+          0.42520184897842184,
+          0.9993220339877865
+        ]
+      },
+      "bmatch": {
+        "values": [
+          0.4580658322930201,
+          0.5515955389985265,
+          1.030752976199204
+        ],
+        "mean": 0.6801381158302503,
+        "sd": 0.30722147832265934,
+        "min": 0.4580658322930201,
+        "max": 1.030752976199204,
+        "t_95ci": [
+          -0.08304234435945579,
+          1.4433185760199563
+        ]
+      }
+    },
+    "contrasts": {
+      "xsa_minus_sa": {
+        "values": [
+          -0.0933489128947258,
+          -0.08119510114192963,
+          -0.08892346173524857
+        ],
+        "mean": -0.087822491923968,
+        "sd": 0.006151250760992839,
+        "min": -0.0933489128947258,
+        "max": -0.08119510114192963,
+        "t_95ci": [
+          -0.1031030459143579,
+          -0.0725419379335781
+        ]
+      },
+      "nmsa_minus_sa": {
+        "values": [
+          -0.00564025342464447,
+          0.013012424111366272,
+          -0.013574101030826569
+        ],
+        "mean": -0.002067310114701589,
+        "sd": 0.013648636294742496,
+        "min": -0.013574101030826569,
+        "max": 0.013012424111366272,
+        "t_95ci": [
+          -0.035972402249710815,
+          0.03183778202030763
+        ]
+      },
+      "nrxsa_minus_xsa": {
+        "values": [
+          -0.0049154385924339294,
+          -0.00046775490045547485,
+          -0.0014216378331184387
+        ],
+        "mean": -0.002268277108669281,
+        "sd": 0.0023415958453908555,
+        "min": -0.0049154385924339294,
+        "max": -0.00046775490045547485,
+        "t_95ci": [
+          -0.00808512365410136,
+          0.0035485694367627975
+        ]
+      },
+      "beta090_minus_xsa": {
+        "values": [
+          -0.010176509618759155,
+          0.007867217063903809,
+          0.0020134001970291138
+        ],
+        "mean": -9.863078594207764e-05,
+        "sd": 0.009205407340494692,
+        "min": -0.010176509618759155,
+        "max": 0.007867217063903809,
+        "t_95ci": [
+          -0.022966130313348248,
+          0.022768868741464093
+        ]
+      },
+      "bmatch_minus_tau050": {
+        "values": [
+          0.01157207041978836,
+          0.016288690268993378,
+          -0.020292870700359344
+        ],
+        "mean": 0.002522629996140798,
+        "sd": 0.019899043437423755,
+        "min": -0.020292870700359344,
+        "max": 0.016288690268993378,
+        "t_95ci": [
+          -0.04690933423638049,
+          0.05195459422866209
+        ]
+      },
+      "tau050_minus_xsa": {
+        "values": [
+          0.03901689499616623,
+          0.020119555294513702,
+          0.017558209598064423
+        ],
+        "mean": 0.02556488662958145,
+        "sd": 0.0117199624472598,
+        "min": 0.017558209598064423,
+        "max": 0.03901689499616623,
+        "t_95ci": [
+          -0.003549114067049216,
+          0.05467888732621212
+        ]
+      }
+    },
+    "matched_beta": {
+      "values": [
+        0.717,
+        0.7351,
+        0.7234
+      ],
+      "mean": 0.7251666666666666,
+      "sd": 0.009178416711684715,
+      "min": 0.717,
+      "max": 0.7351,
+      "t_95ci": [
+        0.7023662155781537,
+        0.7479671177551795
+      ]
+    },
+    "cap_removed_fraction": {
+      "values": [
+        0.7170249723372608,
+        0.7351466077246025,
+        0.723355875103267
+      ],
+      "mean": 0.7251758183883767,
+      "sd": 0.009196877864183073,
+      "min": 0.7170249723372608,
+      "max": 0.7351466077246025,
+      "t_95ci": [
+        0.7023295072547385,
+        0.748022129522015
+      ]
+    },
+    "verdicts": {
+      "xsa_beats_sa_every_seed": true,
+      "norm_vs_direction": "replicates",
+      "beta090_vs_xsa": "no consistent difference",
+      "cap_vs_matched_beta": "no consistent difference",
+      "matched_beta": "stable"
+    },
+    "per_seed_rows": {
+      "17": [
+        {
+          "attention": "sa",
+          "cross_entropy": 4.891569539904594,
+          "perplexity": 133.1624138395331,
+          "fraction_of_sa_xsa_gap_recovered": 0.0,
+          "minus_sa": 0.0,
+          "minus_sa_window_bootstrap_95ci": [
+            0.0,
+            0.0
+          ],
+          "minus_xsa": 0.0933489128947258,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.07923699840903282,
+            0.10899817254394292
+          ],
+          "tag": "sa",
+          "label": "SA",
+          "seed": 17,
+          "parameter": null
+        },
+        {
+          "attention": "xsa",
+          "cross_entropy": 4.798220627009869,
+          "perplexity": 121.29439741095135,
+          "fraction_of_sa_xsa_gap_recovered": 1.0,
+          "minus_sa": -0.0933489128947258,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.10899817254394292,
+            -0.07923699840903282
+          ],
+          "minus_xsa": 0.0,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.0,
+            0.0
+          ],
+          "tag": "xsa",
+          "label": "XSA",
+          "seed": 17,
+          "parameter": null
+        },
+        {
+          "attention": "norm_matched_sa",
+          "cross_entropy": 4.88592928647995,
+          "perplexity": 132.41345821411525,
+          "fraction_of_sa_xsa_gap_recovered": 0.060421200951801805,
+          "minus_sa": -0.00564025342464447,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.013698510453104972,
+            0.0025755118578672373
+          ],
+          "minus_xsa": 0.08770865947008133,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.07399889435619116,
+            0.10264889653772115
+          ],
+          "tag": "nmsa",
+          "label": "Norm-matched SA",
+          "seed": 17,
+          "parameter": null
+        },
+        {
+          "attention": "norm_restored_xsa",
+          "cross_entropy": 4.793305188417435,
+          "perplexity": 120.69964518041516,
+          "fraction_of_sa_xsa_gap_recovered": 1.0526566238428219,
+          "minus_sa": -0.09826435148715973,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.11479394137859344,
+            -0.08347448688000443
+          ],
+          "minus_xsa": -0.0049154385924339294,
+          "minus_xsa_window_bootstrap_95ci": [
+            -0.011891607381403446,
+            0.0021054027602076465
+          ],
+          "tag": "nrxsa",
+          "label": "Norm-restored XSA",
+          "seed": 17,
+          "parameter": null
+        },
+        {
+          "attention": "partial_xsa",
+          "cross_entropy": 4.7880441173911095,
+          "perplexity": 120.06630326352139,
+          "fraction_of_sa_xsa_gap_recovered": 1.1090158342843874,
+          "minus_sa": -0.10352542251348495,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.11915761213749647,
+            -0.0898840680718422
+          ],
+          "minus_xsa": -0.010176509618759155,
+          "minus_xsa_window_bootstrap_95ci": [
+            -0.016605447605252267,
+            -0.004126832075417046
+          ],
+          "tag": "beta090",
+          "label": "Fixed \u03b2=0.90",
+          "seed": 17,
+          "parameter": 0.9
+        },
+        {
+          "attention": "alignment_cap",
+          "cross_entropy": 4.837237522006035,
+          "perplexity": 126.12046504681291,
+          "fraction_of_sa_xsa_gap_recovered": 0.5820316082291443,
+          "minus_sa": -0.05433201789855957,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.0635437024757266,
+            -0.04490845315158368
+          ],
+          "minus_xsa": 0.03901689499616623,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.030642099678516388,
+            0.048023687675595284
+          ],
+          "tag": "tau050",
+          "label": "Cap \u03c4=0.50",
+          "seed": 17,
+          "parameter": 0.5
+        },
+        {
+          "attention": "partial_xsa",
+          "cross_entropy": 4.848809592425823,
+          "perplexity": 127.58841719107394,
+          "fraction_of_sa_xsa_gap_recovered": 0.4580658322930201,
+          "minus_sa": -0.04275994747877121,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.0516596507281065,
+            -0.03408045358955861
+          ],
+          "minus_xsa": 0.05058896541595459,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.040834254771471026,
+            0.06099850088357924
+          ],
+          "tag": "bmatch",
+          "label": "Fixed \u03b2, matched to \u03c4=0.50",
+          "seed": 17,
+          "parameter": 0.717
+        }
+      ],
+      "29": [
+        {
+          "attention": "sa",
+          "cross_entropy": 4.90161969512701,
+          "perplexity": 134.5074644305696,
+          "fraction_of_sa_xsa_gap_recovered": 0.0,
+          "minus_sa": 0.0,
+          "minus_sa_window_bootstrap_95ci": [
+            0.0,
+            0.0
+          ],
+          "minus_xsa": 0.08119510114192963,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.06963666658848525,
+            0.09251179974526166
+          ],
+          "tag": "sa",
+          "label": "SA",
+          "seed": 29,
+          "parameter": null
+        },
+        {
+          "attention": "xsa",
+          "cross_entropy": 4.820424593985081,
+          "perplexity": 124.0177367875272,
+          "fraction_of_sa_xsa_gap_recovered": 1.0,
+          "minus_sa": -0.08119510114192963,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.09251179974526166,
+            -0.06963666658848525
+          ],
+          "minus_xsa": 0.0,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.0,
+            0.0
+          ],
+          "tag": "xsa",
+          "label": "XSA",
+          "seed": 29,
+          "parameter": null
+        },
+        {
+          "attention": "norm_matched_sa",
+          "cross_entropy": 4.914632119238377,
+          "perplexity": 136.2691697743718,
+          "fraction_of_sa_xsa_gap_recovered": -0.16026119714563147,
+          "minus_sa": 0.013012424111366272,
+          "minus_sa_window_bootstrap_95ci": [
+            0.005333650857210159,
+            0.021185911819338793
+          ],
+          "minus_xsa": 0.0942075252532959,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.07920631058514119,
+            0.10983265750110148
+          ],
+          "tag": "nmsa",
+          "label": "Norm-matched SA",
+          "seed": 29,
+          "parameter": null
+        },
+        {
+          "attention": "norm_restored_xsa",
+          "cross_entropy": 4.819956839084625,
+          "perplexity": 123.95974044849477,
+          "fraction_of_sa_xsa_gap_recovered": 1.0057608758887786,
+          "minus_sa": -0.0816628560423851,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.09354250356554986,
+            -0.07060827165842057
+          ],
+          "minus_xsa": -0.00046775490045547485,
+          "minus_xsa_window_bootstrap_95ci": [
+            -0.008731518499553203,
+            0.007566796988248816
+          ],
+          "tag": "nrxsa",
+          "label": "Norm-restored XSA",
+          "seed": 29,
+          "parameter": null
+        },
+        {
+          "attention": "partial_xsa",
+          "cross_entropy": 4.8282918110489845,
+          "perplexity": 124.99725924838275,
+          "fraction_of_sa_xsa_gap_recovered": 0.9031072447320208,
+          "minus_sa": -0.07332788407802582,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.08341476880013943,
+            -0.06284976694732905
+          ],
+          "minus_xsa": 0.007867217063903809,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.002307126857340336,
+            0.01345603559166193
+          ],
+          "tag": "beta090",
+          "label": "Fixed \u03b2=0.90",
+          "seed": 29,
+          "parameter": 0.9
+        },
+        {
+          "attention": "alignment_cap",
+          "cross_entropy": 4.840544149279594,
+          "perplexity": 126.5381886638349,
+          "fraction_of_sa_xsa_gap_recovered": 0.7522072759125631,
+          "minus_sa": -0.061075545847415924,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.07083546314388514,
+            -0.05166885908693075
+          ],
+          "minus_xsa": 0.020119555294513702,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.01204710640013218,
+            0.028088543005287642
+          ],
+          "tag": "tau050",
+          "label": "Cap \u03c4=0.50",
+          "seed": 29,
+          "parameter": 0.5
+        },
+        {
+          "attention": "partial_xsa",
+          "cross_entropy": 4.856832839548588,
+          "perplexity": 128.61620818933517,
+          "fraction_of_sa_xsa_gap_recovered": 0.5515955389985265,
+          "minus_sa": -0.044786855578422546,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.051107284240424634,
+            -0.03778053838759661
+          ],
+          "minus_xsa": 0.03640824556350708,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.026727606542408466,
+            0.046454267203807825
+          ],
+          "tag": "bmatch",
+          "label": "Fixed \u03b2, matched to \u03c4=0.50",
+          "seed": 29,
+          "parameter": 0.7351
+        }
+      ],
+      "43": [
+        {
+          "attention": "sa",
+          "cross_entropy": 4.90008707344532,
+          "perplexity": 134.30147326781682,
+          "fraction_of_sa_xsa_gap_recovered": 0.0,
+          "minus_sa": 0.0,
+          "minus_sa_window_bootstrap_95ci": [
+            0.0,
+            0.0
+          ],
+          "minus_xsa": 0.08892346173524857,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.07903948239982128,
+            0.09899771735072135
+          ],
+          "tag": "sa",
+          "label": "SA",
+          "seed": 43,
+          "parameter": null
+        },
+        {
+          "attention": "xsa",
+          "cross_entropy": 4.811163611710072,
+          "perplexity": 122.87451258566853,
+          "fraction_of_sa_xsa_gap_recovered": 1.0,
+          "minus_sa": -0.08892346173524857,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.09899771735072135,
+            -0.07903948239982128
+          ],
+          "minus_xsa": 0.0,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.0,
+            0.0
+          ],
+          "tag": "xsa",
+          "label": "XSA",
+          "seed": 43,
+          "parameter": null
+        },
+        {
+          "attention": "norm_matched_sa",
+          "cross_entropy": 4.886512972414494,
+          "perplexity": 132.4907686475305,
+          "fraction_of_sa_xsa_gap_recovered": 0.1526492645016529,
+          "minus_sa": -0.013574101030826569,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.022097554802894593,
+            -0.0056662008166313204
+          ],
+          "minus_xsa": 0.075349360704422,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.06531439293175936,
+            0.0859673598781228
+          ],
+          "tag": "nmsa",
+          "label": "Norm-matched SA",
+          "seed": 43,
+          "parameter": null
+        },
+        {
+          "attention": "norm_restored_xsa",
+          "cross_entropy": 4.809741973876953,
+          "perplexity": 122.69995363905147,
+          "fraction_of_sa_xsa_gap_recovered": 1.015987207485816,
+          "minus_sa": -0.090345099568367,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.10259705614298582,
+            -0.07871427759528161
+          ],
+          "minus_xsa": -0.0014216378331184387,
+          "minus_xsa_window_bootstrap_95ci": [
+            -0.009417243674397469,
+            0.0061168201267719265
+          ],
+          "tag": "nrxsa",
+          "label": "Norm-restored XSA",
+          "seed": 43,
+          "parameter": null
+        },
+        {
+          "attention": "partial_xsa",
+          "cross_entropy": 4.813177011907101,
+          "perplexity": 123.12215737389293,
+          "fraction_of_sa_xsa_gap_recovered": 0.9773580542441813,
+          "minus_sa": -0.08691006153821945,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.09748008362948894,
+            -0.07686150372028351
+          ],
+          "minus_xsa": 0.0020134001970291138,
+          "minus_xsa_window_bootstrap_95ci": [
+            -0.0044286448508501055,
+            0.008146663382649405
+          ],
+          "tag": "beta090",
+          "label": "Fixed \u03b2=0.90",
+          "seed": 43,
+          "parameter": 0.9
+        },
+        {
+          "attention": "alignment_cap",
+          "cross_entropy": 4.828721821308136,
+          "perplexity": 125.05102091043005,
+          "fraction_of_sa_xsa_gap_recovered": 0.8025469403076052,
+          "minus_sa": -0.07136525213718414,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.08227467257529497,
+            -0.06081981230527163
+          ],
+          "minus_xsa": 0.017558209598064423,
+          "minus_xsa_window_bootstrap_95ci": [
+            0.010842052102088929,
+            0.023495066724717614
+          ],
+          "tag": "tau050",
+          "label": "Cap \u03c4=0.50",
+          "seed": 43,
+          "parameter": 0.5
+        },
+        {
+          "attention": "partial_xsa",
+          "cross_entropy": 4.808428950607777,
+          "perplexity": 122.53895146772625,
+          "fraction_of_sa_xsa_gap_recovered": 1.030752976199204,
+          "minus_sa": -0.09165812283754349,
+          "minus_sa_window_bootstrap_95ci": [
+            -0.10329506695270538,
+            -0.07984855957329275
+          ],
+          "minus_xsa": -0.002734661102294922,
+          "minus_xsa_window_bootstrap_95ci": [
+            -0.009396318346261978,
+            0.0037489188835024764
+          ],
+          "tag": "bmatch",
+          "label": "Fixed \u03b2, matched to \u03c4=0.50",
+          "seed": 43,
+          "parameter": 0.7234
+        }
+      ]
+    },
+    "sa_xsa_gap_nats": {
+      "17": 0.0933489128947258,
+      "29": 0.08119510114192963,
+      "43": 0.08892346173524857
+    },
+    "matched_beta_records": {
+      "29": {
+        "beta": 0.7351,
+        "beta_unrounded": 0.7351466059833386,
+        "rule": "Predeclared matching rule: the fixed beta removing the same total self-component\n    magnitude as the cap on its own trained activations, sum(beta_eff |c|) / sum(|c|),\n    pooled over all analysis tokens, layers and heads (equal token counts per head).",
+        "seed": 29,
+        "secondary_token_mean_effective_beta": 0.6353719181767398,
+        "source_run": "runs/seeds-tau050-s29",
+        "source_checkpoint_sha256": "ca8e08ab1187088196797585ed4563fe45a6334f4f2bb8f42de6bcc930cdd048",
+        "analysis_windows": 64,
+        "tokens_per_head": 32768
+      },
+      "43": {
+        "beta": 0.7234,
+        "beta_unrounded": 0.7233558716825998,
+        "rule": "Predeclared matching rule: the fixed beta removing the same total self-component\n    magnitude as the cap on its own trained activations, sum(beta_eff |c|) / sum(|c|),\n    pooled over all analysis tokens, layers and heads (equal token counts per head).",
+        "seed": 43,
+        "secondary_token_mean_effective_beta": 0.6077038228909765,
+        "source_run": "runs/seeds-tau050-s43",
+        "source_checkpoint_sha256": "f62406c7e7755a0e84a9d22ac6f20c26f83d8ecf17e0c995d088948cc077e6be",
+        "analysis_windows": 64,
+        "tokens_per_head": 32768
+      }
+    },
+    "primary_metric": "token-weighted held-out CE (nats/token) on the shared 64 windows",
+    "training_seeds": [
+      17,
+      29,
+      43
+    ],
+    "seed17_source": "committed mechanism (18e6a94) and removal (ce09ad4) records",
+    "uncertainty_note": "Seed-level mean, SD and t interval (2 df) over three seeds; per-seed window bootstrap intervals (2000 resamples, RNG 2026) in per_seed_rows. Validation windows were also used for earlier selection; no untouched test."
+  },
+  "identities": [
+    {
+      "run": "runs/seeds-sa-s29",
+      "checkpoint_sha256": "1eff9e59df753e86096616d15d92c9b1c848051982bfbfe24e88c7c80920a61d"
+    },
+    {
+      "run": "runs/seeds-xsa-s29",
+      "checkpoint_sha256": "619ccb9d3bb027d2f7e53068bd132ea140e0a7f56d596210f0be0e8e9f66d072"
+    },
+    {
+      "run": "runs/seeds-nmsa-s29",
+      "checkpoint_sha256": "b25066c339c65ac9388600cafaaff9e821c539b8ce0e94e0ba24437dfc687ae2"
+    },
+    {
+      "run": "runs/seeds-nrxsa-s29",
+      "checkpoint_sha256": "08bbcffacab8ef29e00a0b980995dfd1e4ea5fa03c5d437f5270abd2f6b65def"
+    },
+    {
+      "run": "runs/seeds-beta090-s29",
+      "checkpoint_sha256": "f60f0165b7fedd1805e64aca79b015be40ab9ae26e4335417fca01ec864b0e03"
+    },
+    {
+      "run": "runs/seeds-tau050-s29",
+      "checkpoint_sha256": "ca8e08ab1187088196797585ed4563fe45a6334f4f2bb8f42de6bcc930cdd048"
+    },
+    {
+      "run": "runs/seeds-bmatch-s29",
+      "checkpoint_sha256": "9a8167a64cdd1cc20de2d4cd83b8c5d80e8bbaa3fa05a91f92f3a441adb5baf0"
+    },
+    {
+      "run": "runs/seeds-sa-s43",
+      "checkpoint_sha256": "d2d26a1c45c812291cda667441dd76ff5cbf4bb4e93ddc5545b4bf673f89ad7a"
+    },
+    {
+      "run": "runs/seeds-xsa-s43",
+      "checkpoint_sha256": "555c7ceb78f78220756874c3f811c338f26a9ffd10b77df229d3790b2936606e"
+    },
+    {
+      "run": "runs/seeds-nmsa-s43",
+      "checkpoint_sha256": "081220288a12c31ce1160cbdc396ea7a9aa33a0a290662e8ee4cabd1408e03e6"
+    },
+    {
+      "run": "runs/seeds-nrxsa-s43",
+      "checkpoint_sha256": "afa8933f9d797f6710a9b526dd42e394d41e9e7265ae053efbec18fabe863f38"
+    },
+    {
+      "run": "runs/seeds-beta090-s43",
+      "checkpoint_sha256": "187bcb0446c1eda4d54316f899e074d0bfbc247ae1a2f1e9f891642eb744cb06"
+    },
+    {
+      "run": "runs/seeds-tau050-s43",
+      "checkpoint_sha256": "f62406c7e7755a0e84a9d22ac6f20c26f83d8ecf17e0c995d088948cc077e6be"
+    },
+    {
+      "run": "runs/seeds-bmatch-s43",
+      "checkpoint_sha256": "5dcb457d2ce331072e97670898565a377f93a49213afea6ddbb5170556c7ccef"
+    }
+  ],
+  "timing": [
+    {
+      "run": "runs/seeds-sa-s29",
+      "training_loop_seconds": 568.3847085209563,
+      "peak_training_allocated_bytes": 3870781440
+    },
+    {
+      "run": "runs/seeds-xsa-s29",
+      "training_loop_seconds": 622.4326636251062,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/seeds-nmsa-s29",
+      "training_loop_seconds": 683.5264605120756,
+      "peak_training_allocated_bytes": 4031606784
+    },
+    {
+      "run": "runs/seeds-nrxsa-s29",
+      "training_loop_seconds": 665.612639922183,
+      "peak_training_allocated_bytes": 4032196608
+    },
+    {
+      "run": "runs/seeds-beta090-s29",
+      "training_loop_seconds": 625.6782065699808,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/seeds-tau050-s29",
+      "training_loop_seconds": 661.3399370647967,
+      "peak_training_allocated_bytes": 4029444096
+    },
+    {
+      "run": "runs/seeds-bmatch-s29",
+      "training_loop_seconds": 624.9596351180226,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/seeds-sa-s43",
+      "training_loop_seconds": 563.05670578219,
+      "peak_training_allocated_bytes": 3870781440
+    },
+    {
+      "run": "runs/seeds-xsa-s43",
+      "training_loop_seconds": 639.5704977726564,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/seeds-nmsa-s43",
+      "training_loop_seconds": 663.8269296712242,
+      "peak_training_allocated_bytes": 4031606784
+    },
+    {
+      "run": "runs/seeds-nrxsa-s43",
+      "training_loop_seconds": 666.7438361891545,
+      "peak_training_allocated_bytes": 4032196608
+    },
+    {
+      "run": "runs/seeds-beta090-s43",
+      "training_loop_seconds": 630.7323432392441,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/seeds-tau050-s43",
+      "training_loop_seconds": 659.2965812101029,
+      "peak_training_allocated_bytes": 4029444096
+    },
+    {
+      "run": "runs/seeds-bmatch-s43",
+      "training_loop_seconds": 639.4164900919423,
+      "peak_training_allocated_bytes": 3984814080
+    }
+  ],
+  "project_bytes": 7535675184,
+  "jobs": [
+    {
+      "key": "seeds-verify-v1",
+      "kind": "verify",
+      "seconds": 1200,
+      "seed": null,
+      "tag": null,
+      "resume": false,
+      "dependency": null,
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316539",
+      "submitted_at": 1796774206.301497,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-verify",
+        "--time=00:20:00",
+        "--output=logs/seeds-verify-v1-%j.log",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_verify.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-sa-s29-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 29,
+      "tag": "sa",
+      "resume": false,
+      "dependency": "afterok:14316539",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316540",
+      "submitted_at": 1796774206.3229485,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-sa-s29",
+        "--time=00:20:00",
+        "--output=logs/seeds-sa-s29-v1-%j.log",
+        "--dependency=afterok:14316539",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-xsa-s29-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 29,
+      "tag": "xsa",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316540",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316541",
+      "submitted_at": 1796774206.3400779,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-xsa-s29",
+        "--time=00:20:00",
+        "--output=logs/seeds-xsa-s29-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316540",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-nmsa-s29-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 29,
+      "tag": "nmsa",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316541",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316542",
+      "submitted_at": 1796774206.3529687,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-nmsa-s29",
+        "--time=00:20:00",
+        "--output=logs/seeds-nmsa-s29-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316541",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-nrxsa-s29-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 29,
+      "tag": "nrxsa",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316542",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316543",
+      "submitted_at": 1796774206.3654253,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-nrxsa-s29",
+        "--time=00:20:00",
+        "--output=logs/seeds-nrxsa-s29-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316542",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-beta090-s29-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 29,
+      "tag": "beta090",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316543",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316544",
+      "submitted_at": 1796774206.3781428,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-beta090-s29",
+        "--time=00:20:00",
+        "--output=logs/seeds-beta090-s29-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316543",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-tau050-s29-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 29,
+      "tag": "tau050",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316544",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316545",
+      "submitted_at": 1796774206.3911777,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-tau050-s29",
+        "--time=00:20:00",
+        "--output=logs/seeds-tau050-s29-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316544",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-bmatch-s29-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 29,
+      "tag": "bmatch",
+      "resume": false,
+      "dependency": "afterok:14316539:14316545",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316546",
+      "submitted_at": 1796774206.4034715,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-bmatch-s29",
+        "--time=00:20:00",
+        "--output=logs/seeds-bmatch-s29-v1-%j.log",
+        "--dependency=afterok:14316539:14316545",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-sa-s43-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 43,
+      "tag": "sa",
+      "resume": false,
+      "dependency": "afterok:14316539",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316547",
+      "submitted_at": 1796774206.416124,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-sa-s43",
+        "--time=00:20:00",
+        "--output=logs/seeds-sa-s43-v1-%j.log",
+        "--dependency=afterok:14316539",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-xsa-s43-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 43,
+      "tag": "xsa",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316547",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316548",
+      "submitted_at": 1796774206.428537,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-xsa-s43",
+        "--time=00:20:00",
+        "--output=logs/seeds-xsa-s43-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316547",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-nmsa-s43-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 43,
+      "tag": "nmsa",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316548",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316549",
+      "submitted_at": 1796774206.4412754,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-nmsa-s43",
+        "--time=00:20:00",
+        "--output=logs/seeds-nmsa-s43-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316548",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-nrxsa-s43-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 43,
+      "tag": "nrxsa",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316549",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316550",
+      "submitted_at": 1796774206.453588,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-nrxsa-s43",
+        "--time=00:20:00",
+        "--output=logs/seeds-nrxsa-s43-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316549",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-beta090-s43-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 43,
+      "tag": "beta090",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316550",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316551",
+      "submitted_at": 1796774206.4661307,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-beta090-s43",
+        "--time=00:20:00",
+        "--output=logs/seeds-beta090-s43-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316550",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-tau050-s43-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 43,
+      "tag": "tau050",
+      "resume": false,
+      "dependency": "afterok:14316539,afterany:14316551",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316552",
+      "submitted_at": 1796774206.4786062,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-tau050-s43",
+        "--time=00:20:00",
+        "--output=logs/seeds-tau050-s43-v1-%j.log",
+        "--dependency=afterok:14316539,afterany:14316551",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-bmatch-s43-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "seed": 43,
+      "tag": "bmatch",
+      "resume": false,
+      "dependency": "afterok:14316539:14316552",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316553",
+      "submitted_at": 1796774206.49136,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-train-bmatch-s43",
+        "--time=00:20:00",
+        "--output=logs/seeds-bmatch-s43-v1-%j.log",
+        "--dependency=afterok:14316539:14316552",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/seeds_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "seeds-collect-v1",
+      "kind": "collect",
+      "seconds": 1800,
+      "seed": null,
+      "tag": null,
+      "resume": false,
+      "dependency": "afterok:14316540:14316541:14316542:14316543:14316544:14316545:14316546:14316547:14316548:14316549:14316550:14316551:14316552:14316553",
+      "source_commit": "2c9c43cd41885d08399dc00c367e4e1e01223806",
+      "job_id": "14316554",
+      "submitted_at": 1796774206.5041738,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-seed-collect",
+        "--time=00:30:00",
+        "--output=logs/seeds-collect-v1-%j.log",
+        "--dependency=afterok:14316540:14316541:14316542:14316543:14316544:14316545:14316546:14316547:14316548:14316549:14316550:14316551:14316552:14316553",
+        "--kill-on-invalid-dep=yes",
+        "--cpus-per-task=4",
+        "--mem=16G",
+        "slurm/seeds_collect.sbatch"
+      ],
+      "state": "submitted"
+    }
+  ],
+  "next_stage_launched": false
+}

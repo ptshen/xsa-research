@@ -1,0 +1,65 @@
+Tue Dec  8 10:31:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 575.57.08              Driver Version: 575.57.08      CUDA Version: 12.9     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX A6000               On  |   00000000:A1:00.0 Off |                  Off |
+| 30%   31C    P8             20W /  300W |       1MiB /  49140MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+........................................................................ [ 47%]
+........................................................................ [ 95%]
+.......                                                                  [100%]
+=============================== warnings summary ===============================
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+  /insomnia001/home/dyf2101/algollms/xsa/.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+  /insomnia001/home/dyf2101/algollms/xsa/.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+  /insomnia001/home/dyf2101/algollms/xsa/.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+tests/test_mechanism.py::test_mechanism_analysis_decomposition_and_plots[sa-None]
+  /insomnia001/home/dyf2101/algollms/xsa/.venv/lib/python3.11/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+151 passed, 14 warnings in 53.45s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/insomnia001/home/dyf2101/algollms/xsa/xsa/removal.py", line 323, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/xsa/xsa/removal.py", line 316, in main
+    if a.action == 'verify': verify(a.test_xml)
+                             ^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/xsa/xsa/removal.py", line 180, in verify
+    raise ValueError('initialization architecture mismatch')
+ValueError: initialization architecture mismatch
+srun: error: ins089: task 0: Exited with exit code 1

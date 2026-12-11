@@ -1,0 +1,42 @@
+[
+  {
+    "run": "runs/mechanism-sa-s17",
+    "checkpoint_sha256": "49a9cdf60138fed1c2767ae47d0461b914de855a9412be33007d3943908f98c1",
+    "previous_checkpoint_sha256": "47f3a3813c672b09d5d6465b2f156ffb973b0977f8cb81691f367658f8fa2d59",
+    "parameters": {
+      "total_unique": 29938944,
+      "token_embedding_tied_head": 19316736,
+      "non_embedding": 10622208
+    }
+  },
+  {
+    "run": "runs/mechanism-xsa-s17",
+    "checkpoint_sha256": "7bdc7ec016f1024de9d7cd04715a3255da3adaa7fc2c8c390050b52ccc1cc279",
+    "previous_checkpoint_sha256": "0eba85df6f0ab813019b7039014f214ffa5c2836c6331ee9849b8d7f6faefdf6",
+    "parameters": {
+      "total_unique": 29938944,
+      "token_embedding_tied_head": 19316736,
+      "non_embedding": 10622208
+    }
+  },
+  {
+    "run": "runs/mechanism-nmsa-s17",
+    "checkpoint_sha256": "927dcffc14880db3c4806f08ec7677fecb6ce70c88dcb75bb5d1a8de17e5ad95",
+    "previous_checkpoint_sha256": "f19f05f3775dea34e77f2ff3caeaf8c9910bf980319d0ee84f17c07534ba4e2b",
+    "parameters": {
+      "total_unique": 29938944,
+      "token_embedding_tied_head": 19316736,
+      "non_embedding": 10622208
+    }
+  },
+  {
+    "run": "runs/mechanism-nrxsa-s17",
+    "checkpoint_sha256": "36167f59001861e392420c785923f3460ad328c10b50b35633d77da2e0696b43",
+    "previous_checkpoint_sha256": "bf1970f1f2f0141d15616bd4e87a6715f5bf4535204a7a4e86f2d1c6815cb809",
+    "parameters": {
+      "total_unique": 29938944,
+      "token_embedding_tied_head": 19316736,
+      "non_embedding": 10622208
+    }
+  }
+]

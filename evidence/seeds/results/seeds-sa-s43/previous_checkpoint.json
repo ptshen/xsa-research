@@ -1,0 +1,7 @@
+{
+  "path": "runs/seeds-sa-s43/checkpoint.previous.pt",
+  "sha256": "5de9c01b20f4df6456b585bf34acffc7a474e28e99314e8ceec34abc1fdce08a",
+  "bytes": 359483139,
+  "final_checkpoint_sha256": "d2d26a1c45c812291cda667441dd76ff5cbf4bb4e93ddc5545b4bf673f89ad7a",
+  "removed": true
+}

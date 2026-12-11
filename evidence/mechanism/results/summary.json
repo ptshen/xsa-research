@@ -1,0 +1,147 @@
+{
+  "results": [
+    {
+      "attention": "sa",
+      "cross_entropy": 4.891569539904594,
+      "perplexity": 133.1624138395331,
+      "fraction_of_sa_xsa_gap_recovered": 0.0,
+      "minus_sa": 0.0,
+      "minus_sa_window_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "minus_xsa": 0.0933489128947258,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.07923699840903282,
+        0.10899817254394292
+      ]
+    },
+    {
+      "attention": "xsa",
+      "cross_entropy": 4.798220627009869,
+      "perplexity": 121.29439741095135,
+      "fraction_of_sa_xsa_gap_recovered": 1.0,
+      "minus_sa": -0.0933489128947258,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.10899817254394292,
+        -0.07923699840903282
+      ],
+      "minus_xsa": 0.0,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "attention": "norm_matched_sa",
+      "cross_entropy": 4.88592928647995,
+      "perplexity": 132.41345821411525,
+      "fraction_of_sa_xsa_gap_recovered": 0.060421200951801805,
+      "minus_sa": -0.00564025342464447,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.013698510453104972,
+        0.0025755118578672373
+      ],
+      "minus_xsa": 0.08770865947008133,
+      "minus_xsa_window_bootstrap_95ci": [
+        0.07399889435619116,
+        0.10264889653772115
+      ]
+    },
+    {
+      "attention": "norm_restored_xsa",
+      "cross_entropy": 4.793305188417435,
+      "perplexity": 120.69964518041516,
+      "fraction_of_sa_xsa_gap_recovered": 1.0526566238428219,
+      "minus_sa": -0.09826435148715973,
+      "minus_sa_window_bootstrap_95ci": [
+        -0.11479394137859344,
+        -0.08347448688000443
+      ],
+      "minus_xsa": -0.0049154385924339294,
+      "minus_xsa_window_bootstrap_95ci": [
+        -0.011891607381403446,
+        0.0021054027602076465
+      ]
+    }
+  ],
+  "baselines": "SA/XSA retrained in this account with the same data, initialization and batch order",
+  "reproduction_of_recorded_pilot": {
+    "sa": {
+      "cross_entropy_new": 4.891569539904594,
+      "cross_entropy_recorded": 4.890469938516617,
+      "cross_entropy_difference": 0.0010996013879776,
+      "max_window_loss_difference": 0.06413650512695312,
+      "all_batch_hashes_equal_recorded": true,
+      "checkpoint_bitwise_equal_recorded": false,
+      "software_new": {
+        "python": "3.11.5",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "numpy": "2.4.6",
+          "tiktoken": "0.9.0",
+          "matplotlib": "3.10.5",
+          "pytest": "9.2.0",
+          "huggingface-hub": "1.33.0",
+          "pyarrow": "26.0.1"
+        },
+        "cuda": "12.8",
+        "gpu": "NVIDIA RTX A6000"
+      },
+      "software_recorded": {
+        "python": "3.11.5",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "numpy": "2.4.6",
+          "tiktoken": "0.9.0",
+          "matplotlib": "3.10.5",
+          "pytest": "9.2.0",
+          "huggingface-hub": "1.33.0",
+          "pyarrow": "26.0.1"
+        },
+        "cuda": "12.8",
+        "gpu": "NVIDIA RTX A6000"
+      }
+    },
+    "xsa": {
+      "cross_entropy_new": 4.798220627009869,
+      "cross_entropy_recorded": 4.803332723677158,
+      "cross_entropy_difference": -0.005112096667289734,
+      "max_window_loss_difference": 0.06795120239257812,
+      "all_batch_hashes_equal_recorded": true,
+      "checkpoint_bitwise_equal_recorded": false,
+      "software_new": {
+        "python": "3.11.5",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "numpy": "2.4.6",
+          "tiktoken": "0.9.0",
+          "matplotlib": "3.10.5",
+          "pytest": "9.2.0",
+          "huggingface-hub": "1.33.0",
+          "pyarrow": "26.0.1"
+        },
+        "cuda": "12.8",
+        "gpu": "NVIDIA RTX A6000"
+      },
+      "software_recorded": {
+        "python": "3.11.5",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "numpy": "2.4.6",
+          "tiktoken": "0.9.0",
+          "matplotlib": "3.10.5",
+          "pytest": "9.2.0",
+          "huggingface-hub": "1.33.0",
+          "pyarrow": "26.0.1"
+        },
+        "cuda": "12.8",
+        "gpu": "NVIDIA RTX A6000"
+      }
+    }
+  },
+  "primary_metric": "token-weighted held-out CE (nats/token)",
+  "training_seeds": 1,
+  "selection_data": "validation",
+  "uncertainty_note": "2000 paired window resamples, RNG 2026; windows share documents so intervals may be optimistic; no training-seed variability; no untouched test."
+}

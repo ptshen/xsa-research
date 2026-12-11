@@ -1,0 +1,7 @@
+{
+  "path": "runs/discard-xsanull-s17/checkpoint.previous.pt",
+  "sha256": "6ecaf860362f8a8557529272e14b2f0619d4d0c95c12b23ad32b041c75b4afd3",
+  "bytes": 359483203,
+  "final_checkpoint_sha256": "4501a8c6909583b57bcc40b80136859c7c3bd980a7e5cb8707163f7e957633ed",
+  "removed": true
+}

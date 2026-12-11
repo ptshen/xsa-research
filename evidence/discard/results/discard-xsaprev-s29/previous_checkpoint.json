@@ -1,0 +1,7 @@
+{
+  "path": "runs/discard-xsaprev-s29/checkpoint.previous.pt",
+  "sha256": "3b22f09994cedec849c66448039b7ccd2f0b0e42afc7496181c5b3897ce2ad76",
+  "bytes": 359483139,
+  "final_checkpoint_sha256": "5bd503ba434dac14549a62aac6a1cf85193d2cd827df99e6a97d6c2f57dc1876",
+  "removed": true
+}

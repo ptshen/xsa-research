@@ -1,0 +1,32 @@
+[
+  {
+    "run": "runs/discard-sanull-s17",
+    "training_loop_seconds": 643.2947287852876,
+    "peak_training_allocated_bytes": 3820023808
+  },
+  {
+    "run": "runs/discard-xsanull-s17",
+    "training_loop_seconds": 699.38684758218,
+    "peak_training_allocated_bytes": 3953909760
+  },
+  {
+    "run": "runs/discard-xsaprev-s17",
+    "training_loop_seconds": 693.2290670298971,
+    "peak_training_allocated_bytes": 3989336064
+  },
+  {
+    "run": "runs/discard-sanull-s29",
+    "training_loop_seconds": 632.1278483252972,
+    "peak_training_allocated_bytes": 3820023808
+  },
+  {
+    "run": "runs/discard-xsanull-s29",
+    "training_loop_seconds": 711.8915344729321,
+    "peak_training_allocated_bytes": 3953909760
+  },
+  {
+    "run": "runs/discard-xsaprev-s29",
+    "training_loop_seconds": 664.3595766159706,
+    "peak_training_allocated_bytes": 3989336064
+  }
+]

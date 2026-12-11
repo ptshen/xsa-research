@@ -1,0 +1,72 @@
+[
+  {
+    "run": "runs/seeds-sa-s29",
+    "training_loop_seconds": 568.3847085209563,
+    "peak_training_allocated_bytes": 3870781440
+  },
+  {
+    "run": "runs/seeds-xsa-s29",
+    "training_loop_seconds": 622.4326636251062,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/seeds-nmsa-s29",
+    "training_loop_seconds": 683.5264605120756,
+    "peak_training_allocated_bytes": 4031606784
+  },
+  {
+    "run": "runs/seeds-nrxsa-s29",
+    "training_loop_seconds": 665.612639922183,
+    "peak_training_allocated_bytes": 4032196608
+  },
+  {
+    "run": "runs/seeds-beta090-s29",
+    "training_loop_seconds": 625.6782065699808,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/seeds-tau050-s29",
+    "training_loop_seconds": 661.3399370647967,
+    "peak_training_allocated_bytes": 4029444096
+  },
+  {
+    "run": "runs/seeds-bmatch-s29",
+    "training_loop_seconds": 624.9596351180226,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/seeds-sa-s43",
+    "training_loop_seconds": 563.05670578219,
+    "peak_training_allocated_bytes": 3870781440
+  },
+  {
+    "run": "runs/seeds-xsa-s43",
+    "training_loop_seconds": 639.5704977726564,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/seeds-nmsa-s43",
+    "training_loop_seconds": 663.8269296712242,
+    "peak_training_allocated_bytes": 4031606784
+  },
+  {
+    "run": "runs/seeds-nrxsa-s43",
+    "training_loop_seconds": 666.7438361891545,
+    "peak_training_allocated_bytes": 4032196608
+  },
+  {
+    "run": "runs/seeds-beta090-s43",
+    "training_loop_seconds": 630.7323432392441,
+    "peak_training_allocated_bytes": 3984814080
+  },
+  {
+    "run": "runs/seeds-tau050-s43",
+    "training_loop_seconds": 659.2965812101029,
+    "peak_training_allocated_bytes": 4029444096
+  },
+  {
+    "run": "runs/seeds-bmatch-s43",
+    "training_loop_seconds": 639.4164900919423,
+    "peak_training_allocated_bytes": 3984814080
+  }
+]

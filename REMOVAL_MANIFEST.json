@@ -1,0 +1,778 @@
+{
+  "collected": true,
+  "source_sha256": {
+    "REMOVAL_PROTOCOL.md": "e43eba8ffb1096e330ee38dd982f6fca728fba782d7c2561d2d28b47434b3bdb",
+    "configs/removal_beta050.json": "1598242e970be637b59eeb2395dba7141b114a3a70fb9fd23f61a579252d3f4a",
+    "configs/removal_beta075.json": "1ba9eddfc30fd8814b5875797f96614f60f3aa78d3210f843352431d9b409c95",
+    "configs/removal_beta090.json": "d9e53c2846838d69873a9666e9e520f76d355135faf0fbf26f2ed505fa9141a2",
+    "configs/removal_tau050.json": "415e0530d0ed47d514d3df4d1a76ed80d7539cf1a80aa248a9ebd65ecad9848f",
+    "configs/removal_tau060.json": "111d391c9ef10897f5b64922a771689e5d54c1319dc17e025d18d8c2b8048ed5",
+    "evidence/removal/budget.json": "6d94bb68906a6042cc6cf4cf1ae084aea1398ea4aff876cae4253b2b3bc14bfa",
+    "evidence/removal/pre_removal_model.py": "359cfabeb2ed1c403defce0f9a9cad77a6d43c4b0b5264f0f39ba5fd9a2c0db1",
+    "slurm/removal_collect.sbatch": "528c73ea88a2560d60fa1d94f44455d86d3946a582b73c36f0b04f52fb0e06c4",
+    "slurm/removal_train.sbatch": "eabbf69d2c798949288c1a32e8e60c32cae838932a927df7bd2a3605f6a46f1d",
+    "slurm/removal_verify.sbatch": "448dcf6e6e29055619fc6b494b403d5dcc971a1c40ca2141a4daa94968ebaf84",
+    "slurm/train.sbatch": "7cda28549a6c79c286c3ce357288f3aded97671cf49f58bfa9ebaaa1381c7e15",
+    "tests/test_alignment_cap.py": "6abbba33cc4e2e85e218b24dafb1c53bdc8546da68f7673abe2f23de091fbd4f",
+    "tests/test_analysis.py": "e4d4f7ebef617f8ecffe280af106e527192d9bca9bd143938d7bf482638f2912",
+    "tests/test_direction_a_screen.py": "83497e36ef9f017d750cf87502f73d0ac58218020b42763f27cc127408aa3f7a",
+    "tests/test_direction_bc_screen.py": "63816343f4405a8735a797765152799bc3d5e9d684c8a28992676f61c8a34250",
+    "tests/test_directions_bc.py": "51e1ed88290338d159084e5bb9165ac6b601fb6604e830fd0d5b3b25ca4de4ef",
+    "tests/test_mechanism.py": "9eccf5dc1e1424640e0ad5b0cc88912d36fb865d68f219eb8cc06389bc0476ab",
+    "tests/test_mechanism_stage.py": "5be2b4d35fb88a5c059f343f0c15bbe540e97cceb86773298cb78b3932e4ca42",
+    "tests/test_model.py": "ee14fc5559b30dbda9c3df548c1778c828c3feb66563d2a3ed3b0465264bce39",
+    "tests/test_pilot_gate.py": "204da689612f863de5e474bce56d72374ac7922a17f0d028ce4acb0773d5f23b",
+    "tests/test_pipeline.py": "eb12b55546e0e5594cbb6ed0700810417e613f83e1d0bf2360bb8d63f4504d8e",
+    "tests/test_removal.py": "8261d99d896813b405af4bac869c1fe493a89ecd245a80f0c3afb9347b84ce79",
+    "tests/test_removal_stage.py": "50e5a9d31dd03f7336279839d725d37198675580ef6783c6a85d49bc30237128",
+    "tests/test_signal.py": "8d6d618423785f0af3d40fd71904784dba4b316fc8aff1cd3ad44cbd66e26006",
+    "tests/test_submission.py": "566d9fa2f427f19b4cb4473c4d5d68cc98fb94c26335bc8198f9ee8e92180e24",
+    "xsa/__init__.py": "af462f57faea46d513b91310656a1817cdbdb84beda4fe3bd1400526110d9631",
+    "xsa/bc_submission.py": "84adad4bd5331d18b237299e6c1d7e04b30d2ddb48ecbc5f6ead0f29ba6169f4",
+    "xsa/benchmark.py": "b014c43df392318d511a5bc5bbeabbd29f0ca3cd434744fbed23ea95f2fee428",
+    "xsa/collect.py": "36036f92ea8e37db2cc825f9946caf077cf0f71284087ad9104479a4373c39f2",
+    "xsa/config.py": "25b20f9cf29a70841c8951aa152032f00c3e65fbed934202e5c2f3ed3bb998e9",
+    "xsa/data.py": "c7a124cf34d580f33f84a1528d2c98a372a65b0fefae229ae544d5095d388ef5",
+    "xsa/diagnostics.py": "ad1b32218a419a90a9492449dd5071e9a66f1bee2afec7f765f1e8aca31b2b41",
+    "xsa/direction_a.py": "4dfd76063bdde2441756785f2890cd89f16e18e3fe1a6d1f9b754de114cc84ee",
+    "xsa/direction_bc.py": "7d84418bc9e9c33ce22f2adc23ea32153aba7750f65cdf87e0d6058dcee3b3b7",
+    "xsa/downstream.py": "b43237a9c00e1686404b55422c8902ab24d069810fc1947663be7e1a0c37856d",
+    "xsa/evaluate.py": "5f1223b29eaac4ee19cc65a89b4b53ff27fd1e144f047fbdb2d6a082863e3ecc",
+    "xsa/initialize.py": "272fde8b135be19ec93ee8c882f9d97f629d21e04a28c161988ba22badf4b589",
+    "xsa/mechanism.py": "4ae8c29dc2cf99b73b60fd5ed80f6ab61ea81a13a3ca8a00370461ad0a09c7b3",
+    "xsa/mechanism_analysis.py": "f28e59d2cb0806c37a3a746273a2632b84fbdcea25ce93fef9bb491d6349b881",
+    "xsa/mechanism_submission.py": "660b0fec31a3437fd18b67c0a63c00742e8724fc680921dd203c8aa067b0e8eb",
+    "xsa/model.py": "40778b45e9eb48e37fd0d279f3576d5e9e43fdb26f248bcaa7826b8a897c8f31",
+    "xsa/pilot.py": "84be03eea63f7510ab297ac38e059d8d5e7f4437ee29c2e8e9620126f39555bc",
+    "xsa/removal.py": "69a6874c1079ccebc938274e922f038094c914b4c604a257fc532d502beed8a8",
+    "xsa/removal_submission.py": "5e17ed397b54521acea9251935e8dd1c2b7337aae360af246dc1959c9e3d9729",
+    "xsa/smoke.py": "cc9d7856ff92e5def71ccabf7e310112442bbce423217bd571a9e92515158568",
+    "xsa/stage_submission.py": "bb5ec63c417562529d5bb6ababc4d8700051b913273ff29dea4d500563396772",
+    "xsa/submission.py": "f2724516f47ace1bf1aeb5f8e83c55364b61828d897bb0d9d1790d6fe3b8e562",
+    "xsa/train.py": "7f8eff7c90c7c123ae5377ee50558f76875db23b50446c62515c79d03f92d977"
+  },
+  "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+  "summary": {
+    "results": [
+      {
+        "attention": "sa",
+        "cross_entropy": 4.891569539904594,
+        "perplexity": 133.1624138395331,
+        "fraction_of_sa_xsa_gap_recovered": 0.0,
+        "minus_sa": 0.0,
+        "minus_sa_window_bootstrap_95ci": [
+          0.0,
+          0.0
+        ],
+        "minus_xsa": 0.0933489128947258,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.07923699840903282,
+          0.10899817254394292
+        ],
+        "tag": "sa",
+        "kind": "sa",
+        "label": "SA",
+        "parameter": null,
+        "removed_fraction": 0.0
+      },
+      {
+        "attention": "xsa",
+        "cross_entropy": 4.798220627009869,
+        "perplexity": 121.29439741095135,
+        "fraction_of_sa_xsa_gap_recovered": 1.0,
+        "minus_sa": -0.0933489128947258,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.10899817254394292,
+          -0.07923699840903282
+        ],
+        "minus_xsa": 0.0,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.0,
+          0.0
+        ],
+        "tag": "xsa",
+        "kind": "xsa",
+        "label": "XSA",
+        "parameter": null,
+        "removed_fraction": 1.0
+      },
+      {
+        "attention": "alignment_cap",
+        "cross_entropy": 4.837237522006035,
+        "perplexity": 126.12046504681291,
+        "fraction_of_sa_xsa_gap_recovered": 0.5820316082291443,
+        "minus_sa": -0.05433201789855957,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.0635437024757266,
+          -0.04490845315158368
+        ],
+        "minus_xsa": 0.03901689499616623,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.030642099678516388,
+          0.048023687675595284
+        ],
+        "tag": "tau050",
+        "kind": "alignment_cap",
+        "label": "Cap \u03c4=0.50",
+        "parameter": 0.5,
+        "removed_fraction": 0.7170249723372608
+      },
+      {
+        "attention": "partial_xsa",
+        "cross_entropy": 4.848809592425823,
+        "perplexity": 127.58841719107394,
+        "fraction_of_sa_xsa_gap_recovered": 0.4580658322930201,
+        "minus_sa": -0.04275994747877121,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.0516596507281065,
+          -0.03408045358955861
+        ],
+        "minus_xsa": 0.05058896541595459,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.040834254771471026,
+          0.06099850088357924
+        ],
+        "tag": "bmatch",
+        "kind": "partial_xsa",
+        "label": "Fixed \u03b2, matched to \u03c4=0.50",
+        "parameter": 0.717,
+        "removed_fraction": 0.717
+      },
+      {
+        "attention": "partial_xsa",
+        "cross_entropy": 4.887929372489452,
+        "perplexity": 132.6785615457161,
+        "fraction_of_sa_xsa_gap_recovered": 0.038995284489785724,
+        "minus_sa": -0.0036401674151420593,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.009224482625722886,
+          0.0024524161592125865
+        ],
+        "minus_xsa": 0.08970874547958374,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.07509168460965157,
+          0.1061385603621602
+        ],
+        "tag": "beta050",
+        "kind": "partial_xsa",
+        "label": "Fixed \u03b2=0.50",
+        "parameter": 0.5,
+        "removed_fraction": 0.5
+      },
+      {
+        "attention": "partial_xsa",
+        "cross_entropy": 4.860740430653095,
+        "perplexity": 129.1197709582968,
+        "fraction_of_sa_xsa_gap_recovered": 0.3302567571008212,
+        "minus_sa": -0.030829109251499176,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.03906063549220562,
+          -0.022479777038097382
+        ],
+        "minus_xsa": 0.06251980364322662,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.051851324178278445,
+          0.07355328686535358
+        ],
+        "tag": "beta075",
+        "kind": "partial_xsa",
+        "label": "Fixed \u03b2=0.75",
+        "parameter": 0.75,
+        "removed_fraction": 0.75
+      },
+      {
+        "attention": "partial_xsa",
+        "cross_entropy": 4.7880441173911095,
+        "perplexity": 120.06630326352139,
+        "fraction_of_sa_xsa_gap_recovered": 1.1090158342843874,
+        "minus_sa": -0.10352542251348495,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.11915761213749647,
+          -0.0898840680718422
+        ],
+        "minus_xsa": -0.010176509618759155,
+        "minus_xsa_window_bootstrap_95ci": [
+          -0.016605447605252267,
+          -0.004126832075417046
+        ],
+        "tag": "beta090",
+        "kind": "partial_xsa",
+        "label": "Fixed \u03b2=0.90",
+        "parameter": 0.9,
+        "removed_fraction": 0.9
+      },
+      {
+        "attention": "alignment_cap",
+        "cross_entropy": 4.852270416915417,
+        "perplexity": 128.03074327485936,
+        "fraction_of_sa_xsa_gap_recovered": 0.4209917584524768,
+        "minus_sa": -0.039299122989177704,
+        "minus_sa_window_bootstrap_95ci": [
+          -0.04781132228672504,
+          -0.030967311747372155
+        ],
+        "minus_xsa": 0.054049789905548096,
+        "minus_xsa_window_bootstrap_95ci": [
+          0.044201858527958396,
+          0.06390937827527522
+        ],
+        "tag": "tau060",
+        "kind": "alignment_cap",
+        "label": "Cap \u03c4=0.60",
+        "parameter": 0.6,
+        "removed_fraction": 0.6763263765688085
+      }
+    ],
+    "matched_beta": {
+      "beta": 0.717,
+      "beta_unrounded": 0.7170249690560384,
+      "rule": "Predeclared matching rule: the fixed beta removing the same total self-component\n    magnitude as the cap on its own trained activations, sum(beta_eff |c|) / sum(|c|),\n    pooled over all analysis tokens, layers and heads (equal token counts per head).",
+      "secondary_token_mean_effective_beta": 0.6094318425193705,
+      "source_run": "runs/removal-tau050-s17",
+      "source_checkpoint_sha256": "6e655bf810035f94c04c68668b45ec3d78e38ac8b616f454c7e86d778fdb5f9a",
+      "analysis_windows": 64,
+      "tokens_per_head": 32768
+    },
+    "reproduction_of_direction_a_tau050": {
+      "cross_entropy_new": 4.837237522006035,
+      "cross_entropy_recorded": 4.814513556659222,
+      "cross_entropy_difference": 0.022723965346813202,
+      "same_comparison_config": true
+    },
+    "baselines": "mechanism-stage SA/XSA (same account, data, initialization, batch order)",
+    "primary_metric": "token-weighted held-out CE (nats/token)",
+    "training_seeds": 1,
+    "selection_data": "validation",
+    "uncertainty_note": "2000 paired window resamples, RNG 2026; windows share documents so intervals may be optimistic; no training-seed variability (rerun differences up to ~0.005 nats); no untouched test."
+  },
+  "identities": [
+    {
+      "run": "runs/mechanism-sa-s17",
+      "checkpoint_sha256": "49a9cdf60138fed1c2767ae47d0461b914de855a9412be33007d3943908f98c1"
+    },
+    {
+      "run": "runs/mechanism-xsa-s17",
+      "checkpoint_sha256": "7bdc7ec016f1024de9d7cd04715a3255da3adaa7fc2c8c390050b52ccc1cc279"
+    },
+    {
+      "run": "runs/removal-tau050-s17",
+      "checkpoint_sha256": "6e655bf810035f94c04c68668b45ec3d78e38ac8b616f454c7e86d778fdb5f9a"
+    },
+    {
+      "run": "runs/removal-bmatch-s17",
+      "checkpoint_sha256": "9c12b292d99f7edb89b72ce1c4f66318c8f055fbe665722848bef5509e2df163"
+    },
+    {
+      "run": "runs/removal-beta050-s17",
+      "checkpoint_sha256": "7aab0c9f05b2850664932fe45a537b459abf24757c39d873d5b5c9998a1c79fe"
+    },
+    {
+      "run": "runs/removal-beta075-s17",
+      "checkpoint_sha256": "6080bb48ab1985d464defcb57af9ca8c8a1099e11b7a692c28efec19f87401ec"
+    },
+    {
+      "run": "runs/removal-beta090-s17",
+      "checkpoint_sha256": "9ac031728bf3afdbfb1757c55c98fb56ef2aa81f1ace2224e2b2cc28a254c1e7"
+    },
+    {
+      "run": "runs/removal-tau060-s17",
+      "checkpoint_sha256": "9f3cf2214e56aa2df83bc050c64cc14f442e5cfbededccfe100cb8d716a6e8b7"
+    }
+  ],
+  "timing": [
+    {
+      "run": "runs/mechanism-sa-s17",
+      "training_loop_seconds": 545.7796889869496,
+      "training_loop_tokens_per_second": 122959.62153623615,
+      "peak_training_allocated_bytes": 3870781440
+    },
+    {
+      "run": "runs/mechanism-xsa-s17",
+      "training_loop_seconds": 608.836069046054,
+      "training_loop_tokens_per_second": 110224.84936733225,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/removal-tau050-s17",
+      "training_loop_seconds": 666.6610274901614,
+      "training_loop_tokens_per_second": 100664.14749434321,
+      "peak_training_allocated_bytes": 4029444096
+    },
+    {
+      "run": "runs/removal-bmatch-s17",
+      "training_loop_seconds": 654.4742881362326,
+      "training_loop_tokens_per_second": 102538.57976775231,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/removal-beta050-s17",
+      "training_loop_seconds": 643.906284077093,
+      "training_loop_tokens_per_second": 104221.47703712308,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/removal-beta075-s17",
+      "training_loop_seconds": 628.5341901839711,
+      "training_loop_tokens_per_second": 106770.42720676392,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/removal-beta090-s17",
+      "training_loop_seconds": 625.8952490920201,
+      "training_loop_tokens_per_second": 107220.59976865801,
+      "peak_training_allocated_bytes": 3984814080
+    },
+    {
+      "run": "runs/removal-tau060-s17",
+      "training_loop_seconds": 648.6893808208406,
+      "training_loop_tokens_per_second": 103453.00229068275,
+      "peak_training_allocated_bytes": 4029444096
+    }
+  ],
+  "project_bytes": 9750594721,
+  "jobs": [
+    {
+      "key": "rem-verify-v1",
+      "kind": "verify",
+      "seconds": 600,
+      "tag": null,
+      "resume": false,
+      "dependency": null,
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310814",
+      "submitted_at": 1796743844.112124,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-verify",
+        "--time=00:10:00",
+        "--output=logs/rem-verify-v1-%j.log",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_verify.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-tau050-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "tau050",
+      "resume": false,
+      "dependency": "afterok:14310814",
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310815",
+      "submitted_at": 1796743844.134019,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-tau050",
+        "--time=00:20:00",
+        "--output=logs/rem-tau050-v1-%j.log",
+        "--dependency=afterok:14310814",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-bmatch-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "bmatch",
+      "resume": false,
+      "dependency": "afterok:14310814:14310815",
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310816",
+      "submitted_at": 1796743844.149729,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-bmatch",
+        "--time=00:20:00",
+        "--output=logs/rem-bmatch-v1-%j.log",
+        "--dependency=afterok:14310814:14310815",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-beta050-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "beta050",
+      "resume": false,
+      "dependency": "afterok:14310814,afterany:14310816",
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310817",
+      "submitted_at": 1796743844.1635303,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-beta050",
+        "--time=00:20:00",
+        "--output=logs/rem-beta050-v1-%j.log",
+        "--dependency=afterok:14310814,afterany:14310816",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-beta075-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "beta075",
+      "resume": false,
+      "dependency": "afterok:14310814,afterany:14310817",
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310818",
+      "submitted_at": 1796743844.1779408,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-beta075",
+        "--time=00:20:00",
+        "--output=logs/rem-beta075-v1-%j.log",
+        "--dependency=afterok:14310814,afterany:14310817",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-beta090-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "beta090",
+      "resume": false,
+      "dependency": "afterok:14310814,afterany:14310818",
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310819",
+      "submitted_at": 1796743844.1916075,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-beta090",
+        "--time=00:20:00",
+        "--output=logs/rem-beta090-v1-%j.log",
+        "--dependency=afterok:14310814,afterany:14310818",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-tau060-v1",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "tau060",
+      "resume": false,
+      "dependency": "afterok:14310814,afterany:14310819",
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310820",
+      "submitted_at": 1796743844.2052493,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-tau060",
+        "--time=00:20:00",
+        "--output=logs/rem-tau060-v1-%j.log",
+        "--dependency=afterok:14310814,afterany:14310819",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-collect-v1",
+      "kind": "collect",
+      "seconds": 1200,
+      "tag": null,
+      "resume": false,
+      "dependency": "afterok:14310815:14310816:14310817:14310818:14310819:14310820",
+      "source_commit": "9e15fe5fb85282b57c04008d97392081c983b61b",
+      "job_id": "14310821",
+      "submitted_at": 1796743844.2193246,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-collect",
+        "--time=00:20:00",
+        "--output=logs/rem-collect-v1-%j.log",
+        "--dependency=afterok:14310815:14310816:14310817:14310818:14310819:14310820",
+        "--kill-on-invalid-dep=yes",
+        "--cpus-per-task=4",
+        "--mem=16G",
+        "slurm/removal_collect.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-verify-v2",
+      "kind": "verify",
+      "seconds": 600,
+      "tag": null,
+      "resume": false,
+      "dependency": null,
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312544",
+      "submitted_at": 1796749793.6769805,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-verify",
+        "--time=00:10:00",
+        "--output=logs/rem-verify-v2-%j.log",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_verify.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-tau050-v2",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "tau050",
+      "resume": false,
+      "dependency": "afterok:14312544",
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312545",
+      "submitted_at": 1796749793.705187,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-tau050",
+        "--time=00:20:00",
+        "--output=logs/rem-tau050-v2-%j.log",
+        "--dependency=afterok:14312544",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-bmatch-v2",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "bmatch",
+      "resume": false,
+      "dependency": "afterok:14312544:14312545",
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312546",
+      "submitted_at": 1796749793.7231581,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-bmatch",
+        "--time=00:20:00",
+        "--output=logs/rem-bmatch-v2-%j.log",
+        "--dependency=afterok:14312544:14312545",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-beta050-v2",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "beta050",
+      "resume": false,
+      "dependency": "afterok:14312544,afterany:14312546",
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312547",
+      "submitted_at": 1796749793.738139,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-beta050",
+        "--time=00:20:00",
+        "--output=logs/rem-beta050-v2-%j.log",
+        "--dependency=afterok:14312544,afterany:14312546",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-beta075-v2",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "beta075",
+      "resume": false,
+      "dependency": "afterok:14312544,afterany:14312547",
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312548",
+      "submitted_at": 1796749793.7522693,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-beta075",
+        "--time=00:20:00",
+        "--output=logs/rem-beta075-v2-%j.log",
+        "--dependency=afterok:14312544,afterany:14312547",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-beta090-v2",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "beta090",
+      "resume": false,
+      "dependency": "afterok:14312544,afterany:14312548",
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312549",
+      "submitted_at": 1796749793.7678027,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-beta090",
+        "--time=00:20:00",
+        "--output=logs/rem-beta090-v2-%j.log",
+        "--dependency=afterok:14312544,afterany:14312548",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-tau060-v2",
+      "kind": "train",
+      "seconds": 1200,
+      "tag": "tau060",
+      "resume": false,
+      "dependency": "afterok:14312544,afterany:14312549",
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312550",
+      "submitted_at": 1796749793.782817,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-train-tau060",
+        "--time=00:20:00",
+        "--output=logs/rem-tau060-v2-%j.log",
+        "--dependency=afterok:14312544,afterany:14312549",
+        "--kill-on-invalid-dep=yes",
+        "--gres=gpu:A6000:1",
+        "--cpus-per-task=8",
+        "--mem=32G",
+        "slurm/removal_train.sbatch"
+      ],
+      "state": "submitted"
+    },
+    {
+      "key": "rem-collect-v2",
+      "kind": "collect",
+      "seconds": 1200,
+      "tag": null,
+      "resume": false,
+      "dependency": "afterok:14312545:14312546:14312547:14312548:14312549:14312550",
+      "source_commit": "74c8d57a60ab9babd853c17c734961299026eae6",
+      "job_id": "14312551",
+      "submitted_at": 1796749793.798539,
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--no-requeue",
+        "--account=edu",
+        "--partition=short",
+        "--job-name=xsa-rem-collect",
+        "--time=00:20:00",
+        "--output=logs/rem-collect-v2-%j.log",
+        "--dependency=afterok:14312545:14312546:14312547:14312548:14312549:14312550",
+        "--kill-on-invalid-dep=yes",
+        "--cpus-per-task=4",
+        "--mem=16G",
+        "slurm/removal_collect.sbatch"
+      ],
+      "state": "submitted"
+    }
+  ],
+  "next_stage_launched": false
+}

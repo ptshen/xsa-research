@@ -1,0 +1,7 @@
+{
+  "path": "runs/seeds-nmsa-s43/checkpoint.previous.pt",
+  "sha256": "c68027ae45014a5813ebed207020b36e57f9fba3f438fdac6fc159aea4c3df93",
+  "bytes": 359483139,
+  "final_checkpoint_sha256": "081220288a12c31ce1160cbdc396ea7a9aa33a0a290662e8ee4cabd1408e03e6",
+  "removed": true
+}

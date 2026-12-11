@@ -1,0 +1,280 @@
+Python 3.11.5
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cu128
+Collecting absl-py==2.5.1 (from -r logs/requirements-mechanism-14307589.txt (line 2))
+  Obtaining dependency information for absl-py==2.5.1 from https://files.pythonhosted.org/packages/b3/7d/01e62f59e4166af1be6238d9f2b7f3453630c51b8044b412d05b5606532a/absl_py-2.5.1-py3-none-any.whl.metadata
+  Downloading absl_py-2.5.1-py3-none-any.whl.metadata (3.3 kB)
+Collecting accelerate==1.16.0 (from -r logs/requirements-mechanism-14307589.txt (line 3))
+  Obtaining dependency information for accelerate==1.16.0 from https://files.pythonhosted.org/packages/29/8e/d77aa769cf76472ede10e73e5c27ed22587ff12091fdd7408bc390f41af7/accelerate-1.16.0-py3-none-any.whl.metadata
+  Downloading accelerate-1.16.0-py3-none-any.whl.metadata (19 kB)
+Collecting aiohappyeyeballs==2.7.1 (from -r logs/requirements-mechanism-14307589.txt (line 4))
+  Obtaining dependency information for aiohappyeyeballs==2.7.1 from https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiohttp==3.14.5 (from -r logs/requirements-mechanism-14307589.txt (line 5))
+  Obtaining dependency information for aiohttp==3.14.5 from https://files.pythonhosted.org/packages/42/74/2a2b22953de15c6c8a80debf26db3047e4e8a5a5db6dd7c2c6c01eec0605/aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+Collecting aiosignal==1.4.0 (from -r logs/requirements-mechanism-14307589.txt (line 6))
+  Obtaining dependency information for aiosignal==1.4.0 from https://files.pythonhosted.org/packages/fb/76/641ae371508676492379f16e2fa48f4e2c11741bd63c48be4b12a6b09cba/aiosignal-1.4.0-py3-none-any.whl.metadata
+  Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting annotated-doc==0.0.7 (from -r logs/requirements-mechanism-14307589.txt (line 7))
+  Obtaining dependency information for annotated-doc==0.0.7 from https://files.pythonhosted.org/packages/5e/b1/9530d6bee606979d54501adcc767d958a38929827f11a524b0d93429d2ad/annotated_doc-0.0.7-py3-none-any.whl.metadata
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting annotated-types==0.8.0 (from -r logs/requirements-mechanism-14307589.txt (line 8))
+  Obtaining dependency information for annotated-types==0.8.0 from https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl.metadata
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting anyio==4.16.0 (from -r logs/requirements-mechanism-14307589.txt (line 9))
+  Obtaining dependency information for anyio==4.16.0 from https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl.metadata
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting attrs==26.1.0 (from -r logs/requirements-mechanism-14307589.txt (line 10))
+  Obtaining dependency information for attrs==26.1.0 from https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl.metadata
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting certifi==2026.10.23 (from -r logs/requirements-mechanism-14307589.txt (line 11))
+  Obtaining dependency information for certifi==2026.10.23 from https://files.pythonhosted.org/packages/32/d1/a3652fe2c19134d0d15922177821d863cbd7e842d53a21bbe7e8e3a1b5ac/certifi-2026.10.23-py3-none-any.whl.metadata
+  Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+Collecting chardet==6.0.0.post1 (from -r logs/requirements-mechanism-14307589.txt (line 12))
+  Obtaining dependency information for chardet==6.0.0.post1 from https://files.pythonhosted.org/packages/66/42/5de54f632c2de53cd3415b3703383d5fff43a94cbc0567ef362515261a21/chardet-6.0.0.post1-py3-none-any.whl.metadata
+  Downloading chardet-6.0.0.post1-py3-none-any.whl.metadata (3.3 kB)
+Collecting charset-normalizer==3.5.2 (from -r logs/requirements-mechanism-14307589.txt (line 13))
+  Obtaining dependency information for charset-normalizer==3.5.2 from https://files.pythonhosted.org/packages/e4/ed/cf505d3011ffceb12c2067a7a5d3cfe92b875d4d44bb0ff0d69375e2c184/charset_normalizer-3.5.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading charset_normalizer-3.5.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.4/46.4 kB 12.3 MB/s eta 0:00:00
+Collecting click==8.5.1 (from -r logs/requirements-mechanism-14307589.txt (line 14))
+  Obtaining dependency information for click==8.5.1 from https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl.metadata
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting cloudpickle==3.1.3 (from -r logs/requirements-mechanism-14307589.txt (line 15))
+  Obtaining dependency information for cloudpickle==3.1.3 from https://files.pythonhosted.org/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl.metadata
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting colorama==0.4.6 (from -r logs/requirements-mechanism-14307589.txt (line 16))
+  Downloading https://download.pytorch.org/whl/colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Collecting contourpy==1.3.3 (from -r logs/requirements-mechanism-14307589.txt (line 17))
+  Obtaining dependency information for contourpy==1.3.3 from https://files.pythonhosted.org/packages/5f/4b/6157f24ca425b89fe2eb7e7be642375711ab671135be21e6faa100f7448c/contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cuda-bindings==12.9.4 (from -r logs/requirements-mechanism-14307589.txt (line 18))
+  Obtaining dependency information for cuda-bindings==12.9.4 from https://files.pythonhosted.org/packages/45/e7/b47792cc2d01c7e1d37c32402182524774dadd2d26339bd224e0e913832e/cuda_bindings-12.9.4-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading cuda_bindings-12.9.4-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (2.6 kB)
+Collecting cuda-pathfinder==1.8.6 (from -r logs/requirements-mechanism-14307589.txt (line 19))
+  Obtaining dependency information for cuda-pathfinder==1.8.6 from https://files.pythonhosted.org/packages/6a/9e/08555797c979322def080814686417ea93f66d38f5c48ebab6867a85a21e/cuda_pathfinder-1.8.6-py3-none-any.whl.metadata
+  Downloading cuda_pathfinder-1.8.6-py3-none-any.whl.metadata (1.9 kB)
+Collecting cwevals==0.0.1b1 (from -r logs/requirements-mechanism-14307589.txt (line 20))
+  Obtaining dependency information for cwevals==0.0.1b1 from https://files.pythonhosted.org/packages/b5/96/b3b348954f88915e60e2f1fbe6d09250584e53a20d949e55786f31dbaeb0/cwevals-0.0.1b1-py3-none-any.whl.metadata
+  Downloading cwevals-0.0.1b1-py3-none-any.whl.metadata (13 kB)
+Collecting cycler==0.12.1 (from -r logs/requirements-mechanism-14307589.txt (line 21))
+  Obtaining dependency information for cycler==0.12.1 from https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl.metadata
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting DataProperty==1.1.1 (from -r logs/requirements-mechanism-14307589.txt (line 22))
+  Obtaining dependency information for DataProperty==1.1.1 from https://files.pythonhosted.org/packages/03/41/eab7fe313820578b341a2a1d6aeeedd2c38ec1e3f3d51e57e2735b5beac0/dataproperty-1.1.1-py3-none-any.whl.metadata
+  Downloading dataproperty-1.1.1-py3-none-any.whl.metadata (12 kB)
+Collecting datasets==4.8.4 (from -r logs/requirements-mechanism-14307589.txt (line 23))
+  Obtaining dependency information for datasets==4.8.4 from https://files.pythonhosted.org/packages/b0/e5/247d094108e42ac26363ab8dc57f168840cf7c05774b40ffeb0d78868fcc/datasets-4.8.4-py3-none-any.whl.metadata
+  Downloading datasets-4.8.4-py3-none-any.whl.metadata (19 kB)
+Collecting defusedxml==0.7.1 (from -r logs/requirements-mechanism-14307589.txt (line 24))
+  Obtaining dependency information for defusedxml==0.7.1 from https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl.metadata
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='pypi.org', port=443): Read timed out. (read timeout=15)")': /simple/dill/
+Collecting dill==0.4.1 (from -r logs/requirements-mechanism-14307589.txt (line 25))
+  Obtaining dependency information for dill==0.4.1 from https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl.metadata
+  Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+Collecting distro==1.9.0 (from -r logs/requirements-mechanism-14307589.txt (line 26))
+  Obtaining dependency information for distro==1.9.0 from https://files.pythonhosted.org/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl.metadata
+  Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting evaluate==0.4.6 (from -r logs/requirements-mechanism-14307589.txt (line 27))
+  Obtaining dependency information for evaluate==0.4.6 from https://files.pythonhosted.org/packages/3e/af/3e990d8d4002bbc9342adb4facd59506e653da93b2417de0fa6027cb86b1/evaluate-0.4.6-py3-none-any.whl.metadata
+  Downloading evaluate-0.4.6-py3-none-any.whl.metadata (9.5 kB)
+Collecting filelock==4.2.10 (from -r logs/requirements-mechanism-14307589.txt (line 28))
+  Obtaining dependency information for filelock==4.2.10 from https://files.pythonhosted.org/packages/ef/90/5d0096a325aa0f83ba7a3968bfb485b67e32c947bdf9cd0fcb4b485be718/filelock-4.2.10-py3-none-any.whl.metadata
+  Downloading filelock-4.2.10-py3-none-any.whl.metadata (2.3 kB)
+Collecting fonttools==4.68.0 (from -r logs/requirements-mechanism-14307589.txt (line 29))
+  Obtaining dependency information for fonttools==4.68.0 from https://files.pythonhosted.org/packages/00/01/e0f5b3d648ddd2eae35c4bcddcc2cffc059279e9d2cdb325bed10458f606/fonttools-4.68.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata
+  Downloading fonttools-4.68.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (139 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 139.9/139.9 kB 4.7 MB/s eta 0:00:00
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out. (read timeout=15)")': /whl/cu128/frozenlist/
+Collecting frozenlist==1.8.0 (from -r logs/requirements-mechanism-14307589.txt (line 30))
+  Obtaining dependency information for frozenlist==1.8.0 from https://files.pythonhosted.org/packages/11/b1/71a477adc7c36e5fb628245dfbdea2166feae310757dea848d02bd0689fd/frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata
+  Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+Collecting fsspec==2026.2.0 (from -r logs/requirements-mechanism-14307589.txt (line 31))
+  Obtaining dependency information for fsspec==2026.2.0 from https://files.pythonhosted.org/packages/e6/ab/fb21f4c939bb440104cc2b396d3be1d9b7a9fd3c6c2a53d98c45b3d7c954/fsspec-2026.2.0-py3-none-any.whl.metadata
+  Downloading fsspec-2026.2.0-py3-none-any.whl.metadata (10 kB)
+Collecting googleapis-common-protos==1.76.0 (from -r logs/requirements-mechanism-14307589.txt (line 32))
+  Obtaining dependency information for googleapis-common-protos==1.76.0 from https://files.pythonhosted.org/packages/05/6d/78dc67a9e779e594b49bf62604034d3a6aa428a55afc729cafda4b7333e1/googleapis_common_protos-1.76.0-py3-none-any.whl.metadata
+  Downloading googleapis_common_protos-1.76.0-py3-none-any.whl.metadata (8.5 kB)
+Collecting h11==0.16.0 (from -r logs/requirements-mechanism-14307589.txt (line 33))
+  Obtaining dependency information for h11==0.16.0 from https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl.metadata
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting hf-xet==1.8.0 (from -r logs/requirements-mechanism-14307589.txt (line 34))
+  Obtaining dependency information for hf-xet==1.8.0 from https://files.pythonhosted.org/packages/f8/1e/1e8ecc05ef034e9a95c18ed32d2ec07905a7cd2ca611a9d88e25ee1f4850/hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata
+  Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpcore==1.0.9 (from -r logs/requirements-mechanism-14307589.txt (line 35))
+  Obtaining dependency information for httpcore==1.0.9 from https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl.metadata
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting httpx==0.28.1 (from -r logs/requirements-mechanism-14307589.txt (line 36))
+  Obtaining dependency information for httpx==0.28.1 from https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl.metadata
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting huggingface_hub==1.33.0 (from -r logs/requirements-mechanism-14307589.txt (line 37))
+  Obtaining dependency information for huggingface_hub==1.33.0 from https://files.pythonhosted.org/packages/fc/16/963096d224b80909432dc16561a615fd33d2d13beef3ce4c63fa25e40867/huggingface_hub-1.33.0-py3-none-any.whl.metadata
+  Downloading huggingface_hub-1.33.0-py3-none-any.whl.metadata (16 kB)
+Collecting idna==3.20 (from -r logs/requirements-mechanism-14307589.txt (line 38))
+  Obtaining dependency information for idna==3.20 from https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl.metadata
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting iniconfig==2.3.1 (from -r logs/requirements-mechanism-14307589.txt (line 39))
+  Obtaining dependency information for iniconfig==2.3.1 from https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl.metadata
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting Jinja2==3.1.6 (from -r logs/requirements-mechanism-14307589.txt (line 40))
+  Obtaining dependency information for Jinja2==3.1.6 from https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata
+  Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting joblib==1.6.0 (from -r logs/requirements-mechanism-14307589.txt (line 41))
+  Obtaining dependency information for joblib==1.6.0 from https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl.metadata
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting jsonlines==4.0.0 (from -r logs/requirements-mechanism-14307589.txt (line 42))
+  Obtaining dependency information for jsonlines==4.0.0 from https://files.pythonhosted.org/packages/f8/62/d9ba6323b9202dd2fe166beab8a86d29465c41a0288cbe229fac60c1ab8d/jsonlines-4.0.0-py3-none-any.whl.metadata
+  Downloading jsonlines-4.0.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting kiwisolver==1.5.1 (from -r logs/requirements-mechanism-14307589.txt (line 43))
+  Obtaining dependency information for kiwisolver==1.5.1 from https://files.pythonhosted.org/packages/89/00/05c2d0369ac322d22d5c05f84b5c4a6856fa6207fbae42869108a28f0383/kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata
+  Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting lxml==6.1.3 (from -r logs/requirements-mechanism-14307589.txt (line 44))
+  Obtaining dependency information for lxml==6.1.3 from https://files.pythonhosted.org/packages/94/2a/25d128872f4d51753542bfc3feb482c2ea7c8a2d6d81a0bc5c6a00779ed4/lxml-6.1.3-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading lxml-6.1.3-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Collecting markdown-it-py==4.3.0 (from -r logs/requirements-mechanism-14307589.txt (line 45))
+  Obtaining dependency information for markdown-it-py==4.3.0 from https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl.metadata
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting MarkupSafe==3.0.4 (from -r logs/requirements-mechanism-14307589.txt (line 46))
+  Obtaining dependency information for MarkupSafe==3.0.4 from https://files.pythonhosted.org/packages/81/a5/a513b76c139a3915b43404324e55c0b7979ae4f0d39eb6f075b0282e90a8/markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting matplotlib==3.10.5 (from -r logs/requirements-mechanism-14307589.txt (line 47))
+  Obtaining dependency information for matplotlib==3.10.5 from https://files.pythonhosted.org/packages/1d/1e/5e187a30cc673a3e384f3723e5f3c416033c1d8d5da414f82e4e731128ea/matplotlib-3.10.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata
+  Downloading matplotlib-3.10.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+Collecting mbstrdecoder==1.1.5 (from -r logs/requirements-mechanism-14307589.txt (line 48))
+  Obtaining dependency information for mbstrdecoder==1.1.5 from https://files.pythonhosted.org/packages/4c/eb/711270faab7b7df702339a2c68b31fd3ed4fffc68b0e99e5bdf49b1e87e4/mbstrdecoder-1.1.5-py3-none-any.whl.metadata
+  Downloading mbstrdecoder-1.1.5-py3-none-any.whl.metadata (4.3 kB)
+Collecting mdurl==0.1.2 (from -r logs/requirements-mechanism-14307589.txt (line 49))
+  Obtaining dependency information for mdurl==0.1.2 from https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl.metadata
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting more-itertools==11.2.1 (from -r logs/requirements-mechanism-14307589.txt (line 50))
+  Obtaining dependency information for more-itertools==11.2.1 from https://files.pythonhosted.org/packages/5d/57/3c4b1c6f2e0cc29ba023802458ea3d2a996f87085559e4a5f2192d549532/more_itertools-11.2.1-py3-none-any.whl.metadata
+  Downloading more_itertools-11.2.1-py3-none-any.whl.metadata (42 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.7/42.7 kB 13.3 MB/s eta 0:00:00
+Collecting mpmath==1.3.0 (from -r logs/requirements-mechanism-14307589.txt (line 51))
+  Obtaining dependency information for mpmath==1.3.0 from https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl.metadata
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting multidict==7.2.1 (from -r logs/requirements-mechanism-14307589.txt (line 52))
+  Obtaining dependency information for multidict==7.2.1 from https://files.pythonhosted.org/packages/d0/38/b8403d97ae5273002fa664c3c440c5cc186082fa0ba20fcc93885d13a686/multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+Collecting multiprocess==0.70.19 (from -r logs/requirements-mechanism-14307589.txt (line 53))
+  Obtaining dependency information for multiprocess==0.70.19 from https://files.pythonhosted.org/packages/86/c2/dec9722dc3474c164a0b6bcd9a7ed7da542c98af8cabce05374abab35edd/multiprocess-0.70.19-py311-none-any.whl.metadata
+  Downloading multiprocess-0.70.19-py311-none-any.whl.metadata (7.5 kB)
+Collecting narwhals==2.29.0 (from -r logs/requirements-mechanism-14307589.txt (line 54))
+  Obtaining dependency information for narwhals==2.29.0 from https://files.pythonhosted.org/packages/9e/2b/20b4b463c3795dc390db8fa6ec2b5c3e0aea90a760f813305da4c33dd814/narwhals-2.29.0-py3-none-any.whl.metadata
+  Downloading narwhals-2.29.0-py3-none-any.whl.metadata (15 kB)
+Collecting networkx==3.6.1 (from -r logs/requirements-mechanism-14307589.txt (line 55))
+  Obtaining dependency information for networkx==3.6.1 from https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl.metadata
+  Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting nltk==3.10.4 (from -r logs/requirements-mechanism-14307589.txt (line 56))
+  Obtaining dependency information for nltk==3.10.4 from https://files.pythonhosted.org/packages/a2/04/e7816813e409ca874ba2fcc35455db0e4130b79eb277e1f9edd270ca3c69/nltk-3.10.4-py3-none-any.whl.metadata
+  Downloading nltk-3.10.4-py3-none-any.whl.metadata (5.0 kB)
+Collecting numexpr==2.14.2 (from -r logs/requirements-mechanism-14307589.txt (line 57))
+  Obtaining dependency information for numexpr==2.14.2 from https://files.pythonhosted.org/packages/d6/15/9a7bf92b7c8047157fd96bc42ff6b0a20351f43aa58b9f61eb8f5ff3048b/numexpr-2.14.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading numexpr-2.14.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.0 kB)
+Collecting numpy==2.4.6 (from -r logs/requirements-mechanism-14307589.txt (line 58))
+  Obtaining dependency information for numpy==2.4.6 from https://files.pythonhosted.org/packages/02/03/74fe2a4cb3817d94d86402f2506554130a2f01414e299b5a843e5a8a957f/numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting nvidia-cublas-cu12==12.8.4.1 (from -r logs/requirements-mechanism-14307589.txt (line 59))
+  Downloading https://pypi.nvidia.com/nvidia-cublas-cu12/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl (594.3 MB)
+     ╸                                        13.6/594.3 MB 5.2 MB/s eta 0:01:53
+ERROR: Exception:
+Traceback (most recent call last):
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/urllib3/response.py", line 438, in _error_catcher
+    yield
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/urllib3/response.py", line 561, in read
+    data = self._fp_read(amt) if not fp_closed else b""
+           ^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/urllib3/response.py", line 527, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+           ^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/shared/apps/anaconda/2023.09/lib/python3.11/http/client.py", line 466, in read
+    s = self.fp.read(amt)
+        ^^^^^^^^^^^^^^^^^
+  File "/insomnia001/shared/apps/anaconda/2023.09/lib/python3.11/socket.py", line 706, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/shared/apps/anaconda/2023.09/lib/python3.11/ssl.py", line 1311, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/shared/apps/anaconda/2023.09/lib/python3.11/ssl.py", line 1167, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/cli/base_command.py", line 180, in exc_logging_wrapper
+    status = run_func(*args)
+             ^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/cli/req_command.py", line 248, in wrapper
+    return func(self, options, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/commands/install.py", line 377, in run
+    requirement_set = resolver.resolve(
+                      ^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/resolver.py", line 92, in resolve
+    result = self._result = resolver.resolve(
+                            ^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/resolvelib/resolvers.py", line 546, in resolve
+    state = resolution.resolve(requirements, max_rounds=max_rounds)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/resolvelib/resolvers.py", line 397, in resolve
+    self._add_to_criteria(self.state.criteria, r, parent=None)
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/resolvelib/resolvers.py", line 173, in _add_to_criteria
+    if not criterion.candidates:
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/resolvelib/structs.py", line 156, in __bool__
+    return bool(self._sequence)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/found_candidates.py", line 155, in __bool__
+    return any(self)
+           ^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/found_candidates.py", line 143, in <genexpr>
+    return (c for c in iterator if id(c) not in self._incompatible_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/found_candidates.py", line 47, in _iter_built
+    candidate = func()
+                ^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/factory.py", line 206, in _make_candidate_from_link
+    self._link_candidate_cache[link] = LinkCandidate(
+                                       ^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 293, in __init__
+    super().__init__(
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 156, in __init__
+    self.dist = self._prepare()
+                ^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 225, in _prepare
+    dist = self._prepare_distribution()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 304, in _prepare_distribution
+    return preparer.prepare_linked_requirement(self._ireq, parallel_builds=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/operations/prepare.py", line 538, in prepare_linked_requirement
+    return self._prepare_linked_requirement(req, parallel_builds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/operations/prepare.py", line 609, in _prepare_linked_requirement
+    local_file = unpack_url(
+                 ^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/operations/prepare.py", line 166, in unpack_url
+    file = get_http_url(
+           ^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/operations/prepare.py", line 107, in get_http_url
+    from_path, content_type = download(link, temp_dir.path)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/network/download.py", line 147, in __call__
+    for chunk in chunks:
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/cli/progress_bars.py", line 53, in _rich_progress_bar
+    for chunk in iterable:
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_internal/network/utils.py", line 63, in response_chunks
+    for chunk in response.raw.stream(
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/urllib3/response.py", line 622, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/urllib3/response.py", line 560, in read
+    with self._error_catcher():
+  File "/insomnia001/shared/apps/anaconda/2023.09/lib/python3.11/contextlib.py", line 155, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/insomnia001/home/dyf2101/algollms/venvs/xsa-mechanism/lib/python3.11/site-packages/pip/_vendor/urllib3/response.py", line 443, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.")
+pip._vendor.urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='pypi.nvidia.com', port=443): Read timed out.

@@ -1,0 +1,7 @@
+{
+  "path": "runs/seeds-bmatch-s43/checkpoint.previous.pt",
+  "sha256": "c982afc3e2bd8e3085136bf6fc7f754b4f40b10f9c2d0e759d97161d99bee1e5",
+  "bytes": 359483203,
+  "final_checkpoint_sha256": "5dcb457d2ce331072e97670898565a377f93a49213afea6ddbb5170556c7ccef",
+  "removed": true
+}

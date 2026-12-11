@@ -1,0 +1,26 @@
+[
+  {
+    "run": "runs/discard-sanull-s17",
+    "checkpoint_sha256": "4ed71932d1fac20caa653781cc261d3be7645f32a84597c3a1f4ce03377559a5"
+  },
+  {
+    "run": "runs/discard-xsanull-s17",
+    "checkpoint_sha256": "4501a8c6909583b57bcc40b80136859c7c3bd980a7e5cb8707163f7e957633ed"
+  },
+  {
+    "run": "runs/discard-xsaprev-s17",
+    "checkpoint_sha256": "135fac4ba874df31d23eaeeb276f37f618b76385a9046ded49082ccfad8e17ff"
+  },
+  {
+    "run": "runs/discard-sanull-s29",
+    "checkpoint_sha256": "2a144cd381c675e31633709f24e6fa66cc72f1a383472d4f0eb6eb279150b6b2"
+  },
+  {
+    "run": "runs/discard-xsanull-s29",
+    "checkpoint_sha256": "128e41c8f722d02efac233e2f07c4a23799642fa8281ff626f5b637718f1b1e3"
+  },
+  {
+    "run": "runs/discard-xsaprev-s29",
+    "checkpoint_sha256": "5bd503ba434dac14549a62aac6a1cf85193d2cd827df99e6a97d6c2f57dc1876"
+  }
+]
