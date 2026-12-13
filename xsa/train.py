@@ -83,12 +83,17 @@ class Trainer:
             initial = load_checkpoint(cfg['initial_state_path'])
             if initial['architecture'] != architecture(cfg) or initial['seed'] != cfg['seed']:
                 raise ValueError('initialization architecture or seed mismatch')
-            self.model.load_state_dict(initial['model'])
+            # Added head biases are zero-initialized and absent from shared initializations.
+            missing, unexpected = self.model.load_state_dict(initial['model'], strict=False)
+            if unexpected or any(not k.endswith('.head_bias') for k in missing):
+                raise ValueError(f'initialization mismatch: missing {missing}, unexpected {unexpected}')
         self.initial_hash = state_hash(self.model)
         t = cfg["train"]
         self.optimizer = torch.optim.AdamW([
-            {"params": [p for p in self.model.parameters() if p.ndim >= 2], "weight_decay": t["weight_decay"]},
-            {"params": [p for p in self.model.parameters() if p.ndim < 2], "weight_decay": 0.0}],
+            {"params": [p for n, p in self.model.named_parameters() if p.ndim >= 2 and not n.endswith('head_bias')],
+             "weight_decay": t["weight_decay"]},
+            {"params": [p for n, p in self.model.named_parameters() if p.ndim < 2 or n.endswith('head_bias')],
+             "weight_decay": 0.0}],
             lr=t["learning_rate"], betas=tuple(t["betas"]), eps=1e-8)
         self.stream = BatchStream(TokenData(data, "train", cfg["model"]["seq_len"]), cfg["data_seed"])
         self.validation = TokenData(data, "val", cfg["model"]["seq_len"])

@@ -8,10 +8,29 @@ from torch.nn import functional as F
 
 RESCALED_TYPES = ("norm_matched_sa", "norm_restored_xsa")
 ATTENTION_TYPES = ("sa", "xsa", "alignment_cap", "value_penalty", "output_geometry") + RESCALED_TYPES + ("partial_xsa", "inverse_gate") + \
-    ("sa_null", "xsa_null", "xsa_prev")
+    ("sa_null", "xsa_null", "xsa_prev") + \
+    ("sa_maskself", "sa_maskself_null", "sa_zeroself", "xsa_maskself_null") + \
+    ("sa_mean", "xsa_mean", "sa_hbias", "xsa_hbias", "xsa_mean_hbias")
 # Discard-channel stage: softmax-off-by-one ("null" attention: a zero logit with a zero value,
 # so a head can put weight on nothing) and projection off the previous token's value.
 NULL_TYPES = ("sa_null", "xsa_null")
+# Self-exclusion stage: keep the token's own value out of the aggregate *inside* attention
+# instead of projecting it out afterwards. Mode names are passed to exclude_self_attention.
+#   sa_maskself       diagonal logit masked, mass renormalized over j < i (position 0 keeps self)
+#   sa_maskself_null  diagonal masked plus a zero key/value null slot (position 0 -> 0)
+#   sa_zeroself       a_ii stays in the softmax but carries a zero value (position 0 -> 0)
+#   xsa_maskself_null sa_maskself_null followed by XSA's projection off v_i
+# Shared-direction stage: besides v_i, remove the causal running mean of the head's values
+# m_i = mean_{j<=i} v_j (the common value direction that grows with depth), and/or give each
+# head an explicit learned output bias, so a constant need not be smuggled through values.
+#   sa_mean        y minus its projection on m_i
+#   xsa_mean       y minus its projection on span{v_i, m_i}
+#   sa_hbias       SA plus a learned per-head output bias (zero init, no weight decay)
+#   xsa_hbias      XSA plus the bias
+#   xsa_mean_hbias xsa_mean plus the bias
+HBIAS_TYPES = ("sa_hbias", "xsa_hbias", "xsa_mean_hbias")
+SELF_EXCLUSION_MODES = {"sa_maskself": "mask", "sa_maskself_null": "mask_null",
+                        "sa_zeroself": "zero", "xsa_maskself_null": "mask_null"}
 # Frozen before any grid run: floor on perpendicular strength s before s**gamma, bounding
 # d(s**gamma)/ds = gamma * s**(gamma - 1) near collinear outputs (<= 250 at gamma = 0.25).
 GATE_S_MIN = 1e-4
@@ -40,6 +59,9 @@ class ModelConfig:
     query_chunk_size: int | None = None
     removal_beta: float | None = None
     gate_gamma: float | None = None
+    # Self-exclusion types only: apply the exclusion in layers with index >= this value
+    # (0-based); earlier layers run plain SA (sa_*) or plain XSA (xsa_*). None = all layers.
+    exclusion_from_layer: int | None = None
 
     def __post_init__(self):
         if self.attention_type not in ATTENTION_TYPES:
@@ -76,7 +98,14 @@ class ModelConfig:
                 raise ValueError("query_chunk_size must be a positive integer")
         elif self.similarity_lambda is not None or self.query_chunk_size is not None:
             raise ValueError("similarity_lambda and query_chunk_size are only valid for value_penalty")
-        if self.attention_type in ("xsa_null", "xsa_prev") and self.projection_precision != "float32":
+        if self.attention_type in SELF_EXCLUSION_MODES:
+            if self.exclusion_from_layer is not None and (type(self.exclusion_from_layer) is not int
+                                                          or not 0 <= self.exclusion_from_layer < self.n_layers):
+                raise ValueError("exclusion_from_layer must be an int in [0, n_layers)")
+        elif self.exclusion_from_layer is not None:
+            raise ValueError("exclusion_from_layer is only valid for self-exclusion types")
+        if self.attention_type in ("xsa_null", "xsa_prev", "xsa_maskself_null", "sa_mean", "xsa_mean", "xsa_hbias",
+                                   "xsa_mean_hbias") and self.projection_precision != "float32":
             raise ValueError("projection variants require float32 reductions")
         if self.attention_type in ("value_penalty", "output_geometry") and self.projection_precision != "float32":
             raise ValueError("B/C require float32 reductions")
@@ -174,6 +203,68 @@ def null_attention(q, k, v, dropout=0.0):
                                           attn_mask=mask, dropout_p=dropout)
 
 
+def exclude_self_attention(q, k, v, mode, dropout=0.0):
+    """Causal attention whose aggregate never contains the query's own value v_i.
+
+    mode="mask":      softmax over j < i only. Position 0 has no other key, so it keeps
+                      attending to itself (y_0 = v_0, as in SA).
+    mode="mask_null": softmax over j < i plus one zero key/value slot (score 0, value 0),
+                      so a head can still put mass on "nothing". Position 0 outputs 0.
+    mode="zero":      softmax over j <= i, but the diagonal term carries a zero value:
+                      y_i = sum_{j<i} a_ij v_j with a_ii still in the denominator, i.e. a
+                      learned, query-dependent sink at the token's own key. Position 0 -> 0.
+
+    All modes run SDPA with an explicit boolean mask (no flash kernel). "zero" doubles the
+    key axis ([K, K] with values [V, 0]) so the diagonal score is computed exactly once.
+    """
+    t = q.size(-2)
+    idx = torch.arange(t, device=q.device)
+    strict = idx[None, :] < idx[:, None]
+    if mode == "mask":
+        mask = strict.clone()
+        mask[0, 0] = True
+        return F.scaled_dot_product_attention(q, k, v, attn_mask=mask, dropout_p=dropout)
+    if mode == "mask_null":
+        b, h, _, d = q.shape
+        zero = torch.zeros(b, h, 1, d, dtype=k.dtype, device=k.device)
+        mask = torch.cat((torch.ones(t, 1, dtype=torch.bool, device=q.device), strict), dim=-1)
+        return F.scaled_dot_product_attention(q, torch.cat((zero, k), -2), torch.cat((zero, v), -2),
+                                              attn_mask=mask, dropout_p=dropout)
+    if mode == "zero":
+        mask = torch.cat((strict, idx[None, :] == idx[:, None]), dim=-1)
+        return F.scaled_dot_product_attention(q, torch.cat((k, k), -2), torch.cat((v, torch.zeros_like(v)), -2),
+                                              attn_mask=mask, dropout_p=dropout)
+    raise ValueError(mode)
+
+
+def running_mean(v):
+    """Causal running mean over the time axis (dim -2): m_i = mean_{j<=i} v_j."""
+    n = torch.arange(1, v.size(-2) + 1, device=v.device, dtype=v.dtype)[:, None]
+    return v.cumsum(-2) / n
+
+
+def mean_project(y, v, keep_self, eps=1e-12):
+    """Remove the causal running-mean value direction m_i, and v_i too unless keep_self.
+
+    With v_i removed, the second direction is m_i orthogonalized against v_i (Gram-Schmidt);
+    when that remainder is below eps (e.g. position 0, where m_0 = v_0) only v_i is removed,
+    i.e. XSA. fp32 reductions under bf16/fp16; float64 preserved for references.
+    """
+    dtype = y.dtype
+    if dtype in (torch.float16, torch.bfloat16):
+        y, v = y.float(), v.float()
+    m = running_mean(v)
+    if keep_self:
+        u = F.normalize(m, dim=-1, eps=eps)
+        return (y - (y * u).sum(-1, keepdim=True) * u).to(dtype)
+    u1 = F.normalize(v, dim=-1, eps=eps)
+    w = m - (m * u1).sum(-1, keepdim=True) * u1
+    w_norm = w.norm(dim=-1, keepdim=True)
+    resolved = w_norm > eps * m.norm(dim=-1, keepdim=True).clamp_min(eps) * 1e4
+    u2 = torch.where(resolved, w / w_norm.clamp_min(eps), torch.zeros_like(w))
+    return (y - (y * u1).sum(-1, keepdim=True) * u1 - (y * u2).sum(-1, keepdim=True) * u2).to(dtype)
+
+
 def prev_project(y, v, eps=1e-12):
     """Project each aggregate off the PREVIOUS token's value direction (position 0 uses its
     own, i.e. XSA there). Same clamped normalization and fp32 reductions as project()."""
@@ -227,8 +318,16 @@ def norm_restored_xsa(y, v, eps=1e-12, cap=NORM_RESTORE_CAP):
 def correct_aggregate(y, v, kind, eps=1e-12, precision="float32", tau=None, beta=None, gamma=None):
     if kind == "inverse_gate":
         return inverse_gate(y, v, gamma, eps)
-    if kind == "xsa_null":
+    if kind == "sa_mean":
+        return mean_project(y, v, keep_self=True, eps=eps)
+    if kind in ("xsa_mean", "xsa_mean_hbias"):
+        return mean_project(y, v, keep_self=False, eps=eps)
+    if kind == "sa_hbias":
+        return y
+    if kind in ("xsa_null", "xsa_maskself_null", "xsa_hbias"):
         return project(y, v, eps, precision)
+    if kind in ("sa_maskself", "sa_maskself_null", "sa_zeroself"):
+        return y
     if kind == "xsa_prev":
         return prev_project(y, v, eps)
     if kind == "sa_null":
@@ -327,6 +426,10 @@ def operator_metadata(cfg):
         meta["gate_gamma"] = cfg.gate_gamma
         meta["gate_s_min"] = GATE_S_MIN
         meta["gate_position0"] = "xsa"
+    if cfg.attention_type in SELF_EXCLUSION_MODES:
+        meta["self_exclusion_mode"] = SELF_EXCLUSION_MODES[cfg.attention_type]
+        meta["exclusion_from_layer"] = cfg.exclusion_from_layer
+        meta["attention_backend"] = "sdpa with explicit mask (excluded layers)"
     return meta
 
 
@@ -353,14 +456,34 @@ def attention(q, k, v, kind="sa", backend="sdpa", dropout=0.0, eps=1e-12, precis
 
 
 class Attention(nn.Module):
-    def __init__(self, cfg):
+    def __init__(self, cfg, layer=0):
         super().__init__()
         self.cfg = cfg
+        self.layer = layer
+        if cfg.attention_type in HBIAS_TYPES:
+            self.head_bias = nn.Parameter(torch.zeros(cfg.n_heads, 1, cfg.head_dim))
         self.width = cfg.n_heads * cfg.head_dim
         self.c_attn = nn.Linear(cfg.d_model, 3 * self.width, bias=cfg.bias)
         self.c_proj = nn.Linear(self.width, cfg.d_model, bias=cfg.bias)
         self.resid_dropout = nn.Dropout(cfg.dropout)
         self.diagnostic_sink = None
+
+    @property
+    def exclusion(self):
+        """Self-exclusion mode active in this layer, or None. Read from self.cfg on every
+        call because probe harnesses swap block.attn.cfg on a live model."""
+        mode = SELF_EXCLUSION_MODES.get(self.cfg.attention_type)
+        start = self.cfg.exclusion_from_layer
+        return None if mode is None or (start is not None and self.layer < start) else mode
+
+    @property
+    def correction(self):
+        """Post-aggregate operator; self-exclusion types run their plain family below
+        exclusion_from_layer."""
+        kind = self.cfg.attention_type
+        if kind in SELF_EXCLUSION_MODES and self.exclusion is None:
+            return "xsa" if kind.startswith("xsa") else "sa"
+        return kind
 
     def forward(self, x):
         b, t, _ = x.shape
@@ -376,14 +499,18 @@ class Attention(nn.Module):
         else:
             if self.cfg.attention_type in NULL_TYPES:
                 y = null_attention(q, k, v, dropout)
+            elif self.exclusion:
+                y = exclude_self_attention(q, k, v, self.exclusion, dropout)
             else:
                 y = attention(q, k, v, "sa", self.cfg.backend, dropout)
             if self.cfg.attention_type == "output_geometry":
                 z = geometry_project(y, v, self.c_proj.weight, self.cfg.projection_eps)
             else:
-                z = correct_aggregate(y, v, self.cfg.attention_type, self.cfg.projection_eps,
+                z = correct_aggregate(y, v, self.correction, self.cfg.projection_eps,
                                       self.cfg.projection_precision, self.cfg.alignment_tau, self.cfg.removal_beta,
                                       self.cfg.gate_gamma)
+        if hasattr(self, "head_bias"):
+            z = z + self.head_bias.to(z.dtype)
         if self.diagnostic_sink is not None:
             self.diagnostic_sink(q.detach(), k.detach(), v.detach(), y.detach(), z.detach())
         return self.resid_dropout(self.c_proj(z.transpose(1, 2).contiguous().view(b, t, self.width)))
@@ -401,10 +528,10 @@ class MLP(nn.Module):
 
 
 class Block(nn.Module):
-    def __init__(self, cfg):
+    def __init__(self, cfg, layer=0):
         super().__init__()
         self.ln_1 = nn.LayerNorm(cfg.d_model, eps=1e-5, bias=cfg.bias)
-        self.attn = Attention(cfg)
+        self.attn = Attention(cfg, layer)
         self.ln_2 = nn.LayerNorm(cfg.d_model, eps=1e-5, bias=cfg.bias)
         self.mlp = MLP(cfg)
 
@@ -420,7 +547,7 @@ class GPT(nn.Module):
         self.wte = nn.Embedding(cfg.vocab_size, cfg.d_model)
         self.ln_emb = nn.LayerNorm(cfg.d_model, eps=1e-5, bias=cfg.bias)
         self.drop = nn.Dropout(cfg.dropout)
-        self.blocks = nn.ModuleList([Block(cfg) for _ in range(cfg.n_layers)])
+        self.blocks = nn.ModuleList([Block(cfg, i) for i in range(cfg.n_layers)])
         self.ln_f = nn.LayerNorm(cfg.d_model, eps=1e-5, bias=cfg.bias)
         self.lm_head = nn.Linear(cfg.d_model, cfg.vocab_size, bias=False)
         self.wte.weight = self.lm_head.weight

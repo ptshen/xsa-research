@@ -34,6 +34,7 @@ def comparison_hash(cfg, across_seeds=False):
     if cfg['model']['attention_type'] == 'value_penalty':
         cfg['model'].pop('similarity_lambda')
         cfg['model'].pop('query_chunk_size', None)
+    cfg['model'].pop('exclusion_from_layer', None)
     cfg["model"].pop("attention_type")
     cfg.pop("label", None)
     if across_seeds:

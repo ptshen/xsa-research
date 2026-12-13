@@ -17,6 +17,7 @@ def architecture(config):
     model.pop('query_chunk_size', None)
     model.pop('removal_beta', None)
     model.pop('gate_gamma', None)
+    model.pop('exclusion_from_layer', None)
     return model
 
 
