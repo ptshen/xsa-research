@@ -1,0 +1,127 @@
+{
+  "parameter_counts": {
+    "total_unique": 29941248,
+    "token_embedding_tied_head": 19316736,
+    "non_embedding": 10624512
+  },
+  "initial_state_sha256": "ee9a2e3344c4d5fbc8c19d1ec1feb47dfb62431a132532548de40f570acea4ad",
+  "data_manifest_sha256": "a026487cdc6f9c1404016c87dd1799e8def657e65af871513b31c20986719ce4",
+  "evaluation_windows_sha256": "3a2b44dcd54890c353321db84104749c08f9984e4f46e1a20316fcb8d86ca324",
+  "tokens_per_update": 32768,
+  "total_tokens": 67108864,
+  "config": {
+    "model": {
+      "vocab_size": 50304,
+      "n_layers": 6,
+      "d_model": 384,
+      "n_heads": 6,
+      "head_dim": 64,
+      "seq_len": 512,
+      "attention_type": "xsa",
+      "dropout": 0.0,
+      "bias": false,
+      "rope_base": 10000.0,
+      "projection_eps": 1e-12,
+      "projection_precision": "float32",
+      "backend": "sdpa"
+    },
+    "train": {
+      "updates": 2048,
+      "microbatch_sequences": 8,
+      "accumulation_steps": 8,
+      "learning_rate": 0.0006,
+      "min_lr_ratio": 0.1,
+      "warmup_updates": 64,
+      "weight_decay": 0.1,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "grad_clip": 1.0,
+      "precision": "bfloat16",
+      "eval_interval": 128,
+      "eval_windows": 64,
+      "checkpoint_interval": 64
+    },
+    "seed": 17,
+    "data_seed": 1017,
+    "eval_seed": 2017,
+    "data_kind": "fineweb",
+    "ordered_method": "output_gate",
+    "ordered_operator_sha256": "0dc1c455262f575eae3fdd6531781ab4ab2964dca80523162694457e2b43cf09"
+  },
+  "software": {
+    "gpu": "NVIDIA L4",
+    "cuda": "12.8",
+    "python": "3.12.15",
+    "torch": "2.11.0+cu128"
+  },
+  "pilot-v2": {
+    "source": {
+      "kind": "fineweb",
+      "repo": "HuggingFaceFW/fineweb",
+      "subset": "sample-100BT",
+      "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "max_documents": 150000,
+      "order": "lexicographic parquet filename, row order",
+      "max_shards": 1
+    },
+    "tokenizer": {
+      "name": "gpt2",
+      "package": "tiktoken",
+      "version": "0.9.0",
+      "eos": 50256
+    },
+    "packing": "source order within split; append EOS per document; no token shuffle; shard boundaries may split documents",
+    "split_seed": 2026,
+    "val_document_probability": 0.0005,
+    "split_rule": "sha256(seed + colon + document id) / 2**256 < val_fraction",
+    "manifest_sha256": "a026487cdc6f9c1404016c87dd1799e8def657e65af871513b31c20986719ce4",
+    "counts": {
+      "train": {
+        "documents": 146329,
+        "tokens": 99962616
+      },
+      "val": {
+        "documents": 74,
+        "tokens": 36418
+      }
+    }
+  },
+  "holdout-v2": {
+    "source": {
+      "kind": "fineweb",
+      "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "source": "sample/100BT/000_00000.parquet",
+      "selection": "first 2000 unique documents after holdout-v1 excluding pilot and v1 IDs and exact text hashes",
+      "first_source_row_zero_based": 148404,
+      "last_source_row_zero_based": 150403
+    },
+    "tokenizer": {
+      "name": "gpt2",
+      "package": "tiktoken",
+      "version": "0.9.0",
+      "eos": 50256
+    },
+    "packing": "source order within split; append EOS per document; no token shuffle; shard boundaries may split documents",
+    "split_seed": 2026,
+    "val_document_probability": 1.0,
+    "split_rule": "sha256(seed + colon + document id) / 2**256 < val_fraction",
+    "manifest_sha256": "96c3da1f95383dc3ef0d0d3674fef530e25d7a190aa19a29efbc852257f0ab91",
+    "counts": {
+      "train": {
+        "documents": 0,
+        "tokens": 0
+      },
+      "val": {
+        "documents": 2000,
+        "tokens": 1350615
+      }
+    }
+  },
+  "holdout_windows_sha256": "98e423dde83377f96274752e63b04ef73b43f37361029cfdd187a94a66275de7",
+  "checkpoint_sha256": {
+    "xsa": "52e4813b3f9e80b14bcd6853e07fa8223ae83fdf31b21ca7eb9e694b71514005",
+    "output_gate": "eb219707d4712b7801b100c2e7c1b0da942a41b6c7c16992b914bc0c55da06d3"
+  }
+}

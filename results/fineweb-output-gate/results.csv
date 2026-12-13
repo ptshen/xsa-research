@@ -1,0 +1,9 @@
+approach,seed,update,train_tokens,population,evaluated_tokens,cross_entropy_nats_per_token
+xsa,17,512,16777216,historical_validation,32768,5.5324042066931725
+output_gate,17,512,16777216,historical_validation,32768,5.528970442712307
+xsa,17,1024,33554432,historical_validation,32768,5.099347993731499
+output_gate,17,1024,33554432,historical_validation,32768,5.093719162046909
+xsa,17,2048,67108864,historical_validation,32768,4.804552510380745
+output_gate,17,2048,67108864,historical_validation,32768,4.797351233661175
+xsa,17,2048,67108864,holdout-v2,32768,4.799008317291737
+output_gate,17,2048,67108864,holdout-v2,32768,4.793484907597303
